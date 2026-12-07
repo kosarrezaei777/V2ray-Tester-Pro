@@ -781,7 +781,8 @@
       "hash": "socks5|3.84.72.152|5555|||",
       "found_at": "2026-09-03T05:38:53.157650+00:00",
       "last_seen": "2026-09-03T05:38:53.157650+00:00",
-      "sent_to_telegram": false
+      "sent_to_telegram": true,
+      "sent_at": "2026-12-07T18:25:55.464777+00:00"
     },
     {
       "type": "mtproto",
@@ -1750,20 +1751,6 @@
       "last_seen": "2026-08-22T16:50:23.036471+00:00",
       "sent_to_telegram": true,
       "sent_at": "2026-08-02T12:03:29.624503+00:00"
-    },
-    {
-      "type": "socks5",
-      "server": "104.207.46.53",
-      "port": 3129,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 2.18,
-      "tested_at": "2026-08-12T17:29:35.086510+00:00",
-      "is_working": true,
-      "hash": "socks5|104.207.46.53|3129|||",
-      "found_at": "2026-08-12T17:29:40.996948+00:00",
-      "last_seen": "2026-12-05T17:47:44.517537+00:00",
-      "sent_to_telegram": true,
-      "sent_at": "2026-08-17T01:18:04.733690+00:00"
     },
     {
       "type": "socks5",
@@ -9286,20 +9273,6 @@
       "found_at": "2026-06-23T16:10:00.380075+00:00",
       "last_seen": "2026-06-23T16:10:00.380075+00:00",
       "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "47.251.87.74",
-      "port": 6379,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 8.85,
-      "tested_at": "2026-06-06T18:06:19.406915+00:00",
-      "is_working": true,
-      "hash": "socks5|47.251.87.74|6379|||",
-      "found_at": "2026-06-06T18:06:23.657895+00:00",
-      "last_seen": "2026-11-30T10:20:02.436611+00:00",
-      "sent_to_telegram": true,
-      "sent_at": "2026-07-19T15:32:05.449857+00:00"
     },
     {
       "type": "socks5",
@@ -17727,20 +17700,6 @@
     },
     {
       "type": "socks5",
-      "server": "38.154.233.235",
-      "port": 5645,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 16.32,
-      "tested_at": "2026-07-03T21:08:16.676222+00:00",
-      "is_working": true,
-      "hash": "socks5|38.154.233.235|5645|||",
-      "found_at": "2026-07-03T21:08:24.444791+00:00",
-      "last_seen": "2026-12-04T08:53:20.142414+00:00",
-      "sent_to_telegram": true,
-      "sent_at": "2026-08-17T08:43:55.200654+00:00"
-    },
-    {
-      "type": "socks5",
       "server": "45.3.33.78",
       "port": 3129,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -18003,20 +17962,6 @@
       "found_at": "2026-06-18T00:22:50.866500+00:00",
       "last_seen": "2026-06-18T00:22:50.866500+00:00",
       "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "47.251.73.54",
-      "port": 888,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 16.57,
-      "tested_at": "2026-06-13T14:02:38.652579+00:00",
-      "is_working": true,
-      "hash": "socks5|47.251.73.54|888|||",
-      "found_at": "2026-06-13T14:02:42.925681+00:00",
-      "last_seen": "2026-12-06T22:39:57.386437+00:00",
-      "sent_to_telegram": true,
-      "sent_at": "2026-08-18T22:24:23.894791+00:00"
     },
     {
       "type": "socks5",
@@ -22311,19 +22256,6 @@
       "hash": "socks5|92.113.1.16|5716|||",
       "found_at": "2026-08-13T23:41:35.837337+00:00",
       "last_seen": "2026-08-13T23:41:35.837337+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "66.154.112.131",
-      "port": 1080,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 20.44,
-      "tested_at": "2026-10-28T17:01:10.242756+00:00",
-      "is_working": true,
-      "hash": "socks5|66.154.112.131|1080|||",
-      "found_at": "2026-10-28T17:01:17.173810+00:00",
-      "last_seen": "2026-10-28T17:01:17.173810+00:00",
       "sent_to_telegram": false
     },
     {
@@ -26823,6 +26755,20 @@
     },
     {
       "type": "socks5",
+      "server": "47.251.73.54",
+      "port": 888,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 24.74,
+      "tested_at": "2026-06-13T14:02:38.652579+00:00",
+      "is_working": true,
+      "hash": "socks5|47.251.73.54|888|||",
+      "found_at": "2026-06-13T14:02:42.925681+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": true,
+      "sent_at": "2026-08-18T22:24:23.894791+00:00"
+    },
+    {
+      "type": "socks5",
       "server": "23.94.138.15",
       "port": 6289,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -30231,6 +30177,20 @@
     },
     {
       "type": "socks5",
+      "server": "47.251.87.74",
+      "port": 6379,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 27.73,
+      "tested_at": "2026-06-06T18:06:19.406915+00:00",
+      "is_working": true,
+      "hash": "socks5|47.251.87.74|6379|||",
+      "found_at": "2026-06-06T18:06:23.657895+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": true,
+      "sent_at": "2026-07-19T15:32:05.449857+00:00"
+    },
+    {
+      "type": "socks5",
       "server": "172.120.120.172",
       "port": 5327,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -30634,6 +30594,20 @@
       "found_at": "2026-08-14T14:52:28.933336+00:00",
       "last_seen": "2026-08-14T14:52:28.933336+00:00",
       "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "47.251.87.199",
+      "port": 5060,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 28.06,
+      "tested_at": "2026-06-13T06:18:44.193898+00:00",
+      "is_working": true,
+      "hash": "socks5|47.251.87.199|5060|||",
+      "found_at": "2026-06-13T06:18:52.450552+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": true,
+      "sent_at": "2026-08-17T22:25:05.074141+00:00"
     },
     {
       "type": "socks5",
@@ -34702,19 +34676,6 @@
       "hash": "socks5|104.207.36.44|3129|||",
       "found_at": "2026-08-10T07:42:56.477538+00:00",
       "last_seen": "2026-08-10T07:42:56.477538+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "45.39.105.210",
-      "port": 7621,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 32.84,
-      "tested_at": "2026-08-15T19:27:49.574290+00:00",
-      "is_working": true,
-      "hash": "socks5|45.39.105.210|7621|||",
-      "found_at": "2026-08-15T19:27:58.109557+00:00",
-      "last_seen": "2026-12-05T23:53:15.978741+00:00",
       "sent_to_telegram": false
     },
     {
@@ -42279,19 +42240,6 @@
     },
     {
       "type": "socks5",
-      "server": "38.154.204.54",
-      "port": 8095,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 41.14,
-      "tested_at": "2026-08-11T13:53:57.668193+00:00",
-      "is_working": true,
-      "hash": "socks5|38.154.204.54|8095|||",
-      "found_at": "2026-08-11T13:54:06.077452+00:00",
-      "last_seen": "2026-12-05T23:53:15.978741+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "104.238.10.48",
       "port": 5994,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -42577,20 +42525,6 @@
       "found_at": "2026-08-13T20:43:20.240577+00:00",
       "last_seen": "2026-08-13T20:43:20.240577+00:00",
       "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "47.251.87.199",
-      "port": 5060,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 41.35,
-      "tested_at": "2026-06-13T06:18:44.193898+00:00",
-      "is_working": true,
-      "hash": "socks5|47.251.87.199|5060|||",
-      "found_at": "2026-06-13T06:18:52.450552+00:00",
-      "last_seen": "2026-12-05T23:53:15.978741+00:00",
-      "sent_to_telegram": true,
-      "sent_at": "2026-08-17T22:25:05.074141+00:00"
     },
     {
       "type": "socks5",
@@ -43194,6 +43128,19 @@
     },
     {
       "type": "socks5",
+      "server": "192.252.220.92",
+      "port": 17328,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 42.07,
+      "tested_at": "2026-06-04T12:28:23.854959+00:00",
+      "is_working": true,
+      "hash": "socks5|192.252.220.92|17328|||",
+      "found_at": "2026-06-04T12:28:32.563159+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "45.56.175.209",
       "port": 5883,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -43374,6 +43321,19 @@
       "hash": "socks5|154.3.40.110|1080|||",
       "found_at": "2026-06-18T00:22:50.866500+00:00",
       "last_seen": "2026-06-18T00:22:50.866500+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "142.54.236.97",
+      "port": 4145,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 42.26,
+      "tested_at": "2026-06-07T22:38:14.809656+00:00",
+      "is_working": true,
+      "hash": "socks5|142.54.236.97|4145|||",
+      "found_at": "2026-06-07T22:38:22.951872+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -43712,6 +43672,19 @@
       "hash": "socks5|192.3.48.250|6243|||",
       "found_at": "2026-06-10T08:57:26.616386+00:00",
       "last_seen": "2026-08-15T19:27:58.109557+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "107.152.98.5",
+      "port": 4145,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 42.6,
+      "tested_at": "2026-06-01T01:39:48.588153+00:00",
+      "is_working": true,
+      "hash": "socks5|107.152.98.5|4145|||",
+      "found_at": "2026-06-01T01:39:52.923925+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -44422,19 +44395,6 @@
     },
     {
       "type": "socks5",
-      "server": "198.37.118.202",
-      "port": 5661,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 43.31,
-      "tested_at": "2026-08-09T15:01:16.992379+00:00",
-      "is_working": true,
-      "hash": "socks5|198.37.118.202|5661|||",
-      "found_at": "2026-08-09T15:01:21.173562+00:00",
-      "last_seen": "2026-11-30T23:33:17.239952+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "174.138.162.195",
       "port": 39890,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -44961,6 +44921,19 @@
     },
     {
       "type": "socks5",
+      "server": "68.71.249.158",
+      "port": 4145,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 44.06,
+      "tested_at": "2026-05-28T12:28:29.290779+00:00",
+      "is_working": true,
+      "hash": "socks5|68.71.249.158|4145|||",
+      "found_at": "2026-05-28T12:28:36.422289+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "23.236.255.113",
       "port": 6889,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -45061,19 +45034,6 @@
       "hash": "socks5|216.26.231.81|3129|||",
       "found_at": "2026-07-23T07:33:44.980581+00:00",
       "last_seen": "2026-07-23T07:33:44.980581+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "107.152.98.5",
-      "port": 4145,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 44.27,
-      "tested_at": "2026-06-01T01:39:48.588153+00:00",
-      "is_working": true,
-      "hash": "socks5|107.152.98.5|4145|||",
-      "found_at": "2026-06-01T01:39:52.923925+00:00",
-      "last_seen": "2026-11-27T03:05:31.623569+00:00",
       "sent_to_telegram": false
     },
     {
@@ -52696,6 +52656,19 @@
     },
     {
       "type": "socks5",
+      "server": "66.154.112.131",
+      "port": 1080,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 51.98,
+      "tested_at": "2026-10-28T17:01:10.242756+00:00",
+      "is_working": true,
+      "hash": "socks5|66.154.112.131|1080|||",
+      "found_at": "2026-10-28T17:01:17.173810+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "173.211.68.41",
       "port": 6323,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -53453,19 +53426,6 @@
     },
     {
       "type": "socks5",
-      "server": "161.123.5.231",
-      "port": 5280,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 52.48,
-      "tested_at": "2026-08-05T20:08:04.724601+00:00",
-      "is_working": true,
-      "hash": "socks5|161.123.5.231|5280|||",
-      "found_at": "2026-08-05T20:08:12.993218+00:00",
-      "last_seen": "2026-12-06T22:39:57.386437+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "89.249.194.83",
       "port": 6482,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -53542,6 +53502,19 @@
       "last_seen": "2026-09-04T23:10:36.297823+00:00",
       "sent_to_telegram": true,
       "sent_at": "2026-08-16T05:28:34.247800+00:00"
+    },
+    {
+      "type": "socks5",
+      "server": "161.123.5.231",
+      "port": 5280,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 52.55,
+      "tested_at": "2026-08-05T20:08:04.724601+00:00",
+      "is_working": true,
+      "hash": "socks5|161.123.5.231|5280|||",
+      "found_at": "2026-08-05T20:08:12.993218+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
     },
     {
       "type": "socks5",
@@ -54605,6 +54578,20 @@
     },
     {
       "type": "socks5",
+      "server": "142.111.161.118",
+      "port": 6489,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 53.51,
+      "tested_at": "2026-07-24T15:26:31.041760+00:00",
+      "is_working": true,
+      "hash": "socks5|142.111.161.118|6489|||",
+      "found_at": "2026-07-24T15:26:35.455400+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": true,
+      "sent_at": "2026-08-13T23:41:37.199273+00:00"
+    },
+    {
+      "type": "socks5",
       "server": "107.174.194.15",
       "port": 5457,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -54614,6 +54601,19 @@
       "hash": "socks5|107.174.194.15|5457|||",
       "found_at": "2026-07-18T15:01:51.917230+00:00",
       "last_seen": "2026-07-20T20:22:02.859480+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "161.123.93.122",
+      "port": 5852,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 53.54,
+      "tested_at": "2026-08-16T02:42:13.144103+00:00",
+      "is_working": true,
+      "hash": "socks5|161.123.93.122|5852|||",
+      "found_at": "2026-08-16T02:42:17.379020+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -55101,20 +55101,6 @@
       "found_at": "2026-07-04T22:58:31.067612+00:00",
       "last_seen": "2026-08-15T21:21:35.035135+00:00",
       "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "142.111.161.118",
-      "port": 6489,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 54.09,
-      "tested_at": "2026-07-24T15:26:31.041760+00:00",
-      "is_working": true,
-      "hash": "socks5|142.111.161.118|6489|||",
-      "found_at": "2026-07-24T15:26:35.455400+00:00",
-      "last_seen": "2026-12-07T04:03:20.514965+00:00",
-      "sent_to_telegram": true,
-      "sent_at": "2026-08-13T23:41:37.199273+00:00"
     },
     {
       "type": "socks5",
@@ -55726,19 +55712,6 @@
       "hash": "socks5|31.57.41.71|5647|||",
       "found_at": "2026-06-07T21:15:17.521174+00:00",
       "last_seen": "2026-06-07T22:38:22.951872+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "68.71.249.158",
-      "port": 4145,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 54.68,
-      "tested_at": "2026-05-28T12:28:29.290779+00:00",
-      "is_working": true,
-      "hash": "socks5|68.71.249.158|4145|||",
-      "found_at": "2026-05-28T12:28:36.422289+00:00",
-      "last_seen": "2026-11-30T23:33:17.239952+00:00",
       "sent_to_telegram": false
     },
     {
@@ -60470,6 +60443,20 @@
     },
     {
       "type": "socks5",
+      "server": "104.207.46.53",
+      "port": 3129,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 59.37,
+      "tested_at": "2026-08-12T17:29:35.086510+00:00",
+      "is_working": true,
+      "hash": "socks5|104.207.46.53|3129|||",
+      "found_at": "2026-08-12T17:29:40.996948+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": true,
+      "sent_at": "2026-08-17T01:18:04.733690+00:00"
+    },
+    {
+      "type": "socks5",
       "server": "206.206.119.217",
       "port": 6128,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -60869,19 +60856,6 @@
       "hash": "socks5|199.188.93.214|9000|||",
       "found_at": "2026-06-07T11:10:19.981698+00:00",
       "last_seen": "2026-06-14T08:32:29.058996+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "103.88.234.239",
-      "port": 40004,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 59.72,
-      "tested_at": "2026-09-17T03:50:25.648710+00:00",
-      "is_working": true,
-      "hash": "socks5|103.88.234.239|40004|||",
-      "found_at": "2026-09-17T03:50:34.156181+00:00",
-      "last_seen": "2026-12-06T15:53:47.149921+00:00",
       "sent_to_telegram": false
     },
     {
@@ -63251,19 +63225,6 @@
     },
     {
       "type": "socks5",
-      "server": "192.252.214.20",
-      "port": 15864,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 61.87,
-      "tested_at": "2026-05-29T10:30:17.935982+00:00",
-      "is_working": true,
-      "hash": "socks5|192.252.214.20|15864|||",
-      "found_at": "2026-05-29T10:30:25.968924+00:00",
-      "last_seen": "2026-12-04T17:45:38.014092+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "199.168.131.234",
       "port": 8080,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -63665,6 +63626,19 @@
       "hash": "socks5|69.174.54.3|11869|||",
       "found_at": "2026-10-02T10:41:53.019431+00:00",
       "last_seen": "2026-10-02T10:41:53.019431+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "45.39.105.210",
+      "port": 7621,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 62.31,
+      "tested_at": "2026-08-15T19:27:49.574290+00:00",
+      "is_working": true,
+      "hash": "socks5|45.39.105.210|7621|||",
+      "found_at": "2026-08-15T19:27:58.109557+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -66737,19 +66711,6 @@
     },
     {
       "type": "socks5",
-      "server": "192.252.220.92",
-      "port": 17328,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 64.91,
-      "tested_at": "2026-06-04T12:28:23.854959+00:00",
-      "is_working": true,
-      "hash": "socks5|192.252.220.92|17328|||",
-      "found_at": "2026-06-04T12:28:32.563159+00:00",
-      "last_seen": "2026-12-05T00:42:38.405194+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "192.177.87.197",
       "port": 6043,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -69268,19 +69229,6 @@
     },
     {
       "type": "socks5",
-      "server": "161.123.93.122",
-      "port": 5852,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 66.69,
-      "tested_at": "2026-08-16T02:42:13.144103+00:00",
-      "is_working": true,
-      "hash": "socks5|161.123.93.122|5852|||",
-      "found_at": "2026-08-16T02:42:17.379020+00:00",
-      "last_seen": "2026-11-17T08:59:46.165170+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "172.120.102.70",
       "port": 6230,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -71547,19 +71495,6 @@
     },
     {
       "type": "socks5",
-      "server": "184.170.245.148",
-      "port": 4145,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 68.42,
-      "tested_at": "2026-06-05T21:08:36.668672+00:00",
-      "is_working": true,
-      "hash": "socks5|184.170.245.148|4145|||",
-      "found_at": "2026-06-05T21:08:41.151047+00:00",
-      "last_seen": "2026-12-05T00:42:38.405194+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "136.0.108.165",
       "port": 5841,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -72400,6 +72335,19 @@
     },
     {
       "type": "socks5",
+      "server": "198.37.118.202",
+      "port": 5661,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 69.19,
+      "tested_at": "2026-08-09T15:01:16.992379+00:00",
+      "is_working": true,
+      "hash": "socks5|198.37.118.202|5661|||",
+      "found_at": "2026-08-09T15:01:21.173562+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "142.147.242.69",
       "port": 6048,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -72908,19 +72856,6 @@
       "hash": "socks5|65.111.11.108|3129|||",
       "found_at": "2026-07-01T21:06:56.694345+00:00",
       "last_seen": "2026-07-01T21:06:56.694345+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "142.54.236.97",
-      "port": 4145,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 69.6,
-      "tested_at": "2026-06-07T22:38:14.809656+00:00",
-      "is_working": true,
-      "hash": "socks5|142.54.236.97|4145|||",
-      "found_at": "2026-06-07T22:38:22.951872+00:00",
-      "last_seen": "2026-12-04T08:53:20.142414+00:00",
       "sent_to_telegram": false
     },
     {
@@ -74782,19 +74717,6 @@
     },
     {
       "type": "socks5",
-      "server": "98.181.137.83",
-      "port": 4145,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 70.99,
-      "tested_at": "2026-06-01T06:59:12.325273+00:00",
-      "is_working": true,
-      "hash": "socks5|98.181.137.83|4145|||",
-      "found_at": "2026-06-01T06:59:17.617268+00:00",
-      "last_seen": "2026-12-03T15:40:11.027737+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "216.26.230.18",
       "port": 3129,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -75487,6 +75409,19 @@
     },
     {
       "type": "socks5",
+      "server": "82.22.235.119",
+      "port": 6925,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 71.75,
+      "tested_at": "2026-06-12T11:02:30.406168+00:00",
+      "is_working": true,
+      "hash": "socks5|82.22.235.119|6925|||",
+      "found_at": "2026-06-12T11:02:34.439787+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "89.249.193.230",
       "port": 5968,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -75782,19 +75717,6 @@
       "hash": "socks5|142.54.237.38|4145|||",
       "found_at": "2026-06-01T18:39:46.892203+00:00",
       "last_seen": "2026-12-03T15:40:11.027737+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "45.187.6.103",
-      "port": 8080,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 72.07,
-      "tested_at": "2026-06-17T12:17:53.876419+00:00",
-      "is_working": true,
-      "hash": "socks5|45.187.6.103|8080|||",
-      "found_at": "2026-06-17T12:18:01.928545+00:00",
-      "last_seen": "2026-12-06T15:53:47.149921+00:00",
       "sent_to_telegram": false
     },
     {
@@ -76169,6 +76091,20 @@
       "found_at": "2026-07-01T22:47:18.179077+00:00",
       "last_seen": "2026-08-01T02:52:46.700800+00:00",
       "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "38.154.233.235",
+      "port": 5645,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 72.34,
+      "tested_at": "2026-07-03T21:08:16.676222+00:00",
+      "is_working": true,
+      "hash": "socks5|38.154.233.235|5645|||",
+      "found_at": "2026-07-03T21:08:24.444791+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": true,
+      "sent_at": "2026-08-17T08:43:55.200654+00:00"
     },
     {
       "type": "socks5",
@@ -77056,19 +76992,6 @@
       "hash": "socks5|154.6.11.223|5692|||",
       "found_at": "2026-07-04T19:15:32.168614+00:00",
       "last_seen": "2026-07-25T09:17:54.637416+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "82.22.235.119",
-      "port": 6925,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 73.37,
-      "tested_at": "2026-06-12T11:02:30.406168+00:00",
-      "is_working": true,
-      "hash": "socks5|82.22.235.119|6925|||",
-      "found_at": "2026-06-12T11:02:34.439787+00:00",
-      "last_seen": "2026-11-30T10:20:02.436611+00:00",
       "sent_to_telegram": false
     },
     {
@@ -80757,6 +80680,19 @@
       "hash": "socks5|31.58.18.140|6409|||",
       "found_at": "2026-06-20T20:16:18.015184+00:00",
       "last_seen": "2026-07-27T03:56:21.436652+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "38.154.204.54",
+      "port": 8095,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 76.6,
+      "tested_at": "2026-08-11T13:53:57.668193+00:00",
+      "is_working": true,
+      "hash": "socks5|38.154.204.54|8095|||",
+      "found_at": "2026-08-11T13:54:06.077452+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -84826,19 +84762,6 @@
     },
     {
       "type": "socks5",
-      "server": "8.211.200.183",
-      "port": 8081,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 81.32,
-      "tested_at": "2026-05-29T06:16:05.052045+00:00",
-      "is_working": true,
-      "hash": "socks5|8.211.200.183|8081|||",
-      "found_at": "2026-05-29T06:16:08.986468+00:00",
-      "last_seen": "2026-12-06T15:53:47.149921+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "104.219.236.127",
       "port": 1080,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -85230,19 +85153,6 @@
     },
     {
       "type": "socks5",
-      "server": "107.174.30.94",
-      "port": 1080,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 81.79,
-      "tested_at": "2026-10-04T13:45:49.275003+00:00",
-      "is_working": true,
-      "hash": "socks5|107.174.30.94|1080|||",
-      "found_at": "2026-10-04T13:45:54.789535+00:00",
-      "last_seen": "2026-12-06T22:39:57.386437+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "192.252.208.70",
       "port": 14282,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -85357,19 +85267,6 @@
       "hash": "socks5|93.183.88.197|9054|||",
       "found_at": "2026-07-29T06:31:49.682541+00:00",
       "last_seen": "2026-08-15T04:32:02.218966+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "8.211.194.85",
-      "port": 443,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 82.01,
-      "tested_at": "2026-06-26T20:47:34.637180+00:00",
-      "is_working": true,
-      "hash": "socks5|8.211.194.85|443|||",
-      "found_at": "2026-06-26T20:47:43.896169+00:00",
-      "last_seen": "2026-12-06T15:53:47.149921+00:00",
       "sent_to_telegram": false
     },
     {
@@ -85696,19 +85593,6 @@
       "hash": "socks5|185.226.207.84|5633|||",
       "found_at": "2026-06-28T18:45:34.252152+00:00",
       "last_seen": "2026-08-15T03:39:34.527824+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "192.252.214.17",
-      "port": 4145,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 82.35,
-      "tested_at": "2026-05-31T12:12:33.606743+00:00",
-      "is_working": true,
-      "hash": "socks5|192.252.214.17|4145|||",
-      "found_at": "2026-05-31T12:12:38.021780+00:00",
-      "last_seen": "2026-12-07T04:03:20.514965+00:00",
       "sent_to_telegram": false
     },
     {
@@ -86568,19 +86452,6 @@
       "hash": "socks5|145.223.46.29|5579|||",
       "found_at": "2026-08-09T15:58:02.678773+00:00",
       "last_seen": "2026-08-09T15:58:02.678773+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "192.252.211.197",
-      "port": 14921,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 83.24,
-      "tested_at": "2026-06-06T16:40:18.390266+00:00",
-      "is_working": true,
-      "hash": "socks5|192.252.211.197|14921|||",
-      "found_at": "2026-06-06T16:40:26.514571+00:00",
-      "last_seen": "2026-12-06T22:39:57.386437+00:00",
       "sent_to_telegram": false
     },
     {
@@ -103037,19 +102908,6 @@
     },
     {
       "type": "socks5",
-      "server": "72.195.34.60",
-      "port": 27391,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 87.58,
-      "tested_at": "2026-06-03T00:28:16.371083+00:00",
-      "is_working": true,
-      "hash": "socks5|72.195.34.60|27391|||",
-      "found_at": "2026-06-03T00:28:20.332274+00:00",
-      "last_seen": "2026-11-30T23:33:17.239952+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "45.74.31.46",
       "port": 4858,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -103228,19 +103086,6 @@
       "hash": "socks5|45.74.31.25|6294|||",
       "found_at": "2026-09-29T02:11:49.540483+00:00",
       "last_seen": "2026-09-29T02:11:49.540483+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "174.64.199.79",
-      "port": 4145,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 87.65,
-      "tested_at": "2026-05-27T16:49:13.521529+00:00",
-      "is_working": true,
-      "hash": "socks5|174.64.199.79|4145|||",
-      "found_at": "2026-05-27T16:49:18.177467+00:00",
-      "last_seen": "2026-12-01T14:46:18.169768+00:00",
       "sent_to_telegram": false
     },
     {
@@ -106712,19 +106557,6 @@
       "hash": "socks5|206.123.156.236|24469|||",
       "found_at": "2026-07-12T22:51:10.443801+00:00",
       "last_seen": "2026-07-12T22:51:10.443801+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "62.84.245.79",
-      "port": 80,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 88.65,
-      "tested_at": "2026-06-28T23:03:15.261220+00:00",
-      "is_working": true,
-      "hash": "socks5|62.84.245.79|80|||",
-      "found_at": "2026-06-28T23:03:23.434353+00:00",
-      "last_seen": "2026-11-18T17:50:58.342629+00:00",
       "sent_to_telegram": false
     },
     {
@@ -133149,19 +132981,6 @@
     },
     {
       "type": "socks5",
-      "server": "98.175.31.195",
-      "port": 4145,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 92.61,
-      "tested_at": "2026-06-03T00:28:10.219348+00:00",
-      "is_working": true,
-      "hash": "socks5|98.175.31.195|4145|||",
-      "found_at": "2026-06-03T00:28:20.332274+00:00",
-      "last_seen": "2026-12-07T15:59:14.990742+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "206.123.156.217",
       "port": 4357,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -139859,20 +139678,6 @@
       "sent_to_telegram": false
     },
     {
-      "type": "mtproto",
-      "server": "87.248.144.159",
-      "port": 8880,
-      "secret": "dd1603010200010001fc030386e24c3add",
-      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
-      "latency_ms": 94.0,
-      "tested_at": "2026-11-29T09:56:04.723849+00:00",
-      "is_working": true,
-      "hash": "mtproto|87.248.144.159|8880|dd1603010200010001fc030386e24c3add||",
-      "found_at": "2026-11-29T09:56:08.960128+00:00",
-      "last_seen": "2026-11-29T09:56:08.960128+00:00",
-      "sent_to_telegram": false
-    },
-    {
       "type": "socks5",
       "server": "206.123.156.234",
       "port": 6128,
@@ -141331,19 +141136,6 @@
       "hash": "socks5|206.123.156.215|4684|||",
       "found_at": "2026-07-04T21:31:23.606747+00:00",
       "last_seen": "2026-07-25T18:02:17.797230+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "72.195.114.184",
-      "port": 4145,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 94.33,
-      "tested_at": "2026-06-03T00:28:10.222452+00:00",
-      "is_working": true,
-      "hash": "socks5|72.195.114.184|4145|||",
-      "found_at": "2026-06-03T00:28:20.332274+00:00",
-      "last_seen": "2026-12-05T17:47:44.517537+00:00",
       "sent_to_telegram": false
     },
     {
@@ -146996,19 +146788,6 @@
     },
     {
       "type": "socks5",
-      "server": "199.66.182.232",
-      "port": 4145,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 95.56,
-      "tested_at": "2026-08-21T23:49:06.993601+00:00",
-      "is_working": true,
-      "hash": "socks5|199.66.182.232|4145|||",
-      "found_at": "2026-08-21T23:49:11.224957+00:00",
-      "last_seen": "2026-12-07T04:03:20.514965+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "206.123.156.236",
       "port": 4933,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -152158,20 +151937,6 @@
       "sent_to_telegram": false
     },
     {
-      "type": "mtproto",
-      "server": "148.251.77.157",
-      "port": 8443,
-      "secret": "dd104462821249bd7ac519130220c25d09",
-      "source": "https://raw.githubusercontent.com/Grim1313/mtproto-for-telegram/master/all_proxies.txt",
-      "latency_ms": 96.8,
-      "tested_at": "2026-11-28T03:44:48.855687+00:00",
-      "is_working": true,
-      "hash": "mtproto|148.251.77.157|8443|dd104462821249bd7ac519130220c25d09||",
-      "found_at": "2026-11-28T03:44:53.195213+00:00",
-      "last_seen": "2026-11-28T03:44:53.195213+00:00",
-      "sent_to_telegram": false
-    },
-    {
       "type": "socks5",
       "server": "206.123.156.236",
       "port": 5173,
@@ -154062,19 +153827,6 @@
       "hash": "socks5|206.123.156.229|5017|||",
       "found_at": "2026-06-20T04:52:23.002999+00:00",
       "last_seen": "2026-06-20T04:52:23.002999+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "49.13.22.249",
-      "port": 10802,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 97.22,
-      "tested_at": "2026-09-16T23:36:43.824238+00:00",
-      "is_working": true,
-      "hash": "socks5|49.13.22.249|10802|||",
-      "found_at": "2026-09-16T23:36:52.520587+00:00",
-      "last_seen": "2026-12-05T17:47:44.517537+00:00",
       "sent_to_telegram": false
     },
     {
@@ -156228,6 +155980,19 @@
     },
     {
       "type": "socks5",
+      "server": "139.162.78.109",
+      "port": 1080,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 97.86,
+      "tested_at": "2026-10-03T06:06:11.974768+00:00",
+      "is_working": true,
+      "hash": "socks5|139.162.78.109|1080|||",
+      "found_at": "2026-10-03T06:06:20.362280+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "206.123.156.223",
       "port": 7297,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -157742,19 +157507,6 @@
     },
     {
       "type": "socks5",
-      "server": "49.13.22.249",
-      "port": 10806,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 98.28,
-      "tested_at": "2026-09-19T01:25:26.696169+00:00",
-      "is_working": true,
-      "hash": "socks5|49.13.22.249|10806|||",
-      "found_at": "2026-09-19T01:25:35.030393+00:00",
-      "last_seen": "2026-10-18T08:16:48.688577+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "155.254.38.173",
       "port": 5849,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -159173,20 +158925,6 @@
       "sent_to_telegram": false
     },
     {
-      "type": "mtproto",
-      "server": "79.137.196.223",
-      "port": 21443,
-      "secret": "ee70d02df07ecb5669b6eb010aba55eab07777772e636c6f7564666c6172652e636f6d",
-      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
-      "latency_ms": 98.65,
-      "tested_at": "2026-10-17T13:05:49.066700+00:00",
-      "is_working": true,
-      "hash": "mtproto|79.137.196.223|21443|ee70d02df07ecb5669b6eb010aba55eab07777772e636c6f7564666c6172652e636f6d||",
-      "found_at": "2026-10-17T13:05:57.521874+00:00",
-      "last_seen": "2026-12-05T17:47:44.517537+00:00",
-      "sent_to_telegram": false
-    },
-    {
       "type": "socks5",
       "server": "206.123.156.231",
       "port": 10973,
@@ -160109,6 +159847,19 @@
       "hash": "socks5|45.74.31.30|5291|||",
       "found_at": "2026-09-12T18:35:56.763277+00:00",
       "last_seen": "2026-09-12T18:35:56.763277+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "35.78.212.217",
+      "port": 32053,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 98.92,
+      "tested_at": "2026-07-22T22:04:19.228112+00:00",
+      "is_working": true,
+      "hash": "socks5|35.78.212.217|32053|||",
+      "found_at": "2026-07-22T22:04:27.528231+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -167427,6 +167178,19 @@
     },
     {
       "type": "socks5",
+      "server": "8.221.139.222",
+      "port": 17,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 100.65,
+      "tested_at": "2026-06-08T14:34:49.480012+00:00",
+      "is_working": true,
+      "hash": "socks5|8.221.139.222|17|||",
+      "found_at": "2026-06-08T14:34:53.631752+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "104.207.53.197",
       "port": 3129,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -168205,6 +167969,19 @@
       "hash": "socks5|31.56.19.26|1080|||",
       "found_at": "2026-11-25T00:00:22.887555+00:00",
       "last_seen": "2026-11-28T20:46:33.824135+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "47.74.46.81",
+      "port": 10000,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 100.82,
+      "tested_at": "2026-05-27T22:56:57.580403+00:00",
+      "is_working": true,
+      "hash": "socks5|47.74.46.81|10000|||",
+      "found_at": "2026-05-27T22:57:04.602088+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -171349,6 +171126,19 @@
     },
     {
       "type": "socks5",
+      "server": "192.252.211.197",
+      "port": 14921,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 101.56,
+      "tested_at": "2026-06-06T16:40:18.390266+00:00",
+      "is_working": true,
+      "hash": "socks5|192.252.211.197|14921|||",
+      "found_at": "2026-06-06T16:40:26.514571+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "206.123.156.211",
       "port": 5440,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -174150,6 +173940,19 @@
     },
     {
       "type": "socks5",
+      "server": "192.252.214.20",
+      "port": 15864,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 102.1,
+      "tested_at": "2026-05-29T10:30:17.935982+00:00",
+      "is_working": true,
+      "hash": "socks5|192.252.214.20|15864|||",
+      "found_at": "2026-05-29T10:30:25.968924+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "206.123.156.224",
       "port": 10285,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -175630,6 +175433,19 @@
       "hash": "socks5|45.74.31.42|8099|||",
       "found_at": "2026-08-26T18:15:18.761280+00:00",
       "last_seen": "2026-10-24T21:25:32.234046+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "47.91.29.151",
+      "port": 8081,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 102.32,
+      "tested_at": "2026-05-29T20:27:51.586246+00:00",
+      "is_working": true,
+      "hash": "socks5|47.91.29.151|8081|||",
+      "found_at": "2026-05-29T20:27:56.243060+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -184381,19 +184197,6 @@
       "hash": "socks5|45.74.31.46|6744|||",
       "found_at": "2026-10-24T18:37:17.643729+00:00",
       "last_seen": "2026-10-24T18:37:17.643729+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "8.209.96.245",
-      "port": 80,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 103.78,
-      "tested_at": "2026-07-29T21:29:29.335676+00:00",
-      "is_working": true,
-      "hash": "socks5|8.209.96.245|80|||",
-      "found_at": "2026-07-29T21:29:37.042489+00:00",
-      "last_seen": "2026-11-29T09:56:08.960128+00:00",
       "sent_to_telegram": false
     },
     {
@@ -193648,19 +193451,6 @@
     },
     {
       "type": "socks5",
-      "server": "194.1.188.8",
-      "port": 60606,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 105.49,
-      "tested_at": "2026-08-25T09:35:51.545179+00:00",
-      "is_working": true,
-      "hash": "socks5|194.1.188.8|60606|||",
-      "found_at": "2026-08-25T09:35:54.129662+00:00",
-      "last_seen": "2026-11-28T03:44:53.195213+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "206.123.156.218",
       "port": 6935,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -195128,6 +194918,19 @@
       "hash": "socks5|45.74.31.41|6883|||",
       "found_at": "2026-11-21T22:51:15.891288+00:00",
       "last_seen": "2026-11-21T22:51:15.891288+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "184.170.245.148",
+      "port": 4145,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 105.73,
+      "tested_at": "2026-06-05T21:08:36.668672+00:00",
+      "is_working": true,
+      "hash": "socks5|184.170.245.148|4145|||",
+      "found_at": "2026-06-05T21:08:41.151047+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -197395,20 +197198,6 @@
       "sent_to_telegram": false
     },
     {
-      "type": "mtproto",
-      "server": "85.133.199.22",
-      "port": 8443,
-      "secret": "104462821249bd7ac519130220c25d09",
-      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
-      "latency_ms": 106.01,
-      "tested_at": "2026-11-27T21:52:34.795136+00:00",
-      "is_working": true,
-      "hash": "mtproto|85.133.199.22|8443|104462821249bd7ac519130220c25d09||",
-      "found_at": "2026-11-27T21:52:39.146023+00:00",
-      "last_seen": "2026-12-05T17:47:44.517537+00:00",
-      "sent_to_telegram": false
-    },
-    {
       "type": "socks5",
       "server": "45.74.31.30",
       "port": 30368,
@@ -198031,6 +197820,19 @@
       "hash": "socks5|206.123.156.229|5144|||",
       "found_at": "2026-07-15T08:12:26.371239+00:00",
       "last_seen": "2026-07-15T08:12:26.371239+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "192.252.214.17",
+      "port": 4145,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 106.1,
+      "tested_at": "2026-05-31T12:12:33.606743+00:00",
+      "is_working": true,
+      "hash": "socks5|192.252.214.17|4145|||",
+      "found_at": "2026-05-31T12:12:38.021780+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -200775,19 +200577,6 @@
       "hash": "socks5|45.74.31.22|11832|||",
       "found_at": "2026-09-17T09:16:10.034008+00:00",
       "last_seen": "2026-09-17T09:16:10.034008+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "184.178.172.25",
-      "port": 15291,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 106.57,
-      "tested_at": "2026-06-01T18:39:42.322350+00:00",
-      "is_working": true,
-      "hash": "socks5|184.178.172.25|15291|||",
-      "found_at": "2026-06-01T18:39:46.892203+00:00",
-      "last_seen": "2026-12-07T04:03:20.514965+00:00",
       "sent_to_telegram": false
     },
     {
@@ -207646,19 +207435,6 @@
       "hash": "socks5|107.191.62.162|1080|||",
       "found_at": "2026-10-27T19:52:14.238945+00:00",
       "last_seen": "2026-10-27T19:52:14.238945+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "47.74.46.81",
-      "port": 10000,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 107.75,
-      "tested_at": "2026-05-27T22:56:57.580403+00:00",
-      "is_working": true,
-      "hash": "socks5|47.74.46.81|10000|||",
-      "found_at": "2026-05-27T22:57:04.602088+00:00",
-      "last_seen": "2026-11-26T20:24:58.965289+00:00",
       "sent_to_telegram": false
     },
     {
@@ -218611,19 +218387,6 @@
     },
     {
       "type": "socks5",
-      "server": "184.182.240.12",
-      "port": 4145,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 110.0,
-      "tested_at": "2026-05-29T22:13:36.839598+00:00",
-      "is_working": true,
-      "hash": "socks5|184.182.240.12|4145|||",
-      "found_at": "2026-05-29T22:13:41.071928+00:00",
-      "last_seen": "2026-11-28T12:45:28.078128+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "206.123.156.227",
       "port": 8814,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -224004,19 +223767,6 @@
       "hash": "socks5|45.74.31.42|5025|||",
       "found_at": "2026-11-03T11:40:57.159188+00:00",
       "last_seen": "2026-11-03T11:40:57.159188+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "107.181.148.223",
-      "port": 6083,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 111.08,
-      "tested_at": "2026-07-05T16:34:20.891275+00:00",
-      "is_working": true,
-      "hash": "socks5|107.181.148.223|6083|||",
-      "found_at": "2026-07-05T16:34:28.505984+00:00",
-      "last_seen": "2026-12-07T15:59:14.990742+00:00",
       "sent_to_telegram": false
     },
     {
@@ -231725,6 +231475,19 @@
     },
     {
       "type": "socks5",
+      "server": "199.66.182.232",
+      "port": 4145,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 112.82,
+      "tested_at": "2026-08-21T23:49:06.993601+00:00",
+      "is_working": true,
+      "hash": "socks5|199.66.182.232|4145|||",
+      "found_at": "2026-08-21T23:49:11.224957+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "206.123.156.236",
       "port": 6180,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -233287,19 +233050,6 @@
       "hash": "socks5|45.74.31.42|5219|||",
       "found_at": "2026-09-12T23:10:20.177907+00:00",
       "last_seen": "2026-09-12T23:10:20.177907+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "184.178.172.23",
-      "port": 4145,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 113.17,
-      "tested_at": "2026-06-06T22:36:36.214094+00:00",
-      "is_working": true,
-      "hash": "socks5|184.178.172.23|4145|||",
-      "found_at": "2026-06-06T22:36:40.169065+00:00",
-      "last_seen": "2026-12-07T04:03:20.514965+00:00",
       "sent_to_telegram": false
     },
     {
@@ -239373,19 +239123,6 @@
       "hash": "socks5|5.255.99.75|1080|||",
       "found_at": "2026-06-07T00:05:09.745654+00:00",
       "last_seen": "2026-11-06T03:33:16.664996+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "47.91.29.151",
-      "port": 8081,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 114.68,
-      "tested_at": "2026-05-29T20:27:51.586246+00:00",
-      "is_working": true,
-      "hash": "socks5|47.91.29.151|8081|||",
-      "found_at": "2026-05-29T20:27:56.243060+00:00",
-      "last_seen": "2026-08-23T18:30:45.387857+00:00",
       "sent_to_telegram": false
     },
     {
@@ -245549,19 +245286,6 @@
       "hash": "socks5|45.74.31.42|6758|||",
       "found_at": "2026-10-23T11:57:08.050576+00:00",
       "last_seen": "2026-10-23T11:57:08.050576+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "185.226.207.120",
-      "port": 5669,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 116.35,
-      "tested_at": "2026-06-11T07:14:53.435116+00:00",
-      "is_working": true,
-      "hash": "socks5|185.226.207.120|5669|||",
-      "found_at": "2026-06-11T07:14:57.400066+00:00",
-      "last_seen": "2026-12-05T23:53:15.978741+00:00",
       "sent_to_telegram": false
     },
     {
@@ -259040,6 +258764,19 @@
       "sent_to_telegram": false
     },
     {
+      "type": "socks5",
+      "server": "184.182.240.12",
+      "port": 4145,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 119.46,
+      "tested_at": "2026-05-29T22:13:36.839598+00:00",
+      "is_working": true,
+      "hash": "socks5|184.182.240.12|4145|||",
+      "found_at": "2026-05-29T22:13:41.071928+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
       "type": "mtproto",
       "server": "95.217.27.56",
       "port": 8080,
@@ -265988,19 +265725,6 @@
     },
     {
       "type": "socks5",
-      "server": "184.181.217.220",
-      "port": 4145,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 121.28,
-      "tested_at": "2026-06-01T22:11:45.151914+00:00",
-      "is_working": true,
-      "hash": "socks5|184.181.217.220|4145|||",
-      "found_at": "2026-06-01T22:11:53.298366+00:00",
-      "last_seen": "2026-12-05T08:50:09.533584+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "45.74.31.40",
       "port": 9697,
       "source": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies.json",
@@ -269760,19 +269484,6 @@
     },
     {
       "type": "socks5",
-      "server": "8.211.42.167",
-      "port": 81,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 122.42,
-      "tested_at": "2026-06-08T23:47:28.331530+00:00",
-      "is_working": true,
-      "hash": "socks5|8.211.42.167|81|||",
-      "found_at": "2026-06-08T23:47:36.489867+00:00",
-      "last_seen": "2026-12-07T15:59:14.990742+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "72.56.125.127",
       "port": 444,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -270056,19 +269767,6 @@
       "hash": "socks5|206.123.156.228|8125|||",
       "found_at": "2026-07-19T21:53:56.495967+00:00",
       "last_seen": "2026-07-19T21:53:56.495967+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "79.174.12.190",
-      "port": 80,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 122.5,
-      "tested_at": "2026-06-14T21:14:32.074738+00:00",
-      "is_working": true,
-      "hash": "socks5|79.174.12.190|80|||",
-      "found_at": "2026-06-14T21:14:39.983927+00:00",
-      "last_seen": "2026-11-29T09:56:08.960128+00:00",
       "sent_to_telegram": false
     },
     {
@@ -273226,19 +272924,6 @@
     },
     {
       "type": "socks5",
-      "server": "8.211.42.167",
-      "port": 80,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 123.4,
-      "tested_at": "2026-06-11T16:05:06.795273+00:00",
-      "is_working": true,
-      "hash": "socks5|8.211.42.167|80|||",
-      "found_at": "2026-06-11T16:05:14.849638+00:00",
-      "last_seen": "2026-12-06T06:14:07.723779+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "89.110.69.231",
       "port": 30459,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -273549,20 +273234,6 @@
       "hash": "socks5|45.74.31.46|6852|||",
       "found_at": "2026-10-24T23:32:37.875107+00:00",
       "last_seen": "2026-10-28T10:45:54.945138+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "mtproto",
-      "server": "139.162.185.240",
-      "port": 443,
-      "secret": "ee0c19d0d9e710accc359cdc2b1b3939ef3133392d3136322d3138352d3234302e6261636b6e616d652e696f",
-      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
-      "latency_ms": 123.45,
-      "tested_at": "2026-12-07T15:59:06.659578+00:00",
-      "is_working": true,
-      "hash": "mtproto|139.162.185.240|443|ee0c19d0d9e710accc359cdc2b1b3939ef3133392d3136322d3138352d3234302e6261636b6e616d652e696f||",
-      "found_at": "2026-12-07T15:59:14.990742+00:00",
-      "last_seen": "2026-12-07T15:59:14.990742+00:00",
       "sent_to_telegram": false
     },
     {
@@ -275090,19 +274761,6 @@
     },
     {
       "type": "socks5",
-      "server": "5.75.133.113",
-      "port": 10802,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 123.87,
-      "tested_at": "2026-09-27T00:47:41.611627+00:00",
-      "is_working": true,
-      "hash": "socks5|5.75.133.113|10802|||",
-      "found_at": "2026-09-27T00:47:45.734715+00:00",
-      "last_seen": "2026-11-23T06:12:13.020541+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "206.123.156.207",
       "port": 15684,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -275229,6 +274887,19 @@
       "hash": "socks5|45.74.31.23|6268|||",
       "found_at": "2026-10-04T01:51:15.911079+00:00",
       "last_seen": "2026-10-04T01:51:15.911079+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "183.106.215.208",
+      "port": 1080,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 123.9,
+      "tested_at": "2026-10-06T09:14:29.086883+00:00",
+      "is_working": true,
+      "hash": "socks5|183.106.215.208|1080|||",
+      "found_at": "2026-10-06T09:14:37.736459+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -277240,20 +276911,6 @@
       "hash": "socks5|45.43.81.237|5884|||",
       "found_at": "2026-08-12T02:00:31.173058+00:00",
       "last_seen": "2026-08-12T02:00:31.173058+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "mtproto",
-      "server": "5.222.76.65",
-      "port": 8443,
-      "secret": "1603010200010001fc030386e24c3add",
-      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
-      "latency_ms": 124.5,
-      "tested_at": "2026-12-06T15:53:38.579250+00:00",
-      "is_working": true,
-      "hash": "mtproto|5.222.76.65|8443|1603010200010001fc030386e24c3add||",
-      "found_at": "2026-12-06T15:53:47.149921+00:00",
-      "last_seen": "2026-12-06T15:53:47.149921+00:00",
       "sent_to_telegram": false
     },
     {
@@ -282813,6 +282470,19 @@
     },
     {
       "type": "socks5",
+      "server": "184.181.217.220",
+      "port": 4145,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 126.23,
+      "tested_at": "2026-06-01T22:11:45.151914+00:00",
+      "is_working": true,
+      "hash": "socks5|184.181.217.220|4145|||",
+      "found_at": "2026-06-01T22:11:53.298366+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "206.123.156.228",
       "port": 4470,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -283228,6 +282898,19 @@
       "hash": "socks5|45.74.31.25|6416|||",
       "found_at": "2026-09-29T20:08:52.697264+00:00",
       "last_seen": "2026-09-29T20:08:52.697264+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "8.220.204.92",
+      "port": 5060,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 126.32,
+      "tested_at": "2026-07-02T11:07:32.426464+00:00",
+      "is_working": true,
+      "hash": "socks5|8.220.204.92|5060|||",
+      "found_at": "2026-07-02T11:07:40.748446+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -285061,19 +284744,6 @@
       "hash": "socks5|206.123.156.217|6418|||",
       "found_at": "2026-07-07T21:55:41.288650+00:00",
       "last_seen": "2026-07-07T21:55:41.288650+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "47.91.89.3",
-      "port": 8040,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 126.86,
-      "tested_at": "2026-06-18T09:54:37.335168+00:00",
-      "is_working": true,
-      "hash": "socks5|47.91.89.3|8040|||",
-      "found_at": "2026-06-18T09:54:46.332292+00:00",
-      "last_seen": "2026-12-07T15:59:14.990742+00:00",
       "sent_to_telegram": false
     },
     {
@@ -287721,19 +287391,6 @@
     },
     {
       "type": "socks5",
-      "server": "47.91.89.3",
-      "port": 115,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 127.6,
-      "tested_at": "2026-06-04T16:02:43.182412+00:00",
-      "is_working": true,
-      "hash": "socks5|47.91.89.3|115|||",
-      "found_at": "2026-06-04T16:02:48.135841+00:00",
-      "last_seen": "2026-12-07T15:59:14.990742+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "206.123.156.230",
       "port": 10018,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -288840,20 +288497,6 @@
       "hash": "socks5|37.187.74.125|80|||",
       "found_at": "2026-05-31T12:12:38.021780+00:00",
       "last_seen": "2026-12-05T23:53:15.978741+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "mtproto",
-      "server": "87.248.144.92",
-      "port": 2053,
-      "secret": "79e344818749bd7ac519130220c25d09",
-      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
-      "latency_ms": 127.92,
-      "tested_at": "2026-11-26T20:24:54.888687+00:00",
-      "is_working": true,
-      "hash": "mtproto|87.248.144.92|2053|79e344818749bd7ac519130220c25d09||",
-      "found_at": "2026-11-26T20:24:58.965289+00:00",
-      "last_seen": "2026-11-30T23:33:17.239952+00:00",
       "sent_to_telegram": false
     },
     {
@@ -293913,6 +293556,19 @@
       "hash": "socks5|8.213.128.6|82|||",
       "found_at": "2026-06-11T21:38:16.913360+00:00",
       "last_seen": "2026-08-03T01:06:46.261365+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "208.102.51.6",
+      "port": 58208,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 129.37,
+      "tested_at": "2026-05-31T21:32:20.505993+00:00",
+      "is_working": true,
+      "hash": "socks5|208.102.51.6|58208|||",
+      "found_at": "2026-05-31T21:32:25.343843+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -307691,19 +307347,6 @@
     },
     {
       "type": "socks5",
-      "server": "45.91.55.95",
-      "port": 443,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 132.7,
-      "tested_at": "2026-07-14T18:38:52.511646+00:00",
-      "is_working": true,
-      "hash": "socks5|45.91.55.95|443|||",
-      "found_at": "2026-07-14T18:39:00.406255+00:00",
-      "last_seen": "2026-12-04T08:53:20.142414+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "47.91.89.3",
       "port": 4145,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -310289,19 +309932,6 @@
       "hash": "socks5|104.143.226.90|5693|||",
       "found_at": "2026-07-23T04:51:57.448478+00:00",
       "last_seen": "2026-12-05T08:50:09.533584+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "161.35.90.93",
-      "port": 1081,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 133.24,
-      "tested_at": "2026-08-07T22:36:19.117171+00:00",
-      "is_working": true,
-      "hash": "socks5|161.35.90.93|1081|||",
-      "found_at": "2026-08-07T22:36:27.205020+00:00",
-      "last_seen": "2026-12-02T12:55:45.335881+00:00",
       "sent_to_telegram": false
     },
     {
@@ -314463,20 +314093,6 @@
       "sent_to_telegram": false
     },
     {
-      "type": "mtproto",
-      "server": "baran.goooalir.co.uk",
-      "port": 8443,
-      "secret": "dd104462821249bd7ac519130220c25d09",
-      "source": "https://raw.githubusercontent.com/Grim1313/mtproto-for-telegram/master/all_proxies.txt",
-      "latency_ms": 134.1,
-      "tested_at": "2026-09-05T16:35:01.514882+00:00",
-      "is_working": true,
-      "hash": "mtproto|baran.goooalir.co.uk|8443|dd104462821249bd7ac519130220c25d09||",
-      "found_at": "2026-09-05T16:35:04.981289+00:00",
-      "last_seen": "2026-11-17T18:25:43.033332+00:00",
-      "sent_to_telegram": false
-    },
-    {
       "type": "socks5",
       "server": "206.123.156.210",
       "port": 5241,
@@ -315020,6 +314636,19 @@
       "hash": "socks5|45.74.31.40|4369|||",
       "found_at": "2026-10-28T10:45:54.945138+00:00",
       "last_seen": "2026-10-28T10:45:54.945138+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "81.168.83.208",
+      "port": 1080,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 134.21,
+      "tested_at": "2026-12-07T18:25:42.646695+00:00",
+      "is_working": true,
+      "hash": "socks5|81.168.83.208|1080|||",
+      "found_at": "2026-12-07T18:25:51.143783+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -319621,20 +319250,6 @@
       "sent_to_telegram": false
     },
     {
-      "type": "mtproto",
-      "server": "185.214.101.204",
-      "port": 8443,
-      "secret": "ee4a5fca6f70a8d6f40d48660c7ab8f16c7777772e636c6f7564666c6172652e636f6d",
-      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
-      "latency_ms": 135.39,
-      "tested_at": "2026-12-06T15:53:38.632513+00:00",
-      "is_working": true,
-      "hash": "mtproto|185.214.101.204|8443|ee4a5fca6f70a8d6f40d48660c7ab8f16c7777772e636c6f7564666c6172652e636f6d||",
-      "found_at": "2026-12-06T15:53:47.149921+00:00",
-      "last_seen": "2026-12-07T04:03:20.514965+00:00",
-      "sent_to_telegram": false
-    },
-    {
       "type": "socks5",
       "server": "31.59.20.201",
       "port": 6779,
@@ -323517,19 +323132,6 @@
       "hash": "socks5|45.74.31.22|16024|||",
       "found_at": "2026-10-06T21:07:28.896096+00:00",
       "last_seen": "2026-10-06T21:07:28.896096+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "152.230.215.123",
-      "port": 80,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 136.33,
-      "tested_at": "2026-07-21T16:23:15.693230+00:00",
-      "is_working": true,
-      "hash": "socks5|152.230.215.123|80|||",
-      "found_at": "2026-07-21T16:23:19.206056+00:00",
-      "last_seen": "2026-12-06T22:39:57.386437+00:00",
       "sent_to_telegram": false
     },
     {
@@ -330154,6 +329756,19 @@
     },
     {
       "type": "socks5",
+      "server": "98.181.137.83",
+      "port": 4145,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 137.91,
+      "tested_at": "2026-06-01T06:59:12.325273+00:00",
+      "is_working": true,
+      "hash": "socks5|98.181.137.83|4145|||",
+      "found_at": "2026-06-01T06:59:17.617268+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "8.213.128.6",
       "port": 20000,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -330702,15 +330317,15 @@
     },
     {
       "type": "socks5",
-      "server": "35.78.212.217",
-      "port": 32053,
+      "server": "8.211.200.183",
+      "port": 8081,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
       "latency_ms": 138.02,
-      "tested_at": "2026-07-22T22:04:19.228112+00:00",
+      "tested_at": "2026-05-29T06:16:05.052045+00:00",
       "is_working": true,
-      "hash": "socks5|35.78.212.217|32053|||",
-      "found_at": "2026-07-22T22:04:27.528231+00:00",
-      "last_seen": "2026-12-07T15:59:14.990742+00:00",
+      "hash": "socks5|8.211.200.183|8081|||",
+      "found_at": "2026-05-29T06:16:08.986468+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -331652,6 +331267,19 @@
       "hash": "socks5|45.74.31.42|14117|||",
       "found_at": "2026-10-17T19:03:43.907274+00:00",
       "last_seen": "2026-10-17T19:03:43.907274+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "8.211.200.183",
+      "port": 80,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 138.19,
+      "tested_at": "2026-06-19T20:15:30.307191+00:00",
+      "is_working": true,
+      "hash": "socks5|8.211.200.183|80|||",
+      "found_at": "2026-06-19T20:15:40.631085+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -333771,19 +333399,6 @@
     },
     {
       "type": "socks5",
-      "server": "8.211.200.183",
-      "port": 80,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 138.7,
-      "tested_at": "2026-06-19T20:15:30.307191+00:00",
-      "is_working": true,
-      "hash": "socks5|8.211.200.183|80|||",
-      "found_at": "2026-06-19T20:15:40.631085+00:00",
-      "last_seen": "2026-11-30T10:20:02.436611+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "47.243.59.250",
       "port": 1011,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -333833,6 +333448,19 @@
       "hash": "mtproto|85.133.196.30|8443|104462821249bd7ac519130220c25d09||",
       "found_at": "2026-12-07T04:03:20.514965+00:00",
       "last_seen": "2026-12-07T04:03:20.514965+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "62.84.245.79",
+      "port": 80,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 138.71,
+      "tested_at": "2026-06-28T23:03:15.261220+00:00",
+      "is_working": true,
+      "hash": "socks5|62.84.245.79|80|||",
+      "found_at": "2026-06-28T23:03:23.434353+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -334369,6 +333997,19 @@
       "hash": "socks5|45.74.31.42|7689|||",
       "found_at": "2026-11-10T12:14:10.334957+00:00",
       "last_seen": "2026-11-10T12:14:10.334957+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "8.218.48.35",
+      "port": 8099,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 138.84,
+      "tested_at": "2026-11-19T16:43:01.698965+00:00",
+      "is_working": true,
+      "hash": "socks5|8.218.48.35|8099|||",
+      "found_at": "2026-11-19T16:43:06.276956+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -339291,19 +338932,6 @@
     },
     {
       "type": "socks5",
-      "server": "65.21.212.113",
-      "port": 9050,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 139.99,
-      "tested_at": "2026-06-30T00:15:09.560851+00:00",
-      "is_working": true,
-      "hash": "socks5|65.21.212.113|9050|||",
-      "found_at": "2026-06-30T00:15:17.388697+00:00",
-      "last_seen": "2026-12-06T06:14:07.723779+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "206.123.156.222",
       "port": 4553,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -341362,6 +340990,19 @@
       "hash": "socks5|45.74.31.40|10191|||",
       "found_at": "2026-11-03T19:11:26.407901+00:00",
       "last_seen": "2026-11-03T19:11:26.407901+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "8.211.194.85",
+      "port": 443,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 140.52,
+      "tested_at": "2026-06-26T20:47:34.637180+00:00",
+      "is_working": true,
+      "hash": "socks5|8.211.194.85|443|||",
+      "found_at": "2026-06-26T20:47:43.896169+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -344646,6 +344287,19 @@
     },
     {
       "type": "socks5",
+      "server": "49.0.253.51",
+      "port": 8888,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 141.34,
+      "tested_at": "2026-05-27T22:56:56.171359+00:00",
+      "is_working": true,
+      "hash": "socks5|49.0.253.51|8888|||",
+      "found_at": "2026-05-27T22:57:04.602088+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "31.58.18.28",
       "port": 6297,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -346562,6 +346216,19 @@
     },
     {
       "type": "socks5",
+      "server": "161.35.90.93",
+      "port": 1081,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 141.76,
+      "tested_at": "2026-08-07T22:36:19.117171+00:00",
+      "is_working": true,
+      "hash": "socks5|161.35.90.93|1081|||",
+      "found_at": "2026-08-07T22:36:27.205020+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "45.74.31.47",
       "port": 4151,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -347933,20 +347600,6 @@
       "sent_to_telegram": false
     },
     {
-      "type": "mtproto",
-      "server": "2.31.208.138",
-      "port": 443,
-      "secret": "dd3963c6dc1bc62a71553014979c002ad1",
-      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
-      "latency_ms": 142.1,
-      "tested_at": "2026-12-05T23:53:07.660611+00:00",
-      "is_working": true,
-      "hash": "mtproto|2.31.208.138|443|dd3963c6dc1bc62a71553014979c002ad1||",
-      "found_at": "2026-12-05T23:53:15.978741+00:00",
-      "last_seen": "2026-12-06T06:14:07.723779+00:00",
-      "sent_to_telegram": false
-    },
-    {
       "type": "socks5",
       "server": "162.220.246.82",
       "port": 6366,
@@ -348601,6 +348254,19 @@
     },
     {
       "type": "socks5",
+      "server": "185.226.207.120",
+      "port": 5669,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 142.25,
+      "tested_at": "2026-06-11T07:14:53.435116+00:00",
+      "is_working": true,
+      "hash": "socks5|185.226.207.120|5669|||",
+      "found_at": "2026-06-11T07:14:57.400066+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "107.181.154.73",
       "port": 5751,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -349159,6 +348825,19 @@
       "hash": "socks5|206.123.156.203|5456|||",
       "found_at": "2026-07-17T06:18:05.598784+00:00",
       "last_seen": "2026-07-17T06:18:05.598784+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "72.195.114.184",
+      "port": 4145,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 142.39,
+      "tested_at": "2026-06-03T00:28:10.222452+00:00",
+      "is_working": true,
+      "hash": "socks5|72.195.114.184|4145|||",
+      "found_at": "2026-06-03T00:28:20.332274+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -352274,6 +351953,19 @@
       "hash": "socks5|45.74.31.47|10616|||",
       "found_at": "2026-10-31T22:44:50.735708+00:00",
       "last_seen": "2026-10-31T22:44:50.735708+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "107.181.148.223",
+      "port": 6083,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 143.06,
+      "tested_at": "2026-07-05T16:34:20.891275+00:00",
+      "is_working": true,
+      "hash": "socks5|107.181.148.223|6083|||",
+      "found_at": "2026-07-05T16:34:28.505984+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -364154,20 +363846,6 @@
       "sent_to_telegram": false
     },
     {
-      "type": "mtproto",
-      "server": "87.248.149.203",
-      "port": 2096,
-      "secret": "79e344818749bd7ac519130220c25d09",
-      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
-      "latency_ms": 145.46,
-      "tested_at": "2026-12-06T22:39:53.205155+00:00",
-      "is_working": true,
-      "hash": "mtproto|87.248.149.203|2096|79e344818749bd7ac519130220c25d09||",
-      "found_at": "2026-12-06T22:39:57.386437+00:00",
-      "last_seen": "2026-12-06T22:39:57.386437+00:00",
-      "sent_to_telegram": false
-    },
-    {
       "type": "socks5",
       "server": "77.91.68.62",
       "port": 1080,
@@ -365379,6 +365057,19 @@
       "hash": "socks5|45.74.31.40|12558|||",
       "found_at": "2026-11-01T01:55:36.793416+00:00",
       "last_seen": "2026-11-01T01:55:36.793416+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "107.174.30.94",
+      "port": 1080,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 145.7,
+      "tested_at": "2026-10-04T13:45:49.275003+00:00",
+      "is_working": true,
+      "hash": "socks5|107.174.30.94|1080|||",
+      "found_at": "2026-10-04T13:45:54.789535+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -366947,6 +366638,21 @@
     },
     {
       "type": "socks5",
+      "server": "8.210.36.244",
+      "port": 1080,
+      "source": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies.json",
+      "username": "88888",
+      "password": "88888",
+      "latency_ms": 146.0,
+      "tested_at": "2026-10-06T21:07:19.829446+00:00",
+      "is_working": true,
+      "hash": "socks5|8.210.36.244|1080||88888|88888",
+      "found_at": "2026-10-06T21:07:28.896096+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "206.123.156.228",
       "port": 11685,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -368026,19 +367732,6 @@
       "hash": "socks5|144.24.94.153|1080|||",
       "found_at": "2026-11-03T19:11:26.407901+00:00",
       "last_seen": "2026-11-03T19:11:26.407901+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "49.0.253.51",
-      "port": 8888,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 146.22,
-      "tested_at": "2026-05-27T22:56:56.171359+00:00",
-      "is_working": true,
-      "hash": "socks5|49.0.253.51|8888|||",
-      "found_at": "2026-05-27T22:57:04.602088+00:00",
-      "last_seen": "2026-11-26T11:19:34.510991+00:00",
       "sent_to_telegram": false
     },
     {
@@ -374870,6 +374563,20 @@
       "sent_to_telegram": false
     },
     {
+      "type": "mtproto",
+      "server": "185.214.101.204",
+      "port": 8443,
+      "secret": "ee4a5fca6f70a8d6f40d48660c7ab8f16c7777772e636c6f7564666c6172652e636f6d",
+      "source": "https://raw.githubusercontent.com/Grim1313/mtproto-for-telegram/master/all_proxies.txt",
+      "latency_ms": 147.18,
+      "tested_at": "2026-12-06T15:53:38.632513+00:00",
+      "is_working": true,
+      "hash": "mtproto|185.214.101.204|8443|ee4a5fca6f70a8d6f40d48660c7ab8f16c7777772e636c6f7564666c6172652e636f6d||",
+      "found_at": "2026-12-06T15:53:47.149921+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
       "type": "socks5",
       "server": "206.123.156.210",
       "port": 6400,
@@ -378832,6 +378539,20 @@
       "sent_to_telegram": false
     },
     {
+      "type": "mtproto",
+      "server": "139.162.185.240",
+      "port": 443,
+      "secret": "ee0c19d0d9e710accc359cdc2b1b3939ef3133392d3136322d3138352d3234302e6261636b6e616d652e696f",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 147.8,
+      "tested_at": "2026-12-07T15:59:06.659578+00:00",
+      "is_working": true,
+      "hash": "mtproto|139.162.185.240|443|ee0c19d0d9e710accc359cdc2b1b3939ef3133392d3136322d3138352d3234302e6261636b6e616d652e696f||",
+      "found_at": "2026-12-07T15:59:14.990742+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
       "type": "socks5",
       "server": "206.123.156.230",
       "port": 4115,
@@ -379181,6 +378902,20 @@
       "hash": "mtproto|65.109.30.140|8443|dd104462821249bd7ac519130220c25d09||",
       "found_at": "2026-06-28T14:23:04.728592+00:00",
       "last_seen": "2026-06-29T06:50:09.300419+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "mtproto",
+      "server": "87.248.144.159",
+      "port": 8880,
+      "secret": "dd1603010200010001fc030386e24c3add",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 147.86,
+      "tested_at": "2026-11-29T09:56:04.723849+00:00",
+      "is_working": true,
+      "hash": "mtproto|87.248.144.159|8880|dd1603010200010001fc030386e24c3add||",
+      "found_at": "2026-11-29T09:56:08.960128+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -383255,19 +382990,6 @@
     },
     {
       "type": "socks5",
-      "server": "157.90.113.23",
-      "port": 9052,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 148.51,
-      "tested_at": "2026-08-05T18:04:27.256529+00:00",
-      "is_working": true,
-      "hash": "socks5|157.90.113.23|9052|||",
-      "found_at": "2026-08-05T18:04:35.771680+00:00",
-      "last_seen": "2026-11-28T12:45:28.078128+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "206.123.156.223",
       "port": 4595,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -383303,6 +383025,19 @@
       "hash": "socks5|206.123.156.231|6806|||",
       "found_at": "2026-07-18T13:57:37.782383+00:00",
       "last_seen": "2026-07-19T18:02:39.582343+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "8.209.96.245",
+      "port": 80,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 148.54,
+      "tested_at": "2026-07-29T21:29:29.335676+00:00",
+      "is_working": true,
+      "hash": "socks5|8.209.96.245|80|||",
+      "found_at": "2026-07-29T21:29:37.042489+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -385839,20 +385574,6 @@
       "sent_to_telegram": false
     },
     {
-      "type": "mtproto",
-      "server": "79.137.196.223",
-      "port": 443,
-      "secret": "eeee525b778775d1c3b1e2beb8af08e2017777772e636c6f7564666c6172652e636f6d",
-      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
-      "latency_ms": 148.96,
-      "tested_at": "2026-07-28T16:46:46.894919+00:00",
-      "is_working": true,
-      "hash": "mtproto|79.137.196.223|443|eeee525b778775d1c3b1e2beb8af08e2017777772e636c6f7564666c6172652e636f6d||",
-      "found_at": "2026-07-28T16:46:50.917900+00:00",
-      "last_seen": "2026-11-29T01:54:05.440280+00:00",
-      "sent_to_telegram": false
-    },
-    {
       "type": "socks5",
       "server": "178.18.207.85",
       "port": 8888,
@@ -386954,20 +386675,6 @@
       "sent_to_telegram": false
     },
     {
-      "type": "mtproto",
-      "server": "212.108.98.208",
-      "port": 443,
-      "secret": "1603010200010001fc030386e24c3add",
-      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
-      "latency_ms": 149.21,
-      "tested_at": "2026-12-06T22:39:53.120497+00:00",
-      "is_working": true,
-      "hash": "mtproto|212.108.98.208|443|1603010200010001fc030386e24c3add||",
-      "found_at": "2026-12-06T22:39:57.386437+00:00",
-      "last_seen": "2026-12-06T22:39:57.386437+00:00",
-      "sent_to_telegram": false
-    },
-    {
       "type": "socks5",
       "server": "206.123.156.236",
       "port": 6104,
@@ -387369,6 +387076,20 @@
       "hash": "socks5|206.123.156.233|5382|||",
       "found_at": "2026-07-11T18:26:44.625193+00:00",
       "last_seen": "2026-07-11T18:26:44.625193+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "mtproto",
+      "server": "82.27.116.170",
+      "port": 7777,
+      "secret": "ee1eff1da6834c450e56b13426617f16d67777772e6d6963726f736f66742e636f6d",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 149.3,
+      "tested_at": "2026-12-07T18:25:42.807551+00:00",
+      "is_working": true,
+      "hash": "mtproto|82.27.116.170|7777|ee1eff1da6834c450e56b13426617f16d67777772e6d6963726f736f66742e636f6d||",
+      "found_at": "2026-12-07T18:25:51.143783+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -389211,6 +388932,19 @@
     },
     {
       "type": "socks5",
+      "server": "47.91.89.3",
+      "port": 115,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 149.71,
+      "tested_at": "2026-06-04T16:02:43.182412+00:00",
+      "is_working": true,
+      "hash": "socks5|47.91.89.3|115|||",
+      "found_at": "2026-06-04T16:02:48.135841+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "206.123.156.235",
       "port": 4674,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -390784,6 +390518,20 @@
       "hash": "socks5|206.123.156.219|7151|||",
       "found_at": "2026-07-30T00:00:31.219865+00:00",
       "last_seen": "2026-07-30T00:00:31.219865+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "mtproto",
+      "server": "85.133.199.22",
+      "port": 8443,
+      "secret": "104462821249bd7ac519130220c25d09",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 149.99,
+      "tested_at": "2026-11-27T21:52:34.795136+00:00",
+      "is_working": true,
+      "hash": "mtproto|85.133.199.22|8443|104462821249bd7ac519130220c25d09||",
+      "found_at": "2026-11-27T21:52:39.146023+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -400348,6 +400096,19 @@
     },
     {
       "type": "socks5",
+      "server": "184.178.172.23",
+      "port": 4145,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 151.62,
+      "tested_at": "2026-06-06T22:36:36.214094+00:00",
+      "is_working": true,
+      "hash": "socks5|184.178.172.23|4145|||",
+      "found_at": "2026-06-06T22:36:40.169065+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "206.123.156.224",
       "port": 4015,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -402380,6 +402141,20 @@
       "sent_to_telegram": false
     },
     {
+      "type": "mtproto",
+      "server": "212.108.98.208",
+      "port": 443,
+      "secret": "1603010200010001fc030386e24c3add",
+      "source": "https://raw.githubusercontent.com/Grim1313/mtproto-for-telegram/master/all_proxies.txt",
+      "latency_ms": 152.02,
+      "tested_at": "2026-12-06T22:39:53.120497+00:00",
+      "is_working": true,
+      "hash": "mtproto|212.108.98.208|443|1603010200010001fc030386e24c3add||",
+      "found_at": "2026-12-06T22:39:57.386437+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
       "type": "socks5",
       "server": "206.123.156.225",
       "port": 4019,
@@ -402744,6 +402519,19 @@
       "hash": "socks5|47.82.67.198|1011|||",
       "found_at": "2026-09-16T01:33:09.153789+00:00",
       "last_seen": "2026-09-16T01:33:09.153789+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "157.90.113.23",
+      "port": 9052,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 152.07,
+      "tested_at": "2026-08-05T18:04:27.256529+00:00",
+      "is_working": true,
+      "hash": "socks5|157.90.113.23|9052|||",
+      "found_at": "2026-08-05T18:04:35.771680+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -403552,20 +403340,6 @@
       "hash": "socks5|45.74.31.40|6818|||",
       "found_at": "2026-10-17T09:02:44.007164+00:00",
       "last_seen": "2026-10-17T09:02:44.007164+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "mtproto",
-      "server": "85.133.200.230",
-      "port": 443,
-      "secret": "dd79e344818749bd7ac519130220c25d09",
-      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
-      "latency_ms": 152.18,
-      "tested_at": "2026-12-06T22:39:52.965969+00:00",
-      "is_working": true,
-      "hash": "mtproto|85.133.200.230|443|dd79e344818749bd7ac519130220c25d09||",
-      "found_at": "2026-12-06T22:39:57.386437+00:00",
-      "last_seen": "2026-12-06T22:39:57.386437+00:00",
       "sent_to_telegram": false
     },
     {
@@ -404468,6 +404242,19 @@
       "hash": "socks5|45.74.31.46|4894|||",
       "found_at": "2026-10-31T02:03:49.275321+00:00",
       "last_seen": "2026-10-31T02:03:49.275321+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "174.64.199.79",
+      "port": 4145,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 152.34,
+      "tested_at": "2026-05-27T16:49:13.521529+00:00",
+      "is_working": true,
+      "hash": "socks5|174.64.199.79|4145|||",
+      "found_at": "2026-05-27T16:49:18.177467+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -409176,6 +408963,20 @@
       "sent_to_telegram": false
     },
     {
+      "type": "mtproto",
+      "server": "85.133.200.230",
+      "port": 443,
+      "secret": "dd79e344818749bd7ac519130220c25d09",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 153.24,
+      "tested_at": "2026-12-06T22:39:52.965969+00:00",
+      "is_working": true,
+      "hash": "mtproto|85.133.200.230|443|dd79e344818749bd7ac519130220c25d09||",
+      "found_at": "2026-12-06T22:39:57.386437+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
       "type": "socks5",
       "server": "206.123.156.224",
       "port": 4191,
@@ -410869,6 +410670,19 @@
     },
     {
       "type": "socks5",
+      "server": "47.91.89.3",
+      "port": 8040,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 153.54,
+      "tested_at": "2026-06-18T09:54:37.335168+00:00",
+      "is_working": true,
+      "hash": "socks5|47.91.89.3|8040|||",
+      "found_at": "2026-06-18T09:54:46.332292+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "206.123.156.215",
       "port": 4836,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -411362,6 +411176,20 @@
       "hash": "socks5|45.74.31.30|9152|||",
       "found_at": "2026-10-02T21:11:34.382448+00:00",
       "last_seen": "2026-10-02T21:11:34.382448+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "mtproto",
+      "server": "87.248.144.92",
+      "port": 2053,
+      "secret": "79e344818749bd7ac519130220c25d09",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 153.64,
+      "tested_at": "2026-11-26T20:24:54.888687+00:00",
+      "is_working": true,
+      "hash": "mtproto|87.248.144.92|2053|79e344818749bd7ac519130220c25d09||",
+      "found_at": "2026-11-26T20:24:58.965289+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -412704,6 +412532,19 @@
       "hash": "socks5|190.142.231.96|999|||",
       "found_at": "2026-08-07T22:36:27.205020+00:00",
       "last_seen": "2026-08-07T22:36:27.205020+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "8.211.42.167",
+      "port": 81,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 153.92,
+      "tested_at": "2026-06-08T23:47:28.331530+00:00",
+      "is_working": true,
+      "hash": "socks5|8.211.42.167|81|||",
+      "found_at": "2026-06-08T23:47:36.489867+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -416241,6 +416082,19 @@
       "hash": "socks5|45.74.31.47|5203|||",
       "found_at": "2026-10-23T16:49:28.669596+00:00",
       "last_seen": "2026-10-23T16:49:28.669596+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "49.13.22.249",
+      "port": 10806,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 154.67,
+      "tested_at": "2026-09-19T01:25:26.696169+00:00",
+      "is_working": true,
+      "hash": "socks5|49.13.22.249|10806|||",
+      "found_at": "2026-09-19T01:25:35.030393+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -422736,19 +422590,6 @@
     },
     {
       "type": "socks5",
-      "server": "139.162.78.109",
-      "port": 1080,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 156.08,
-      "tested_at": "2026-10-03T06:06:11.974768+00:00",
-      "is_working": true,
-      "hash": "socks5|139.162.78.109|1080|||",
-      "found_at": "2026-10-03T06:06:20.362280+00:00",
-      "last_seen": "2026-12-04T17:45:38.014092+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "45.74.31.42",
       "port": 4654,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -423334,6 +423175,19 @@
       "sent_to_telegram": false
     },
     {
+      "type": "socks5",
+      "server": "8.211.42.167",
+      "port": 80,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 156.21,
+      "tested_at": "2026-06-11T16:05:06.795273+00:00",
+      "is_working": true,
+      "hash": "socks5|8.211.42.167|80|||",
+      "found_at": "2026-06-11T16:05:14.849638+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
       "type": "mtproto",
       "server": "94.130.15.206",
       "port": 443,
@@ -423709,6 +423563,20 @@
       "hash": "socks5|45.74.31.42|4098|||",
       "found_at": "2026-09-09T14:44:03.693558+00:00",
       "last_seen": "2026-11-21T10:43:23.365925+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "mtproto",
+      "server": "87.248.149.203",
+      "port": 2096,
+      "secret": "79e344818749bd7ac519130220c25d09",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 156.27,
+      "tested_at": "2026-12-06T22:39:53.205155+00:00",
+      "is_working": true,
+      "hash": "mtproto|87.248.149.203|2096|79e344818749bd7ac519130220c25d09||",
+      "found_at": "2026-12-06T22:39:57.386437+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -424100,20 +423968,6 @@
       "hash": "socks5|45.74.31.40|6755|||",
       "found_at": "2026-10-18T12:44:24.916262+00:00",
       "last_seen": "2026-10-18T12:44:24.916262+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "mtproto",
-      "server": "fi18.bot-hosting.cloud",
-      "port": 25516,
-      "secret": "55a70f331db6dddd499b8634ac4085e5",
-      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
-      "latency_ms": 156.36,
-      "tested_at": "2026-11-30T23:33:09.024473+00:00",
-      "is_working": true,
-      "hash": "mtproto|fi18.bot-hosting.cloud|25516|55a70f331db6dddd499b8634ac4085e5||",
-      "found_at": "2026-11-30T23:33:17.239952+00:00",
-      "last_seen": "2026-12-06T15:53:47.149921+00:00",
       "sent_to_telegram": false
     },
     {
@@ -430483,6 +430337,19 @@
       "sent_to_telegram": false
     },
     {
+      "type": "socks5",
+      "server": "49.13.22.249",
+      "port": 10802,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 157.93,
+      "tested_at": "2026-09-16T23:36:43.824238+00:00",
+      "is_working": true,
+      "hash": "socks5|49.13.22.249|10802|||",
+      "found_at": "2026-09-16T23:36:52.520587+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
       "type": "mtproto",
       "server": "85.133.200.46",
       "port": 8880,
@@ -433825,6 +433692,20 @@
       "sent_to_telegram": false
     },
     {
+      "type": "mtproto",
+      "server": "87.248.149.219",
+      "port": 8880,
+      "secret": "dd1603010200010001fc030386e24c3add",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 158.75,
+      "tested_at": "2026-12-07T18:25:45.501611+00:00",
+      "is_working": true,
+      "hash": "mtproto|87.248.149.219|8880|dd1603010200010001fc030386e24c3add||",
+      "found_at": "2026-12-07T18:25:51.143783+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
       "type": "socks5",
       "server": "206.123.156.238",
       "port": 11988,
@@ -434685,6 +434566,19 @@
       "hash": "socks5|8.221.138.111|6379|||",
       "found_at": "2026-05-29T14:10:29.232604+00:00",
       "last_seen": "2026-10-16T18:39:36.638556+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "152.230.215.123",
+      "port": 80,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 158.97,
+      "tested_at": "2026-07-21T16:23:15.693230+00:00",
+      "is_working": true,
+      "hash": "socks5|152.230.215.123|80|||",
+      "found_at": "2026-07-21T16:23:19.206056+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -436535,6 +436429,19 @@
       "hash": "socks5|45.74.31.47|13251|||",
       "found_at": "2026-11-01T20:16:42.988403+00:00",
       "last_seen": "2026-11-01T20:16:42.988403+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "98.175.31.195",
+      "port": 4145,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 159.42,
+      "tested_at": "2026-06-03T00:28:10.219348+00:00",
+      "is_working": true,
+      "hash": "socks5|98.175.31.195|4145|||",
+      "found_at": "2026-06-03T00:28:20.332274+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -441863,19 +441770,6 @@
     },
     {
       "type": "socks5",
-      "server": "183.106.215.208",
-      "port": 1080,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 160.66,
-      "tested_at": "2026-10-06T09:14:29.086883+00:00",
-      "is_working": true,
-      "hash": "socks5|183.106.215.208|1080|||",
-      "found_at": "2026-10-06T09:14:37.736459+00:00",
-      "last_seen": "2026-12-07T15:59:14.990742+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "206.123.156.218",
       "port": 7317,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -442631,6 +442525,20 @@
       "hash": "socks5|45.74.31.42|10606|||",
       "found_at": "2026-10-15T09:46:57.606727+00:00",
       "last_seen": "2026-10-15T09:46:57.606727+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "mtproto",
+      "server": "79.137.196.223",
+      "port": 21443,
+      "secret": "ee70d02df07ecb5669b6eb010aba55eab07777772e636c6f7564666c6172652e636f6d",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 160.81,
+      "tested_at": "2026-10-17T13:05:49.066700+00:00",
+      "is_working": true,
+      "hash": "mtproto|79.137.196.223|21443|ee70d02df07ecb5669b6eb010aba55eab07777772e636c6f7564666c6172652e636f6d||",
+      "found_at": "2026-10-17T13:05:57.521874+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -450286,6 +450194,19 @@
     },
     {
       "type": "socks5",
+      "server": "72.195.34.60",
+      "port": 27391,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 162.74,
+      "tested_at": "2026-06-03T00:28:16.371083+00:00",
+      "is_working": true,
+      "hash": "socks5|72.195.34.60|27391|||",
+      "found_at": "2026-06-03T00:28:20.332274+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "206.123.156.202",
       "port": 13553,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -453924,19 +453845,6 @@
       "hash": "socks5|45.74.31.47|27046|||",
       "found_at": "2026-10-26T12:24:53.688909+00:00",
       "last_seen": "2026-10-26T12:24:53.688909+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "95.217.167.252",
-      "port": 11111,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 163.75,
-      "tested_at": "2026-08-12T17:29:32.984619+00:00",
-      "is_working": true,
-      "hash": "socks5|95.217.167.252|11111|||",
-      "found_at": "2026-08-12T17:29:40.996948+00:00",
-      "last_seen": "2026-12-06T22:39:57.386437+00:00",
       "sent_to_telegram": false
     },
     {
@@ -458836,6 +458744,20 @@
     },
     {
       "type": "mtproto",
+      "server": "2.31.208.138",
+      "port": 443,
+      "secret": "dd3963c6dc1bc62a71553014979c002ad1",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 165.18,
+      "tested_at": "2026-12-05T23:53:07.660611+00:00",
+      "is_working": true,
+      "hash": "mtproto|2.31.208.138|443|dd3963c6dc1bc62a71553014979c002ad1||",
+      "found_at": "2026-12-05T23:53:15.978741+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "mtproto",
       "server": "teranhavaei.charkhofalak.info.",
       "port": 7799,
       "secret": "dd10400103324995b07c030386e886e7f1",
@@ -458911,19 +458833,6 @@
       "hash": "socks5|206.123.156.223|9458|||",
       "found_at": "2026-07-16T17:17:42.609507+00:00",
       "last_seen": "2026-07-16T17:17:42.609507+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "8.221.139.222",
-      "port": 17,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 165.21,
-      "tested_at": "2026-06-08T14:34:49.480012+00:00",
-      "is_working": true,
-      "hash": "socks5|8.221.139.222|17|||",
-      "found_at": "2026-06-08T14:34:53.631752+00:00",
-      "last_seen": "2026-08-11T05:09:40.997761+00:00",
       "sent_to_telegram": false
     },
     {
@@ -462664,6 +462573,19 @@
       "hash": "socks5|185.105.118.72|80|||",
       "found_at": "2026-06-06T11:54:39.190215+00:00",
       "last_seen": "2026-06-10T21:36:13.867498+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "5.75.133.113",
+      "port": 10802,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 166.53,
+      "tested_at": "2026-09-27T00:47:41.611627+00:00",
+      "is_working": true,
+      "hash": "socks5|5.75.133.113|10802|||",
+      "found_at": "2026-09-27T00:47:45.734715+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -470429,6 +470351,20 @@
       "sent_to_telegram": false
     },
     {
+      "type": "mtproto",
+      "server": "5.222.76.65",
+      "port": 8443,
+      "secret": "1603010200010001fc030386e24c3add",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 169.34,
+      "tested_at": "2026-12-06T15:53:38.579250+00:00",
+      "is_working": true,
+      "hash": "mtproto|5.222.76.65|8443|1603010200010001fc030386e24c3add||",
+      "found_at": "2026-12-06T15:53:47.149921+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
       "type": "socks5",
       "server": "206.123.156.233",
       "port": 7489,
@@ -473206,6 +473142,20 @@
       "sent_to_telegram": false
     },
     {
+      "type": "mtproto",
+      "server": "core.proxynet.one",
+      "port": 443,
+      "secret": "ee4979a9ce2ee71a636dcf3b305825745a636f72652e70726f78796e65742e6f6e65",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 170.43,
+      "tested_at": "2026-12-07T18:25:42.962682+00:00",
+      "is_working": true,
+      "hash": "mtproto|core.proxynet.one|443|ee4979a9ce2ee71a636dcf3b305825745a636f72652e70726f78796e65742e6f6e65||",
+      "found_at": "2026-12-07T18:25:51.143783+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
       "type": "socks5",
       "server": "212.113.119.212",
       "port": 1080,
@@ -473676,6 +473626,20 @@
       "hash": "socks5|206.123.156.236|20601|||",
       "found_at": "2026-06-03T10:24:28.317569+00:00",
       "last_seen": "2026-06-03T10:24:28.317569+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "mtproto",
+      "server": "joje.goooalir.co.uk",
+      "port": 8443,
+      "secret": "dd104462821249bd7ac519130220c25d09",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 170.6,
+      "tested_at": "2026-09-08T16:10:17.264036+00:00",
+      "is_working": true,
+      "hash": "mtproto|joje.goooalir.co.uk|8443|dd104462821249bd7ac519130220c25d09||",
+      "found_at": "2026-09-08T16:10:25.783793+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -475303,6 +475267,19 @@
     },
     {
       "type": "socks5",
+      "server": "95.217.167.252",
+      "port": 11111,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 171.31,
+      "tested_at": "2026-08-12T17:29:32.984619+00:00",
+      "is_working": true,
+      "hash": "socks5|95.217.167.252|11111|||",
+      "found_at": "2026-08-12T17:29:40.996948+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "45.74.31.42",
       "port": 6755,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -476691,6 +476668,20 @@
       "sent_to_telegram": false
     },
     {
+      "type": "mtproto",
+      "server": "narooo.goooalir.co.uk",
+      "port": 8443,
+      "secret": "dd104462821249bd7ac519130220c25d09",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 171.97,
+      "tested_at": "2026-09-03T23:25:58.281934+00:00",
+      "is_working": true,
+      "hash": "mtproto|narooo.goooalir.co.uk|8443|dd104462821249bd7ac519130220c25d09||",
+      "found_at": "2026-09-03T23:26:06.570293+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
       "type": "socks5",
       "server": "206.123.156.228",
       "port": 5168,
@@ -477227,19 +477218,6 @@
       "hash": "socks5|213.79.5.192|1080|||",
       "found_at": "2026-10-31T19:27:53.580627+00:00",
       "last_seen": "2026-11-13T07:39:08.875520+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "47.91.121.127",
-      "port": 8123,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 172.17,
-      "tested_at": "2026-07-29T12:01:29.461216+00:00",
-      "is_working": true,
-      "hash": "socks5|47.91.121.127|8123|||",
-      "found_at": "2026-07-29T12:01:37.573670+00:00",
-      "last_seen": "2026-11-19T07:07:46.819578+00:00",
       "sent_to_telegram": false
     },
     {
@@ -477939,6 +477917,20 @@
       "sent_to_telegram": false
     },
     {
+      "type": "mtproto",
+      "server": "62.238.63.128",
+      "port": 2053,
+      "secret": "eee321fe5a93ea7ebe35e4aef538b65a83736c6173686e6572642e636f6d",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 172.44,
+      "tested_at": "2026-12-07T18:25:46.864451+00:00",
+      "is_working": true,
+      "hash": "mtproto|62.238.63.128|2053|eee321fe5a93ea7ebe35e4aef538b65a83736c6173686e6572642e636f6d||",
+      "found_at": "2026-12-07T18:25:51.143783+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
       "type": "socks5",
       "server": "80.93.61.39",
       "port": 1080,
@@ -478317,6 +478309,21 @@
       "hash": "mtproto|991md72.ir.meli-n13.info|8443|104462821249bd7ac519130220c25d09||",
       "found_at": "2026-07-18T11:08:15.748344+00:00",
       "last_seen": "2026-07-19T12:01:49.713893+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "66.80.2.252",
+      "port": 62000,
+      "source": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies.json",
+      "username": "usereb7d",
+      "password": "c0a34a",
+      "latency_ms": 172.62,
+      "tested_at": "2026-11-27T12:57:23.644373+00:00",
+      "is_working": true,
+      "hash": "socks5|66.80.2.252|62000||usereb7d|c0a34a",
+      "found_at": "2026-11-27T12:57:27.870677+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -479578,6 +479585,20 @@
       "sent_to_telegram": false
     },
     {
+      "type": "mtproto",
+      "server": "79.137.196.223",
+      "port": 443,
+      "secret": "eeee525b778775d1c3b1e2beb8af08e2017777772e636c6f7564666c6172652e636f6d",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 173.12,
+      "tested_at": "2026-07-28T16:46:46.894919+00:00",
+      "is_working": true,
+      "hash": "mtproto|79.137.196.223|443|eeee525b778775d1c3b1e2beb8af08e2017777772e636c6f7564666c6172652e636f6d||",
+      "found_at": "2026-07-28T16:46:50.917900+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
       "type": "socks5",
       "server": "85.116.125.129",
       "port": 9100,
@@ -480759,6 +480780,20 @@
       "hash": "mtproto|sv3.hajhossein.observer|443|ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d||",
       "found_at": "2026-06-26T16:32:50.254053+00:00",
       "last_seen": "2026-07-17T18:34:00.938770+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "mtproto",
+      "server": "napoli.goooalir.co.uk",
+      "port": 8443,
+      "secret": "dd104462821249bd7ac519130220c25d09",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 173.57,
+      "tested_at": "2026-09-04T11:34:46.533098+00:00",
+      "is_working": true,
+      "hash": "mtproto|napoli.goooalir.co.uk|8443|dd104462821249bd7ac519130220c25d09||",
+      "found_at": "2026-09-04T11:34:50.617435+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -482150,20 +482185,6 @@
       "hash": "mtproto|65.109.219.210|443|ddf0eeb0bd9adc4fd4a93994ee3b2a216b||",
       "found_at": "2026-09-26T16:35:40.416953+00:00",
       "last_seen": "2026-09-26T22:26:03.935609+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "mtproto",
-      "server": "suodbo.co.uk",
-      "port": 443,
-      "secret": "eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
-      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
-      "latency_ms": 174.29,
-      "tested_at": "2026-12-03T15:40:07.039735+00:00",
-      "is_working": true,
-      "hash": "mtproto|suodbo.co.uk|443|eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d||",
-      "found_at": "2026-12-03T15:40:11.027737+00:00",
-      "last_seen": "2026-12-05T23:53:15.978741+00:00",
       "sent_to_telegram": false
     },
     {
@@ -486427,6 +486448,19 @@
     },
     {
       "type": "socks5",
+      "server": "8.219.167.110",
+      "port": 8989,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 176.25,
+      "tested_at": "2026-06-01T18:39:42.351427+00:00",
+      "is_working": true,
+      "hash": "socks5|8.219.167.110|8989|||",
+      "found_at": "2026-06-01T18:39:46.892203+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "95.142.39.73",
       "port": 33333,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -487434,6 +487468,19 @@
       "hash": "socks5|206.123.156.228|4668|||",
       "found_at": "2026-07-12T21:52:05.732311+00:00",
       "last_seen": "2026-07-12T21:52:05.732311+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "65.21.212.113",
+      "port": 9050,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 176.76,
+      "tested_at": "2026-06-30T00:15:09.560851+00:00",
+      "is_working": true,
+      "hash": "socks5|65.21.212.113|9050|||",
+      "found_at": "2026-06-30T00:15:17.388697+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -489684,19 +489731,6 @@
     },
     {
       "type": "socks5",
-      "server": "47.91.120.190",
-      "port": 55443,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 178.06,
-      "tested_at": "2026-06-27T19:22:18.380704+00:00",
-      "is_working": true,
-      "hash": "socks5|47.91.120.190|55443|||",
-      "found_at": "2026-06-27T19:22:25.232809+00:00",
-      "last_seen": "2026-11-11T22:07:40.432399+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "206.123.156.212",
       "port": 5230,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -489732,6 +489766,19 @@
       "hash": "socks5|47.82.183.15|1080|||",
       "found_at": "2026-06-01T01:39:52.923925+00:00",
       "last_seen": "2026-06-01T01:39:52.923925+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "36.95.189.165",
+      "port": 5678,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 178.09,
+      "tested_at": "2026-06-06T11:54:34.433315+00:00",
+      "is_working": true,
+      "hash": "socks5|36.95.189.165|5678|||",
+      "found_at": "2026-06-06T11:54:39.190215+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -490535,19 +490582,6 @@
       "hash": "socks5|8.220.136.174|5060|||",
       "found_at": "2026-07-17T10:48:01.507568+00:00",
       "last_seen": "2026-11-04T21:26:05.139892+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "103.65.237.92",
-      "port": 5678,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 178.56,
-      "tested_at": "2026-06-07T15:11:14.846911+00:00",
-      "is_working": true,
-      "hash": "socks5|103.65.237.92|5678|||",
-      "found_at": "2026-06-07T15:11:19.267250+00:00",
-      "last_seen": "2026-12-05T08:50:09.533584+00:00",
       "sent_to_telegram": false
     },
     {
@@ -494748,6 +494782,19 @@
     },
     {
       "type": "socks5",
+      "server": "120.26.52.35",
+      "port": 8899,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 180.81,
+      "tested_at": "2026-05-30T14:14:10.363981+00:00",
+      "is_working": true,
+      "hash": "socks5|120.26.52.35|8899|||",
+      "found_at": "2026-05-30T14:14:17.758813+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "47.82.151.73",
       "port": 1080,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -498330,19 +498377,6 @@
     },
     {
       "type": "socks5",
-      "server": "8.220.204.92",
-      "port": 5060,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 182.8,
-      "tested_at": "2026-07-02T11:07:32.426464+00:00",
-      "is_working": true,
-      "hash": "socks5|8.220.204.92|5060|||",
-      "found_at": "2026-07-02T11:07:40.748446+00:00",
-      "last_seen": "2026-09-11T22:18:13.506058+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "8.213.156.191",
       "port": 8085,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -500110,6 +500144,21 @@
     },
     {
       "type": "socks5",
+      "server": "82.47.154.48",
+      "port": 42000,
+      "source": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies.json",
+      "username": "userMGEj",
+      "password": "KsySvCAP",
+      "latency_ms": 183.79,
+      "tested_at": "2026-11-29T18:34:49.779862+00:00",
+      "is_working": true,
+      "hash": "socks5|82.47.154.48|42000||userMGEj|KsySvCAP",
+      "found_at": "2026-11-29T18:34:56.651386+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "206.123.156.238",
       "port": 4747,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -500842,6 +500891,19 @@
     },
     {
       "type": "socks5",
+      "server": "79.174.12.190",
+      "port": 80,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 184.22,
+      "tested_at": "2026-06-14T21:14:32.074738+00:00",
+      "is_working": true,
+      "hash": "socks5|79.174.12.190|80|||",
+      "found_at": "2026-06-14T21:14:39.983927+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "8.213.128.6",
       "port": 1234,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -501008,6 +501070,21 @@
       "hash": "socks5|206.123.156.228|12036|||",
       "found_at": "2026-07-16T17:17:42.609507+00:00",
       "last_seen": "2026-07-16T17:17:42.609507+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "109.66.136.194",
+      "port": 62000,
+      "source": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies.json",
+      "username": "r3ZzP8WW",
+      "password": "zdnivBaI",
+      "latency_ms": 184.34,
+      "tested_at": "2026-11-25T18:46:20.173168+00:00",
+      "is_working": true,
+      "hash": "socks5|109.66.136.194|62000||r3ZzP8WW|zdnivBaI",
+      "found_at": "2026-11-25T18:46:24.398741+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -501208,6 +501285,20 @@
       "hash": "mtproto|rebous.info|8443|79e344818749bd7ac519130220c25d09||",
       "found_at": "2026-11-26T11:19:34.510991+00:00",
       "last_seen": "2026-11-26T11:19:34.510991+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "mtproto",
+      "server": "linen.heronglade.space",
+      "port": 8443,
+      "secret": "eef0320f3c11af5df64664fb1d33d39b47786170692e6f7a6f6e2e7275",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 184.47,
+      "tested_at": "2026-12-07T18:25:42.697193+00:00",
+      "is_working": true,
+      "hash": "mtproto|linen.heronglade.space|8443|eef0320f3c11af5df64664fb1d33d39b47786170692e6f7a6f6e2e7275||",
+      "found_at": "2026-12-07T18:25:51.143783+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -502064,6 +502155,19 @@
       "sent_to_telegram": false
     },
     {
+      "type": "socks5",
+      "server": "103.65.237.92",
+      "port": 5678,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 185.07,
+      "tested_at": "2026-06-07T15:11:14.846911+00:00",
+      "is_working": true,
+      "hash": "socks5|103.65.237.92|5678|||",
+      "found_at": "2026-06-07T15:11:19.267250+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
       "type": "mtproto",
       "server": "mihanwebhost_com_freeprx3_ir.thelion.skin",
       "port": 443,
@@ -502153,6 +502257,19 @@
       "hash": "socks5|47.82.87.56|1011|||",
       "found_at": "2026-09-25T19:52:44.299975+00:00",
       "last_seen": "2026-09-25T19:52:44.299975+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "8.138.125.130",
+      "port": 9080,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 185.13,
+      "tested_at": "2026-07-16T09:34:39.862419+00:00",
+      "is_working": true,
+      "hash": "socks5|8.138.125.130|9080|||",
+      "found_at": "2026-07-16T09:34:48.054796+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -507387,19 +507504,6 @@
     },
     {
       "type": "socks5",
-      "server": "8.148.23.165",
-      "port": 8080,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 189.02,
-      "tested_at": "2026-07-26T19:12:19.836778+00:00",
-      "is_working": true,
-      "hash": "socks5|8.148.23.165|8080|||",
-      "found_at": "2026-07-26T19:12:24.338151+00:00",
-      "last_seen": "2026-12-01T14:46:18.169768+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "8.213.195.191",
       "port": 8060,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -508566,20 +508670,6 @@
       "sent_to_telegram": false
     },
     {
-      "type": "mtproto",
-      "server": "joje.goooalir.co.uk",
-      "port": 8443,
-      "secret": "dd104462821249bd7ac519130220c25d09",
-      "source": "https://raw.githubusercontent.com/Grim1313/mtproto-for-telegram/master/all_proxies.txt",
-      "latency_ms": 189.94,
-      "tested_at": "2026-09-08T16:10:17.264036+00:00",
-      "is_working": true,
-      "hash": "mtproto|joje.goooalir.co.uk|8443|dd104462821249bd7ac519130220c25d09||",
-      "found_at": "2026-09-08T16:10:25.783793+00:00",
-      "last_seen": "2026-11-25T18:46:24.398741+00:00",
-      "sent_to_telegram": false
-    },
-    {
       "type": "socks5",
       "server": "95.31.52.151",
       "port": 1080,
@@ -509330,6 +509420,21 @@
     },
     {
       "type": "socks5",
+      "server": "151.246.109.158",
+      "port": 42000,
+      "source": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies.json",
+      "username": "AJ3d9gJw",
+      "password": "1pB7HV6u",
+      "latency_ms": 190.55,
+      "tested_at": "2026-11-25T18:46:16.860121+00:00",
+      "is_working": true,
+      "hash": "socks5|151.246.109.158|42000||AJ3d9gJw|1pB7HV6u",
+      "found_at": "2026-11-25T18:46:24.398741+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "125.227.45.185",
       "port": 5001,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -509473,6 +509578,19 @@
       "hash": "socks5|192.204.15.138|42000||X3s3JteD|mpbK00Pl",
       "found_at": "2026-11-25T18:46:24.398741+00:00",
       "last_seen": "2026-11-28T12:45:28.078128+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "8.134.149.133",
+      "port": 8800,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 190.79,
+      "tested_at": "2026-06-19T12:59:38.135323+00:00",
+      "is_working": true,
+      "hash": "socks5|8.134.149.133|8800|||",
+      "found_at": "2026-06-19T12:59:44.954562+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -509787,6 +509905,21 @@
       "hash": "socks5|206.123.156.231|4499|||",
       "found_at": "2026-06-24T10:51:37.317196+00:00",
       "last_seen": "2026-07-16T20:03:04.625787+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "103.184.113.190",
+      "port": 62000,
+      "source": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies.json",
+      "username": "qT46DZLv",
+      "password": "jHsK2gqs",
+      "latency_ms": 191.1,
+      "tested_at": "2026-11-26T11:19:30.295740+00:00",
+      "is_working": true,
+      "hash": "socks5|103.184.113.190|62000||qT46DZLv|jHsK2gqs",
+      "found_at": "2026-11-26T11:19:34.510991+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -510728,20 +510861,6 @@
       "sent_to_telegram": false
     },
     {
-      "type": "mtproto",
-      "server": "srv-kmgybb.sixlimp.shop",
-      "port": 443,
-      "secret": "ee75c62721fd8bb33bcf33f6e43d165c50646c2e676f6f676c652e636f6d",
-      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
-      "latency_ms": 192.14,
-      "tested_at": "2026-12-05T08:50:01.131634+00:00",
-      "is_working": true,
-      "hash": "mtproto|srv-kmgybb.sixlimp.shop|443|ee75c62721fd8bb33bcf33f6e43d165c50646c2e676f6f676c652e636f6d||",
-      "found_at": "2026-12-05T08:50:09.533584+00:00",
-      "last_seen": "2026-12-06T22:39:57.386437+00:00",
-      "sent_to_telegram": false
-    },
-    {
       "type": "socks5",
       "server": "206.123.156.232",
       "port": 11303,
@@ -511106,6 +511225,20 @@
       "hash": "socks5|206.123.156.212|8382|||",
       "found_at": "2026-07-01T22:47:18.179077+00:00",
       "last_seen": "2026-07-01T22:47:18.179077+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "mtproto",
+      "server": "fi18.bot-hosting.cloud",
+      "port": 25516,
+      "secret": "55a70f331db6dddd499b8634ac4085e5",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 192.44,
+      "tested_at": "2026-11-30T23:33:09.024473+00:00",
+      "is_working": true,
+      "hash": "mtproto|fi18.bot-hosting.cloud|25516|55a70f331db6dddd499b8634ac4085e5||",
+      "found_at": "2026-11-30T23:33:17.239952+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -512458,6 +512591,20 @@
       "sent_to_telegram": false
     },
     {
+      "type": "mtproto",
+      "server": "148.251.77.157",
+      "port": 8443,
+      "secret": "dd104462821249bd7ac519130220c25d09",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 193.64,
+      "tested_at": "2026-11-28T03:44:48.855687+00:00",
+      "is_working": true,
+      "hash": "mtproto|148.251.77.157|8443|dd104462821249bd7ac519130220c25d09||",
+      "found_at": "2026-11-28T03:44:53.195213+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
       "type": "socks5",
       "server": "206.123.156.217",
       "port": 7485,
@@ -512679,6 +512826,19 @@
       "hash": "socks5|103.48.71.30|83|||",
       "found_at": "2026-08-17T11:51:20.153399+00:00",
       "last_seen": "2026-11-28T03:44:53.195213+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "8.148.23.165",
+      "port": 8080,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 193.83,
+      "tested_at": "2026-07-26T19:12:19.836778+00:00",
+      "is_working": true,
+      "hash": "socks5|8.148.23.165|8080|||",
+      "found_at": "2026-07-26T19:12:24.338151+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -514251,20 +514411,6 @@
       "hash": "socks5|149.129.226.9|5060|||",
       "found_at": "2026-06-08T17:55:45.662288+00:00",
       "last_seen": "2026-11-22T02:51:31.849466+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "mtproto",
-      "server": "srv-npmhgf.fxarzna.shop",
-      "port": 443,
-      "secret": "eea552cf103e61cc71148a1a06d828b27e646c2e676f6f676c652e636f6d",
-      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
-      "latency_ms": 195.26,
-      "tested_at": "2026-12-07T04:03:12.301422+00:00",
-      "is_working": true,
-      "hash": "mtproto|srv-npmhgf.fxarzna.shop|443|eea552cf103e61cc71148a1a06d828b27e646c2e676f6f676c652e636f6d||",
-      "found_at": "2026-12-07T04:03:20.514965+00:00",
-      "last_seen": "2026-12-07T04:03:20.514965+00:00",
       "sent_to_telegram": false
     },
     {
@@ -516239,19 +516385,6 @@
     },
     {
       "type": "socks5",
-      "server": "120.26.52.35",
-      "port": 8899,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 197.01,
-      "tested_at": "2026-05-30T14:14:10.363981+00:00",
-      "is_working": true,
-      "hash": "socks5|120.26.52.35|8899|||",
-      "found_at": "2026-05-30T14:14:17.758813+00:00",
-      "last_seen": "2026-11-05T09:04:22.422519+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "8.212.165.164",
       "port": 51,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -517461,19 +517594,6 @@
       "hash": "socks5|178.128.84.19|1080|||",
       "found_at": "2026-09-06T21:06:37.568832+00:00",
       "last_seen": "2026-09-06T21:06:37.568832+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "8.134.149.133",
-      "port": 8800,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 197.96,
-      "tested_at": "2026-06-19T12:59:38.135323+00:00",
-      "is_working": true,
-      "hash": "socks5|8.134.149.133|8800|||",
-      "found_at": "2026-06-19T12:59:44.954562+00:00",
-      "last_seen": "2026-11-18T01:10:04.948626+00:00",
       "sent_to_telegram": false
     },
     {
@@ -519754,21 +519874,6 @@
     },
     {
       "type": "socks5",
-      "server": "66.80.2.252",
-      "port": 62000,
-      "source": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies.json",
-      "username": "usereb7d",
-      "password": "c0a34a",
-      "latency_ms": 200.1,
-      "tested_at": "2026-11-27T12:57:23.644373+00:00",
-      "is_working": true,
-      "hash": "socks5|66.80.2.252|62000||usereb7d|c0a34a",
-      "found_at": "2026-11-27T12:57:27.870677+00:00",
-      "last_seen": "2026-12-01T14:46:18.169768+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "120.26.104.146",
       "port": 3128,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -519948,6 +520053,20 @@
       "hash": "mtproto|kara.petros-es.co.uk|1550|280597c4f8738458d70e44cbb8b46e8b||",
       "found_at": "2026-11-26T02:03:56.450053+00:00",
       "last_seen": "2026-11-26T02:03:56.450053+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "mtproto",
+      "server": "srv-npmhgf.fxarzna.shop",
+      "port": 443,
+      "secret": "eea552cf103e61cc71148a1a06d828b27e646c2e676f6f676c652e636f6d",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 200.26,
+      "tested_at": "2026-12-07T04:03:12.301422+00:00",
+      "is_working": true,
+      "hash": "mtproto|srv-npmhgf.fxarzna.shop|443|eea552cf103e61cc71148a1a06d828b27e646c2e676f6f676c652e636f6d||",
+      "found_at": "2026-12-07T04:03:20.514965+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -520826,21 +520945,6 @@
       "hash": "socks5|47.106.75.125|8888|||",
       "found_at": "2026-11-18T23:58:26.442195+00:00",
       "last_seen": "2026-11-21T10:43:23.365925+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "8.210.36.244",
-      "port": 1080,
-      "source": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies.json",
-      "username": "88888",
-      "password": "88888",
-      "latency_ms": 200.94,
-      "tested_at": "2026-10-06T21:07:19.829446+00:00",
-      "is_working": true,
-      "hash": "socks5|8.210.36.244|1080||88888|88888",
-      "found_at": "2026-10-06T21:07:28.896096+00:00",
-      "last_seen": "2026-11-18T08:55:16.780814+00:00",
       "sent_to_telegram": false
     },
     {
@@ -525047,19 +525151,6 @@
     },
     {
       "type": "socks5",
-      "server": "8.218.48.35",
-      "port": 8099,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 204.48,
-      "tested_at": "2026-11-19T16:43:01.698965+00:00",
-      "is_working": true,
-      "hash": "socks5|8.218.48.35|8099|||",
-      "found_at": "2026-11-19T16:43:06.276956+00:00",
-      "last_seen": "2026-12-06T15:53:47.149921+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "206.123.156.238",
       "port": 10842,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -525160,19 +525251,6 @@
       "hash": "socks5|8.213.222.247|8000|||",
       "found_at": "2026-07-24T20:26:02.807424+00:00",
       "last_seen": "2026-11-21T10:43:23.365925+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "8.219.167.110",
-      "port": 8989,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 204.61,
-      "tested_at": "2026-06-01T18:39:42.351427+00:00",
-      "is_working": true,
-      "hash": "socks5|8.219.167.110|8989|||",
-      "found_at": "2026-06-01T18:39:46.892203+00:00",
-      "last_seen": "2026-11-15T20:11:32.503272+00:00",
       "sent_to_telegram": false
     },
     {
@@ -527128,21 +527206,6 @@
       "hash": "socks5|218.95.39.46|59999|||",
       "found_at": "2026-07-18T19:05:32.492965+00:00",
       "last_seen": "2026-07-27T07:36:36.160582+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "151.246.109.158",
-      "port": 42000,
-      "source": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies.json",
-      "username": "AJ3d9gJw",
-      "password": "1pB7HV6u",
-      "latency_ms": 206.36,
-      "tested_at": "2026-11-25T18:46:16.860121+00:00",
-      "is_working": true,
-      "hash": "socks5|151.246.109.158|42000||AJ3d9gJw|1pB7HV6u",
-      "found_at": "2026-11-25T18:46:24.398741+00:00",
-      "last_seen": "2026-11-25T18:46:24.398741+00:00",
       "sent_to_telegram": false
     },
     {
@@ -533158,20 +533221,6 @@
       "sent_to_telegram": false
     },
     {
-      "type": "mtproto",
-      "server": "narooo.goooalir.co.uk",
-      "port": 8443,
-      "secret": "dd104462821249bd7ac519130220c25d09",
-      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
-      "latency_ms": 211.86,
-      "tested_at": "2026-09-03T23:25:58.281934+00:00",
-      "is_working": true,
-      "hash": "mtproto|narooo.goooalir.co.uk|8443|dd104462821249bd7ac519130220c25d09||",
-      "found_at": "2026-09-03T23:26:06.570293+00:00",
-      "last_seen": "2026-12-07T04:03:20.514965+00:00",
-      "sent_to_telegram": false
-    },
-    {
       "type": "socks5",
       "server": "118.145.128.100",
       "port": 44064,
@@ -533551,20 +533600,6 @@
       "hash": "socks5|118.145.128.100|44039|||",
       "found_at": "2026-08-31T07:32:41.094832+00:00",
       "last_seen": "2026-08-31T07:32:41.094832+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "mtproto",
-      "server": "ultraproxy.shop",
-      "port": 443,
-      "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
-      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
-      "latency_ms": 212.21,
-      "tested_at": "2026-11-18T17:50:49.914636+00:00",
-      "is_working": true,
-      "hash": "mtproto|ultraproxy.shop|443|eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275||",
-      "found_at": "2026-11-18T17:50:58.342629+00:00",
-      "last_seen": "2026-12-06T22:39:57.386437+00:00",
       "sent_to_telegram": false
     },
     {
@@ -534620,6 +534655,20 @@
     },
     {
       "type": "mtproto",
+      "server": "hide.novcae.co.uk",
+      "port": 8443,
+      "secret": "dd104462821249bd7ac519130220c25d09",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 213.31,
+      "tested_at": "2026-12-07T18:25:43.051988+00:00",
+      "is_working": true,
+      "hash": "mtproto|hide.novcae.co.uk|8443|dd104462821249bd7ac519130220c25d09||",
+      "found_at": "2026-12-07T18:25:51.143783+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "mtproto",
       "server": "991m72.ir.meli-n13.info",
       "port": 8443,
       "secret": "104462821249bd7ac519130220c25d09",
@@ -535141,6 +535190,20 @@
       "hash": "socks5|116.100.217.100|1080|||",
       "found_at": "2026-08-13T23:41:35.837337+00:00",
       "last_seen": "2026-08-13T23:41:35.837337+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "mtproto",
+      "server": "suodbo.co.uk",
+      "port": 443,
+      "secret": "eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 213.85,
+      "tested_at": "2026-12-03T15:40:07.039735+00:00",
+      "is_working": true,
+      "hash": "mtproto|suodbo.co.uk|443|eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d||",
+      "found_at": "2026-12-03T15:40:11.027737+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -535983,19 +536046,6 @@
     },
     {
       "type": "socks5",
-      "server": "8.138.125.130",
-      "port": 9080,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 214.67,
-      "tested_at": "2026-07-16T09:34:39.862419+00:00",
-      "is_working": true,
-      "hash": "socks5|8.138.125.130|9080|||",
-      "found_at": "2026-07-16T09:34:48.054796+00:00",
-      "last_seen": "2026-11-30T01:09:03.593737+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "178.216.152.110",
       "port": 1856,
       "source": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies.json",
@@ -536216,6 +536266,20 @@
       "hash": "mtproto|zolole21.larchmere.xyz|8443|eeb0a621aecd97816306c197d21a8bf47b786170692e6f7a6f6e2e7275||",
       "found_at": "2026-11-12T03:14:28.166945+00:00",
       "last_seen": "2026-11-12T03:14:28.166945+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "mtproto",
+      "server": "srv-kmgybb.sixlimp.shop",
+      "port": 443,
+      "secret": "ee75c62721fd8bb33bcf33f6e43d165c50646c2e676f6f676c652e636f6d",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 214.88,
+      "tested_at": "2026-12-05T08:50:01.131634+00:00",
+      "is_working": true,
+      "hash": "mtproto|srv-kmgybb.sixlimp.shop|443|ee75c62721fd8bb33bcf33f6e43d165c50646c2e676f6f676c652e636f6d||",
+      "found_at": "2026-12-05T08:50:09.533584+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -536884,6 +536948,19 @@
       "hash": "socks5|8.215.12.103|82|||",
       "found_at": "2026-07-04T22:58:31.067612+00:00",
       "last_seen": "2026-12-01T14:46:18.169768+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "195.158.8.123",
+      "port": 3128,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 215.73,
+      "tested_at": "2026-06-08T00:10:34.241222+00:00",
+      "is_working": true,
+      "hash": "socks5|195.158.8.123|3128|||",
+      "found_at": "2026-06-08T00:10:35.701532+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -537716,6 +537793,19 @@
     },
     {
       "type": "socks5",
+      "server": "47.91.120.190",
+      "port": 55443,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 216.85,
+      "tested_at": "2026-06-27T19:22:18.380704+00:00",
+      "is_working": true,
+      "hash": "socks5|47.91.120.190|55443|||",
+      "found_at": "2026-06-27T19:22:25.232809+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "103.82.23.118",
       "port": 6174,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -538540,21 +538630,6 @@
     },
     {
       "type": "socks5",
-      "server": "109.66.136.194",
-      "port": 62000,
-      "source": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies.json",
-      "username": "r3ZzP8WW",
-      "password": "zdnivBaI",
-      "latency_ms": 218.04,
-      "tested_at": "2026-11-25T18:46:20.173168+00:00",
-      "is_working": true,
-      "hash": "socks5|109.66.136.194|62000||r3ZzP8WW|zdnivBaI",
-      "found_at": "2026-11-25T18:46:24.398741+00:00",
-      "last_seen": "2026-12-06T06:14:07.723779+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "140.245.238.56",
       "port": 53,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -539145,6 +539220,20 @@
       "sent_to_telegram": false
     },
     {
+      "type": "mtproto",
+      "server": "baran.goooalir.co.uk",
+      "port": 8443,
+      "secret": "dd104462821249bd7ac519130220c25d09",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 218.75,
+      "tested_at": "2026-09-05T16:35:01.514882+00:00",
+      "is_working": true,
+      "hash": "mtproto|baran.goooalir.co.uk|8443|dd104462821249bd7ac519130220c25d09||",
+      "found_at": "2026-09-05T16:35:04.981289+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
       "type": "socks5",
       "server": "49.74.19.47",
       "port": 8989,
@@ -539551,6 +539640,20 @@
       "sent_to_telegram": false
     },
     {
+      "type": "mtproto",
+      "server": "malopo59.ashwren.xyz",
+      "port": 443,
+      "secret": "ee7f5e771494e85b136c03fd8ed176b77b62726f777365722e79616e6465782e7275",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 219.3,
+      "tested_at": "2026-12-07T18:25:45.342789+00:00",
+      "is_working": true,
+      "hash": "mtproto|malopo59.ashwren.xyz|443|ee7f5e771494e85b136c03fd8ed176b77b62726f777365722e79616e6465782e7275||",
+      "found_at": "2026-12-07T18:25:51.143783+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
       "type": "socks5",
       "server": "136.233.136.41",
       "port": 43314,
@@ -539796,6 +539899,20 @@
       "hash": "socks5|122.51.108.168|7890|||",
       "found_at": "2026-08-10T21:41:45.560099+00:00",
       "last_seen": "2026-08-31T21:20:37.169782+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "mtproto",
+      "server": "ultraproxy.shop",
+      "port": 443,
+      "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 219.71,
+      "tested_at": "2026-11-18T17:50:49.914636+00:00",
+      "is_working": true,
+      "hash": "mtproto|ultraproxy.shop|443|eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275||",
+      "found_at": "2026-11-18T17:50:58.342629+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -540608,6 +540725,20 @@
       "hash": "socks5|166.111.189.38|29290|||",
       "found_at": "2026-09-15T17:30:12.312549+00:00",
       "last_seen": "2026-09-15T20:24:50.349773+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "mtproto",
+      "server": "jadepetal.heronglade.space",
+      "port": 8443,
+      "secret": "ee7b7ab3da1b1cf3dad8b26b452df3ba82706574726f766963682e7275",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 220.5,
+      "tested_at": "2026-12-07T18:25:46.991024+00:00",
+      "is_working": true,
+      "hash": "mtproto|jadepetal.heronglade.space|8443|ee7b7ab3da1b1cf3dad8b26b452df3ba82706574726f766963682e7275||",
+      "found_at": "2026-12-07T18:25:51.143783+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -544273,19 +544404,6 @@
     },
     {
       "type": "socks5",
-      "server": "195.158.8.123",
-      "port": 3128,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 224.29,
-      "tested_at": "2026-06-08T00:10:34.241222+00:00",
-      "is_working": true,
-      "hash": "socks5|195.158.8.123|3128|||",
-      "found_at": "2026-06-08T00:10:35.701532+00:00",
-      "last_seen": "2026-11-26T20:24:58.965289+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "183.60.148.6",
       "port": 20000,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -547703,6 +547821,19 @@
     },
     {
       "type": "socks5",
+      "server": "47.91.121.127",
+      "port": 8123,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 226.86,
+      "tested_at": "2026-07-29T12:01:29.461216+00:00",
+      "is_working": true,
+      "hash": "socks5|47.91.121.127|8123|||",
+      "found_at": "2026-07-29T12:01:37.573670+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "47.82.156.226",
       "port": 1080,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -549120,21 +549251,6 @@
       "hash": "socks5|206.123.156.212|10841|||",
       "found_at": "2026-06-06T00:07:39.391518+00:00",
       "last_seen": "2026-06-06T00:07:39.391518+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "103.184.113.190",
-      "port": 62000,
-      "source": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies.json",
-      "username": "qT46DZLv",
-      "password": "jHsK2gqs",
-      "latency_ms": 227.76,
-      "tested_at": "2026-11-26T11:19:30.295740+00:00",
-      "is_working": true,
-      "hash": "socks5|103.184.113.190|62000||qT46DZLv|jHsK2gqs",
-      "found_at": "2026-11-26T11:19:34.510991+00:00",
-      "last_seen": "2026-12-07T15:59:14.990742+00:00",
       "sent_to_telegram": false
     },
     {
@@ -555304,20 +555420,6 @@
     },
     {
       "type": "mtproto",
-      "server": "io.telehelp.top",
-      "port": 443,
-      "secret": "eef5e221dd3cab5ffe7c01ddd527032cbc64726976652e676f6f676c652e636f6d",
-      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
-      "latency_ms": 233.84,
-      "tested_at": "2026-12-06T22:39:49.316067+00:00",
-      "is_working": true,
-      "hash": "mtproto|io.telehelp.top|443|eef5e221dd3cab5ffe7c01ddd527032cbc64726976652e676f6f676c652e636f6d||",
-      "found_at": "2026-12-06T22:39:57.386437+00:00",
-      "last_seen": "2026-12-07T04:03:20.514965+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "mtproto",
       "server": "hh999o.masi.ir.he6fhd.ru",
       "port": 8443,
       "secret": "dd104462821249bd7ac519130220c25d09",
@@ -558956,6 +559058,19 @@
     },
     {
       "type": "socks5",
+      "server": "124.41.225.101",
+      "port": 1080,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 238.27,
+      "tested_at": "2026-08-02T20:56:17.232745+00:00",
+      "is_working": true,
+      "hash": "socks5|124.41.225.101|1080|||",
+      "found_at": "2026-08-02T20:56:25.079913+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "8.138.149.37",
       "port": 8008,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -559191,6 +559306,19 @@
     },
     {
       "type": "socks5",
+      "server": "45.91.55.95",
+      "port": 443,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 238.6,
+      "tested_at": "2026-07-14T18:38:52.511646+00:00",
+      "is_working": true,
+      "hash": "socks5|45.91.55.95|443|||",
+      "found_at": "2026-07-14T18:39:00.406255+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "8.130.74.114",
       "port": 8008,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -559200,6 +559328,20 @@
       "hash": "socks5|8.130.74.114|8008|||",
       "found_at": "2026-07-24T18:58:02.616435+00:00",
       "last_seen": "2026-11-01T01:55:36.793416+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "mtproto",
+      "server": "tnnls.k.vu",
+      "port": 443,
+      "secret": "eefcbdb7ddc543db19046e07a2861cf5ee746e6e6c732e6b2e7675",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 238.6,
+      "tested_at": "2026-12-07T18:25:42.927778+00:00",
+      "is_working": true,
+      "hash": "mtproto|tnnls.k.vu|443|eefcbdb7ddc543db19046e07a2861cf5ee746e6e6c732e6b2e7675||",
+      "found_at": "2026-12-07T18:25:51.143783+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -559436,6 +559578,19 @@
       "hash": "socks5|197.221.237.248|80|||",
       "found_at": "2026-06-03T19:08:03.013277+00:00",
       "last_seen": "2026-12-05T17:47:44.517537+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "45.187.6.103",
+      "port": 8080,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 238.93,
+      "tested_at": "2026-06-17T12:17:53.876419+00:00",
+      "is_working": true,
+      "hash": "socks5|45.187.6.103|8080|||",
+      "found_at": "2026-06-17T12:18:01.928545+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -560081,6 +560236,20 @@
       "sent_to_telegram": false
     },
     {
+      "type": "mtproto",
+      "server": "over.telehelp.top",
+      "port": 443,
+      "secret": "ee878e7aac944cd93088afc502214a1f7b6f7665722e74656c6568656c702e746f70",
+      "source": "https://raw.githubusercontent.com/Grim1313/mtproto-for-telegram/master/all_proxies.txt",
+      "latency_ms": 239.85,
+      "tested_at": "2026-12-07T18:25:42.752389+00:00",
+      "is_working": true,
+      "hash": "mtproto|over.telehelp.top|443|ee878e7aac944cd93088afc502214a1f7b6f7665722e74656c6568656c702e746f70||",
+      "found_at": "2026-12-07T18:25:51.143783+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
       "type": "socks5",
       "server": "103.122.142.174",
       "port": 8080,
@@ -560618,19 +560787,6 @@
       "hash": "socks5|47.121.182.88|80|||",
       "found_at": "2026-06-19T12:59:44.954562+00:00",
       "last_seen": "2026-10-28T04:28:34.537337+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "188.226.27.24",
-      "port": 1080,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 240.62,
-      "tested_at": "2026-11-05T01:41:43.344535+00:00",
-      "is_working": true,
-      "hash": "socks5|188.226.27.24|1080|||",
-      "found_at": "2026-11-05T01:41:51.710200+00:00",
-      "last_seen": "2026-12-02T12:55:45.335881+00:00",
       "sent_to_telegram": false
     },
     {
@@ -563186,6 +563342,20 @@
       "sent_to_telegram": false
     },
     {
+      "type": "mtproto",
+      "server": "77.237.90.11",
+      "port": 443,
+      "secret": "ee07f349c18d99e3f5f15d47ee87ba566a7777772e636c6f7564666c6172652e636f6d",
+      "source": "https://raw.githubusercontent.com/Grim1313/mtproto-for-telegram/master/all_proxies.txt",
+      "latency_ms": 244.34,
+      "tested_at": "2026-12-07T04:03:12.670858+00:00",
+      "is_working": true,
+      "hash": "mtproto|77.237.90.11|443|ee07f349c18d99e3f5f15d47ee87ba566a7777772e636c6f7564666c6172652e636f6d||",
+      "found_at": "2026-12-07T04:03:20.514965+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
       "type": "socks5",
       "server": "39.104.27.89",
       "port": 8080,
@@ -564856,6 +565026,19 @@
       "hash": "socks5|47.116.181.146|8081|||",
       "found_at": "2026-06-08T23:47:36.489867+00:00",
       "last_seen": "2026-09-17T09:16:10.034008+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "111.119.162.248",
+      "port": 10904,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 246.86,
+      "tested_at": "2026-08-16T01:20:30.455266+00:00",
+      "is_working": true,
+      "hash": "socks5|111.119.162.248|10904|||",
+      "found_at": "2026-08-16T01:20:38.711122+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -567980,20 +568163,6 @@
       "sent_to_telegram": false
     },
     {
-      "type": "mtproto",
-      "server": "77.237.90.11",
-      "port": 443,
-      "secret": "ee07f349c18d99e3f5f15d47ee87ba566a7777772e636c6f7564666c6172652e636f6d",
-      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
-      "latency_ms": 251.8,
-      "tested_at": "2026-12-07T04:03:12.670858+00:00",
-      "is_working": true,
-      "hash": "mtproto|77.237.90.11|443|ee07f349c18d99e3f5f15d47ee87ba566a7777772e636c6f7564666c6172652e636f6d||",
-      "found_at": "2026-12-07T04:03:20.514965+00:00",
-      "last_seen": "2026-12-07T04:03:20.514965+00:00",
-      "sent_to_telegram": false
-    },
-    {
       "type": "socks5",
       "server": "221.176.85.232",
       "port": 1080,
@@ -568737,19 +568906,6 @@
       "hash": "socks5|47.104.27.165|8080|||",
       "found_at": "2026-08-05T03:43:23.139647+00:00",
       "last_seen": "2026-10-25T08:59:26.609381+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "124.41.225.101",
-      "port": 1080,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 253.17,
-      "tested_at": "2026-08-02T20:56:17.232745+00:00",
-      "is_working": true,
-      "hash": "socks5|124.41.225.101|1080|||",
-      "found_at": "2026-08-02T20:56:25.079913+00:00",
-      "last_seen": "2026-11-29T18:34:56.651386+00:00",
       "sent_to_telegram": false
     },
     {
@@ -579422,6 +579578,20 @@
     },
     {
       "type": "mtproto",
+      "server": "qavi-rot.0-1-2-1.ir",
+      "port": 22,
+      "secret": "e7efc030e66ba2424ef4a5ab07f15e04",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 283.97,
+      "tested_at": "2026-12-07T18:25:42.991146+00:00",
+      "is_working": true,
+      "hash": "mtproto|qavi-rot.0-1-2-1.ir|22|e7efc030e66ba2424ef4a5ab07f15e04||",
+      "found_at": "2026-12-07T18:25:51.143783+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "mtproto",
       "server": "media11.happtg.org",
       "port": 443,
       "secret": "eeebd1e4235d2f40f68b3c3610b128157a686f66662e7275",
@@ -584634,6 +584804,20 @@
     },
     {
       "type": "mtproto",
+      "server": "app.softplodabc.co.uk",
+      "port": 2096,
+      "secret": "79e344818749bd7ac519130220c25d09",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 321.53,
+      "tested_at": "2026-12-07T18:25:42.833943+00:00",
+      "is_working": true,
+      "hash": "mtproto|app.softplodabc.co.uk|2096|79e344818749bd7ac519130220c25d09||",
+      "found_at": "2026-12-07T18:25:51.143783+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "mtproto",
       "server": "dhe9.ir.ir.ir.meli-n12.info",
       "port": 8443,
       "secret": "dd104462821249bd7ac519130220c25d09",
@@ -586217,6 +586401,20 @@
     },
     {
       "type": "mtproto",
+      "server": "io.telehelp.top",
+      "port": 443,
+      "secret": "eef5e221dd3cab5ffe7c01ddd527032cbc64726976652e676f6f676c652e636f6d",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 339.08,
+      "tested_at": "2026-12-06T22:39:49.316067+00:00",
+      "is_working": true,
+      "hash": "mtproto|io.telehelp.top|443|eef5e221dd3cab5ffe7c01ddd527032cbc64726976652e676f6f676c652e636f6d||",
+      "found_at": "2026-12-06T22:39:57.386437+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "mtproto",
       "server": "opeenhostings.co.uk.",
       "port": 443,
       "secret": "eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
@@ -586792,6 +586990,19 @@
     },
     {
       "type": "socks5",
+      "server": "184.178.172.25",
+      "port": 15291,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 348.09,
+      "tested_at": "2026-06-01T18:39:42.322350+00:00",
+      "is_working": true,
+      "hash": "socks5|184.178.172.25|15291|||",
+      "found_at": "2026-06-01T18:39:46.892203+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "185.185.80.58",
       "port": 1088,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -587180,20 +587391,6 @@
       "hash": "mtproto|sub.iran-tehran.co.uk.|443|3RBEYoISSb16xRkTAiDCXQk=||",
       "found_at": "2026-07-22T04:25:48.191888+00:00",
       "last_seen": "2026-09-27T12:19:33.189401+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "mtproto",
-      "server": "fandogh.co.uk",
-      "port": 4455,
-      "secret": "dd104462821249bd7ac519130220c25d09",
-      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
-      "latency_ms": 354.57,
-      "tested_at": "2026-11-21T17:53:35.160784+00:00",
-      "is_working": true,
-      "hash": "mtproto|fandogh.co.uk|4455|dd104462821249bd7ac519130220c25d09||",
-      "found_at": "2026-11-21T17:53:42.031411+00:00",
-      "last_seen": "2026-12-07T04:03:20.514965+00:00",
       "sent_to_telegram": false
     },
     {
@@ -589792,19 +589989,6 @@
       "sent_to_telegram": false
     },
     {
-      "type": "socks5",
-      "server": "208.102.51.6",
-      "port": 58208,
-      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
-      "latency_ms": 401.63,
-      "tested_at": "2026-05-31T21:32:20.505993+00:00",
-      "is_working": true,
-      "hash": "socks5|208.102.51.6|58208|||",
-      "found_at": "2026-05-31T21:32:25.343843+00:00",
-      "last_seen": "2026-12-06T06:14:07.723779+00:00",
-      "sent_to_telegram": false
-    },
-    {
       "type": "mtproto",
       "server": "edge.rknwatch.digital",
       "port": 443,
@@ -590443,6 +590627,19 @@
     },
     {
       "type": "socks5",
+      "server": "5.255.103.55",
+      "port": 1080,
+      "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
+      "latency_ms": 423.28,
+      "tested_at": "2026-06-01T12:45:53.884288+00:00",
+      "is_working": true,
+      "hash": "socks5|5.255.103.55|1080|||",
+      "found_at": "2026-06-01T12:45:57.811279+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "120.133.82.62",
       "port": 44167,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -590601,6 +590798,20 @@
       "hash": "mtproto|iran-ir.vingardium.co.uk|8443|EERighJJvXrFGRMCIMjdCQ||",
       "found_at": "2026-09-06T00:39:09.108181+00:00",
       "last_seen": "2026-09-08T19:30:29.363157+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "mtproto",
+      "server": "fandogh.co.uk",
+      "port": 4455,
+      "secret": "dd104462821249bd7ac519130220c25d09",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 428.29,
+      "tested_at": "2026-11-21T17:53:35.160784+00:00",
+      "is_working": true,
+      "hash": "mtproto|fandogh.co.uk|4455|dd104462821249bd7ac519130220c25d09||",
+      "found_at": "2026-11-21T17:53:42.031411+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -592945,19 +593156,6 @@
       "sent_to_telegram": false
     },
     {
-      "type": "socks5",
-      "server": "111.119.162.248",
-      "port": 10904,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 524.81,
-      "tested_at": "2026-08-16T01:20:30.455266+00:00",
-      "is_working": true,
-      "hash": "socks5|111.119.162.248|10904|||",
-      "found_at": "2026-08-16T01:20:38.711122+00:00",
-      "last_seen": "2026-10-09T23:51:00.936506+00:00",
-      "sent_to_telegram": false
-    },
-    {
       "type": "mtproto",
       "server": "web.utkanos.life",
       "port": 443,
@@ -593340,6 +593538,20 @@
       "hash": "mtproto|medblock.ink|443|ee8665ca3cc6678d1046ae29d1740ab58a6d6564626c6f636b2e696e6b||",
       "found_at": "2026-07-20T21:43:29.544973+00:00",
       "last_seen": "2026-07-20T21:43:29.544973+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "mtproto",
+      "server": "tg.danvork.su",
+      "port": 443,
+      "secret": "ee91c2a0aabb2de7154e28b743607b92b074672e64616e766f726b2e7375",
+      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
+      "latency_ms": 537.04,
+      "tested_at": "2026-12-07T18:25:43.049742+00:00",
+      "is_working": true,
+      "hash": "mtproto|tg.danvork.su|443|ee91c2a0aabb2de7154e28b743607b92b074672e64616e766f726b2e7375||",
+      "found_at": "2026-12-07T18:25:51.143783+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -624114,6 +624326,19 @@
       "hash": "socks5|77.46.138.233|8080|||",
       "found_at": "2026-08-09T23:32:05.089373+00:00",
       "last_seen": "2026-08-09T23:32:05.089373+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "103.88.234.239",
+      "port": 40004,
+      "source": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies.json",
+      "latency_ms": 1132.36,
+      "tested_at": "2026-09-17T03:50:25.648710+00:00",
+      "is_working": true,
+      "hash": "socks5|103.88.234.239|40004|||",
+      "found_at": "2026-09-17T03:50:34.156181+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -689608,6 +689833,19 @@
     },
     {
       "type": "socks5",
+      "server": "91.238.123.208",
+      "port": 1080,
+      "source": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies.json",
+      "latency_ms": 1195.7,
+      "tested_at": "2026-12-07T18:25:44.719509+00:00",
+      "is_working": true,
+      "hash": "socks5|91.238.123.208|1080|||",
+      "found_at": "2026-12-07T18:25:51.143783+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "206.123.156.228",
       "port": 5386,
       "source": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
@@ -690098,21 +690336,6 @@
       "hash": "socks5|206.123.156.220|4635|||",
       "found_at": "2026-06-23T13:22:06.910905+00:00",
       "last_seen": "2026-06-23T13:22:06.910905+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "82.47.154.48",
-      "port": 42000,
-      "source": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies.json",
-      "username": "userMGEj",
-      "password": "KsySvCAP",
-      "latency_ms": 1196.34,
-      "tested_at": "2026-11-29T18:34:49.779862+00:00",
-      "is_working": true,
-      "hash": "socks5|82.47.154.48|42000||userMGEj|KsySvCAP",
-      "found_at": "2026-11-29T18:34:56.651386+00:00",
-      "last_seen": "2026-11-29T18:34:56.651386+00:00",
       "sent_to_telegram": false
     },
     {
@@ -697232,19 +697455,6 @@
       "hash": "socks5|45.74.31.46|9800|||",
       "found_at": "2026-10-17T13:05:57.521874+00:00",
       "last_seen": "2026-10-17T13:05:57.521874+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "213.27.29.153",
-      "port": 51000,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 1206.86,
-      "tested_at": "2026-06-18T00:22:44.257051+00:00",
-      "is_working": true,
-      "hash": "socks5|213.27.29.153|51000|||",
-      "found_at": "2026-06-18T00:22:50.866500+00:00",
-      "last_seen": "2026-11-18T23:58:26.442195+00:00",
       "sent_to_telegram": false
     },
     {
@@ -706080,19 +706290,6 @@
     },
     {
       "type": "socks5",
-      "server": "36.95.189.165",
-      "port": 5678,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 1225.81,
-      "tested_at": "2026-06-06T11:54:34.433315+00:00",
-      "is_working": true,
-      "hash": "socks5|36.95.189.165|5678|||",
-      "found_at": "2026-06-06T11:54:39.190215+00:00",
-      "last_seen": "2026-11-22T18:16:25.928305+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
       "server": "206.123.156.211",
       "port": 12224,
       "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
@@ -711343,6 +711540,19 @@
       "hash": "socks5|103.146.137.113|1081|||",
       "found_at": "2026-07-29T20:30:08.008496+00:00",
       "last_seen": "2026-07-29T20:30:08.008496+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "213.27.29.153",
+      "port": 51000,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 1252.79,
+      "tested_at": "2026-06-18T00:22:44.257051+00:00",
+      "is_working": true,
+      "hash": "socks5|213.27.29.153|51000|||",
+      "found_at": "2026-06-18T00:22:50.866500+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -720976,6 +721186,19 @@
       "hash": "socks5|107.174.218.124|7890|||",
       "found_at": "2026-06-06T19:54:26.370872+00:00",
       "last_seen": "2026-06-06T19:54:26.370872+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "104.222.245.104",
+      "port": 20025,
+      "source": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies.json",
+      "latency_ms": 2074.87,
+      "tested_at": "2026-12-07T18:25:45.054396+00:00",
+      "is_working": true,
+      "hash": "socks5|104.222.245.104|20025|||",
+      "found_at": "2026-12-07T18:25:51.143783+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -781974,6 +782197,19 @@
     },
     {
       "type": "socks5",
+      "server": "194.1.188.8",
+      "port": 60606,
+      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
+      "latency_ms": 2245.69,
+      "tested_at": "2026-08-25T09:35:51.545179+00:00",
+      "is_working": true,
+      "hash": "socks5|194.1.188.8|60606|||",
+      "found_at": "2026-08-25T09:35:54.129662+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
       "server": "45.74.31.22",
       "port": 11883,
       "source": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies.json",
@@ -785847,19 +786083,6 @@
       "hash": "socks5|158.46.23.102|10080|||",
       "found_at": "2026-08-15T09:33:03.264024+00:00",
       "last_seen": "2026-08-26T02:47:33.228813+00:00",
-      "sent_to_telegram": false
-    },
-    {
-      "type": "socks5",
-      "server": "5.255.103.55",
-      "port": 1080,
-      "source": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Socks5.txt",
-      "latency_ms": 2269.6,
-      "tested_at": "2026-06-01T12:45:53.884288+00:00",
-      "is_working": true,
-      "hash": "socks5|5.255.103.55|1080|||",
-      "found_at": "2026-06-01T12:45:57.811279+00:00",
-      "last_seen": "2026-11-17T00:58:08.348539+00:00",
       "sent_to_telegram": false
     },
     {
@@ -791816,6 +792039,19 @@
       "hash": "socks5|78.186.23.55|3310|||",
       "found_at": "2026-07-18T13:57:37.782383+00:00",
       "last_seen": "2026-07-18T13:57:37.782383+00:00",
+      "sent_to_telegram": false
+    },
+    {
+      "type": "socks5",
+      "server": "188.226.27.24",
+      "port": 1080,
+      "source": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies.json",
+      "latency_ms": 2352.21,
+      "tested_at": "2026-11-05T01:41:43.344535+00:00",
+      "is_working": true,
+      "hash": "socks5|188.226.27.24|1080|||",
+      "found_at": "2026-11-05T01:41:51.710200+00:00",
+      "last_seen": "2026-12-07T18:25:51.143783+00:00",
       "sent_to_telegram": false
     },
     {
@@ -841234,20 +841470,6 @@
       "sent_to_telegram": false
     },
     {
-      "type": "mtproto",
-      "server": "napoli.goooalir.co.uk",
-      "port": 8443,
-      "secret": "dd104462821249bd7ac519130220c25d09",
-      "source": "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt",
-      "latency_ms": 3288.07,
-      "tested_at": "2026-09-04T11:34:46.533098+00:00",
-      "is_working": true,
-      "hash": "mtproto|napoli.goooalir.co.uk|8443|dd104462821249bd7ac519130220c25d09||",
-      "found_at": "2026-09-04T11:34:50.617435+00:00",
-      "last_seen": "2026-12-06T22:39:57.386437+00:00",
-      "sent_to_telegram": false
-    },
-    {
       "type": "socks5",
       "server": "65.20.105.241",
       "port": 10001,
@@ -846688,7 +846910,7 @@
       "sent_to_telegram": false
     }
   ],
-  "last_updated": "2026-12-07T15:59:14.990742+00:00",
-  "total_proxies": 64799,
+  "last_updated": "2026-12-07T18:25:51.143783+00:00",
+  "total_proxies": 64815,
   "created_at": "2026-05-27T16:49:18.177467+00:00"
 }
