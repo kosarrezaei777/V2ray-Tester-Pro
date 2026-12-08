@@ -1863,7 +1863,8 @@
       "hash": "socks5|47.251.73.54|4145|||",
       "found_at": "2026-06-20T04:52:23.002999+00:00",
       "last_seen": "2026-11-30T10:20:02.436611+00:00",
-      "sent_to_telegram": false
+      "sent_to_telegram": true,
+      "sent_at": "2026-12-08T18:54:01.121544+00:00"
     },
     {
       "type": "socks5",
