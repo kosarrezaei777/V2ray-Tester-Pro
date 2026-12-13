@@ -148,28 +148,26 @@ class TelegramPublisher:
     def _build_config_message(self, result: Dict) -> str:
         """Build formatted message for individual config."""
         protocol = result.get('protocol', 'UNKNOWN').upper()
-        ping = result.get('ping', 0)
-        # Get speed directly (already in Mbps from test_runner)
-        download_speed = result.get('download_speed', 0)
-        country = result.get('country', 'Unknown')
         uri = result.get('uri', '')
         
-        speed_mb = download_speed / 8 if download_speed > 0 else 0  # Convert Mbps to MB/s
-        
         # Build message with exact format requested
-        message = f"""🟢 New Config Found
+        message = f"""پروکسی | پروکسی | پروکسی
+پروکسی • پروکسی • پروکسی
+پروکسی | پروکسی | پروکسی
+پروکسی | پروکسی | پروکسی
+پروکسی | پروکسی | پروکسی
+پروکسی | پروکسی | پروکسی
+پروکسی | پروکسی | پروکسی
+پروکسی | پروکسی | پروکسی
+پروکسی | پروکسی | پروکسی
 
-🔐 Protocol: {protocol}
-📶 Ping: {ping:.0f} ms
-⚡ Speed: {speed_mb:.2f} MB/s
-🌍 Location: {country}
+✨✨✨🦋✨✨✨
+🌰@proxy_ana777
+✨✨✨🦋✨✨✨
 
-📋 Config (Tap to copy):
-`{uri}`
+🔐 نوع: {protocol}
 
-🧡 *اینترنت بدون فیلتر حق همه ماست* 
-📤 *با فوروارد کردنش یه نفر دیگه رو هم خوشحال کن!*
-🆔 @vpnbuying"""
+👇 برای اتصال فوری روی لینک زیر کلیک کنید:
+{uri}"""
         
         return message
-
