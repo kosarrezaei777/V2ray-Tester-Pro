@@ -867,7 +867,8 @@
       "hash": "socks5|20.121.252.238|3000|||",
       "found_at": "2026-10-15T21:58:43.530083+00:00",
       "last_seen": "2026-10-15T21:58:43.530083+00:00",
-      "sent_to_telegram": false
+      "sent_to_telegram": true,
+      "sent_at": "2026-12-14T09:56:31.324226+00:00"
     },
     {
       "type": "socks5",
