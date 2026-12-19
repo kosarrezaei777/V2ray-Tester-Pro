@@ -227293,9 +227293,6789 @@
       "found_at": "2026-12-19T00:33:09.265472",
       "hash": "14037e14712e899cdd737fc2abdc8fae",
       "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "95.215.201.18",
+      "ping": 88,
+      "jitter": 68,
+      "download_speed": 54.09,
+      "upload_speed": 37.6,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "95.215.201.18",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10816,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "95.215.201.18",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇺🇸US-95.215.201.18-0265"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@95.215.201.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-95.215.201.18-0265",
+      "country": "United States",
+      "country_code": "US",
+      "city": "Phoenix",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:07:30.421308",
+      "hash": "530001e34f09df75f391148130b71560",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "207.210.125.36",
+      "ping": 126,
+      "jitter": 88,
+      "download_speed": 34.66,
+      "upload_speed": 23.33,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "207.210.125.36",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10819,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "207.210.125.36",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇺🇸US-207.210.125.36-0149"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@207.210.125.36:19999#%F0%9F%87%BA%F0%9F%87%B8US-207.210.125.36-0149",
+      "country": "United States",
+      "country_code": "US",
+      "city": "Detroit",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:07:31.027003",
+      "hash": "209c48fbe58c7c9fcae11b684a705c03",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "193.151.160.18",
+      "ping": 134,
+      "jitter": 106,
+      "download_speed": 27.14,
+      "upload_speed": 20.82,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "193.151.160.18",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10804,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "193.151.160.18",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇺🇸US-193.151.160.18-0148"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.160.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.160.18-0148",
+      "country": "United States",
+      "country_code": "US",
+      "city": "Miami",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:07:31.603804",
+      "hash": "59db2efe9cc086a269a4555f167802b3",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "152.233.17.98",
+      "ping": 162,
+      "jitter": 127,
+      "download_speed": 24.58,
+      "upload_speed": 18.39,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "152.233.17.98",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10813,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "152.233.17.98",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇺🇸US-152.233.17.98-0137"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.17.98:19999#%F0%9F%87%BA%F0%9F%87%B8US-152.233.17.98-0137",
+      "country": "United States",
+      "country_code": "US",
+      "city": "Boston",
+      "isp": "Datacamp Limited",
+      "found_at": "2026-12-19T03:07:32.112767",
+      "hash": "9f7618d18cc2291055c79b2e5a040dbd",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "152.233.17.88",
+      "ping": 176,
+      "jitter": 131,
+      "download_speed": 22.51,
+      "upload_speed": 16.44,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "152.233.17.88",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10814,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "152.233.17.88",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇺🇸US-152.233.17.88-0132"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.17.88:19999#%F0%9F%87%BA%F0%9F%87%B8US-152.233.17.88-0132",
+      "country": "United States",
+      "country_code": "US",
+      "city": "Boston",
+      "isp": "Datacamp Limited",
+      "found_at": "2026-12-19T03:07:32.526559",
+      "hash": "22dce5c000c86446566e098e3320e97e",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "176.126.194.45",
+      "ping": 62,
+      "jitter": 53,
+      "download_speed": 62.37,
+      "upload_speed": 50.07,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "176.126.194.45",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10811,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "176.126.194.45",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇺🇸US-176.126.194.45-0295"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@176.126.194.45:19999#%F0%9F%87%BA%F0%9F%87%B8US-176.126.194.45-0295",
+      "country": "United States",
+      "country_code": "US",
+      "city": "Las Vegas",
+      "isp": "Datacamp Limited",
+      "found_at": "2026-12-19T03:07:33.822366",
+      "hash": "c09c47977bcc75a1754d2ae2f309bd94",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "40.27.216.9",
+      "ping": 147,
+      "jitter": 111,
+      "download_speed": 28.94,
+      "upload_speed": 0.0,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "40.27.216.9",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10818,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "40.27.216.9",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇺🇸US-40.27.216.9-0130"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@40.27.216.9:19999#%F0%9F%87%BA%F0%9F%87%B8US-40.27.216.9-0130",
+      "country": "United States",
+      "country_code": "US",
+      "city": "Chicago",
+      "isp": "Datacamp Limited",
+      "found_at": "2026-12-19T03:07:40.974517",
+      "hash": "595c64fba7f561f5358880e531f68c65",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "82.38.31.210",
+      "ping": 252,
+      "jitter": 178,
+      "download_speed": 13.96,
+      "upload_speed": 10.01,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "82.38.31.210",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10814,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "82.38.31.210",
+                  "port": 8080,
+                  "method": "chacha20-ietf-poly1305",
+                  "password": "k1dBOmOB4oqi7Ump37a1bQ"
+                }
+              ]
+            },
+            "tag": "🇬🇧GB-82.38.31.210-0159"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.210:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.210-0159",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "city": "Amsterdam",
+      "isp": "Greenhost BV",
+      "found_at": "2026-12-19T03:07:45.280441",
+      "hash": "118c9ca7bdb53b5f1632d0959c900c3f",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "158.173.247.130",
+      "ping": 261,
+      "jitter": 183,
+      "download_speed": 13.93,
+      "upload_speed": 10.1,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "158.173.247.130",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10813,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "158.173.247.130",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇹🇭TH-158.173.247.130-0297"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.247.130:19999#%F0%9F%87%B9%F0%9F%87%ADTH-158.173.247.130-0297",
+      "country": "Thailand",
+      "country_code": "TH",
+      "city": "Bangkok",
+      "isp": "GSL Networks Pty LTD",
+      "found_at": "2026-12-19T03:08:32.262235",
+      "hash": "3d248fb6eb5fe724878078db8d3e5549",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "38.91.100.114",
+      "ping": 119,
+      "jitter": 74,
+      "download_speed": 31.69,
+      "upload_speed": 8.98,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "38.91.100.114",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10818,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "38.91.100.114",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇺🇸US-38.91.100.114-0306"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.91.100.114:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.91.100.114-0306",
+      "country": "United States",
+      "country_code": "US",
+      "city": "New York City",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:08:32.631953",
+      "hash": "6fc686357f0850c0626953a0aca18fa0",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "167.17.64.27",
+      "ping": 264,
+      "jitter": 188,
+      "download_speed": 14.93,
+      "upload_speed": 10.45,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "167.17.64.27",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10819,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "167.17.64.27",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇫🇷FR-167.17.64.27-0293"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.17.64.27:19999#%F0%9F%87%AB%F0%9F%87%B7FR-167.17.64.27-0293",
+      "country": "France",
+      "country_code": "FR",
+      "city": "Paris",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:08:32.987713",
+      "hash": "547338aefc07025c8578ce3df9727931",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "67.220.95.130",
+      "ping": 106,
+      "jitter": 76,
+      "download_speed": 34.12,
+      "upload_speed": 15.55,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "67.220.95.130",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10817,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "67.220.95.130",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇺🇸US-67.220.95.130-0317"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@67.220.95.130:19999#%F0%9F%87%BA%F0%9F%87%B8US-67.220.95.130-0317",
+      "country": "United States",
+      "country_code": "US",
+      "city": "Washington",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:08:33.578063",
+      "hash": "d3f4fd423e08cbb115f3b20c0e374a44",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "38.64.138.103",
+      "ping": 93,
+      "jitter": 69,
+      "download_speed": 38.1,
+      "upload_speed": 3.95,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "38.64.138.103",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10802,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "38.64.138.103",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇺🇸US-38.64.138.103-0327"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.64.138.103:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.64.138.103-0327",
+      "country": "United States",
+      "country_code": "US",
+      "city": "Chicago",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:08:33.939741",
+      "hash": "38a27d40c44359e01b032372d076cb73",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "151.242.31.171",
+      "ping": 245,
+      "jitter": 174,
+      "download_speed": 16.68,
+      "upload_speed": 10.06,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "151.242.31.171",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10805,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "151.242.31.171",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇩🇪DE-151.242.31.171-0145"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.31.171:19999#%F0%9F%87%A9%F0%9F%87%AADE-151.242.31.171-0145",
+      "country": "Germany",
+      "country_code": "DE",
+      "city": "Frankfurt am Main",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:08:34.318232",
+      "hash": "038a1e16113455f123ec49ca38122bc8",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "167.17.64.175",
+      "ping": 265,
+      "jitter": 189,
+      "download_speed": 15.01,
+      "upload_speed": 10.09,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "167.17.64.175",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10808,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "167.17.64.175",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇫🇷FR-167.17.64.175-0316"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.17.64.175:19999#%F0%9F%87%AB%F0%9F%87%B7FR-167.17.64.175-0316",
+      "country": "France",
+      "country_code": "FR",
+      "city": "Paris",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:08:34.690862",
+      "hash": "c6b8f73c36e021ea396249988bfb3d49",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "151.242.31.162",
+      "ping": 243,
+      "jitter": 174,
+      "download_speed": 16.12,
+      "upload_speed": 9.69,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "151.242.31.162",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10803,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "151.242.31.162",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇩🇪DE-151.242.31.162-0272"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.31.162:19999#%F0%9F%87%A9%F0%9F%87%AADE-151.242.31.162-0272",
+      "country": "Germany",
+      "country_code": "DE",
+      "city": "Frankfurt am Main",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:08:35.037468",
+      "hash": "ac84ca998f3ae434551ed1a4ae821d81",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "38.64.138.119",
+      "ping": 164,
+      "jitter": 196,
+      "download_speed": 26.64,
+      "upload_speed": 2.88,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": false,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "38.64.138.119",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10811,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "38.64.138.119",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇺🇸US-38.64.138.119-0581"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.64.138.119:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.64.138.119-0581",
+      "country": "United States",
+      "country_code": "US",
+      "city": "Chicago",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:08:37.376528",
+      "hash": "5d40a0b6da3bc2589c40e065cfa405db",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "169.197.141.74",
+      "ping": 114,
+      "jitter": 84,
+      "download_speed": 28.68,
+      "upload_speed": 13.91,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "169.197.141.74",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10808,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "169.197.141.74",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇺🇸US-169.197.141.74-0203"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@169.197.141.74:19999#%F0%9F%87%BA%F0%9F%87%B8US-169.197.141.74-0203",
+      "country": "United States",
+      "country_code": "US",
+      "city": "New York City",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:08:39.176355",
+      "hash": "27b1950dbb149446be9295089dcddb45",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "67.220.74.193",
+      "ping": 137,
+      "jitter": 107,
+      "download_speed": 27.47,
+      "upload_speed": 0.0,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "67.220.74.193",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10814,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "67.220.74.193",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇺🇸US-67.220.74.193-0305"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@67.220.74.193:19999#%F0%9F%87%BA%F0%9F%87%B8US-67.220.74.193-0305",
+      "country": "United States",
+      "country_code": "US",
+      "city": "Miami",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:08:39.566905",
+      "hash": "0a2cc2494da77807e965aa4ddca474c1",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "198.244.201.129",
+      "ping": 497,
+      "jitter": 205,
+      "download_speed": 15.2,
+      "upload_speed": 11.79,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "198.244.201.129",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10819,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "198.244.201.129",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇬🇧GB-198.244.201.129-0325"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@198.244.201.129:19999#%F0%9F%87%AC%F0%9F%87%A7GB-198.244.201.129-0325",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "city": "London",
+      "isp": "OVH SAS",
+      "found_at": "2026-12-19T03:08:39.970661",
+      "hash": "df6950fec3b903b3a59cc2d83f34cfab",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "38.114.120.191",
+      "ping": 258,
+      "jitter": 183,
+      "download_speed": 3.63,
+      "upload_speed": 8.29,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "38.114.120.191",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10816,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "38.114.120.191",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇬🇧GB-38.114.120.191-0519"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.114.120.191:19999#%F0%9F%87%AC%F0%9F%87%A7GB-38.114.120.191-0519",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "city": "London",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:08:40.329293",
+      "hash": "9bfdc9537549c9b6f0375e5bbb1e5297",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "93.177.115.45",
+      "ping": 564,
+      "jitter": 322,
+      "download_speed": 13.99,
+      "upload_speed": 10.01,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "93.177.115.45",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10813,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "93.177.115.45",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇪🇸ES-93.177.115.45-0227"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@93.177.115.45:19999#%F0%9F%87%AA%F0%9F%87%B8ES-93.177.115.45-0227",
+      "country": "Spain",
+      "country_code": "ES",
+      "city": "Madrid",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:08:40.743571",
+      "hash": "64776daaf32955140aef59cdfd5db8a5",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "93.177.115.18",
+      "ping": 300,
+      "jitter": 215,
+      "download_speed": 13.18,
+      "upload_speed": 9.2,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "93.177.115.18",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10802,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "93.177.115.18",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇪🇸ES-93.177.115.18-0251"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@93.177.115.18:19999#%F0%9F%87%AA%F0%9F%87%B8ES-93.177.115.18-0251",
+      "country": "Spain",
+      "country_code": "ES",
+      "city": "Madrid",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:08:41.744646",
+      "hash": "7e3b2c259ec479389cddd7e09f10d66c",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "23.154.136.113",
+      "ping": 189,
+      "jitter": 214,
+      "download_speed": 11.51,
+      "upload_speed": 3.41,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "23.154.136.113",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10806,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "23.154.136.113",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇺🇸US-23.154.136.113-0618"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.154.136.113:19999#%F0%9F%87%BA%F0%9F%87%B8US-23.154.136.113-0618",
+      "country": "United States",
+      "country_code": "US",
+      "city": "Washington",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:08:42.180485",
+      "hash": "a8106c2057cd59f5eb9fb6b0d6481fc3",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "38.114.120.221",
+      "ping": 333,
+      "jitter": 315,
+      "download_speed": 13.48,
+      "upload_speed": 7.18,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": false,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "38.114.120.221",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10810,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "38.114.120.221",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇬🇧GB-38.114.120.221-0524"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.114.120.221:19999#%F0%9F%87%AC%F0%9F%87%A7GB-38.114.120.221-0524",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "city": "London",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:08:42.602640",
+      "hash": "5fd83a398f35df59d4cab37a39cce253",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "102.133.165.160",
+      "ping": 518,
+      "jitter": 422,
+      "download_speed": 7.35,
+      "upload_speed": 5.5,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "102.133.165.160",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10812,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "102.133.165.160",
+                  "port": 16233,
+                  "method": "chacha20-ietf-poly1305",
+                  "password": "Xsy8Ox4yOV3xLlpxtjzs3X"
+                }
+              ]
+            },
+            "tag": "🇿🇦ZA-102.133.165.160-0592"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpYc3k4T3g0eU9WM3hMbHB4dGp6czNY@102.133.165.160:16233#%F0%9F%87%BF%F0%9F%87%A6ZA-102.133.165.160-0592",
+      "country": "South Africa",
+      "country_code": "ZA",
+      "city": "Johannesburg",
+      "isp": "Microsoft Corporation",
+      "found_at": "2026-12-19T03:08:42.988391",
+      "hash": "288a2018ed5d9acbfe7ac144c9bb0427",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "vmess",
+      "address": "54.37.131.126",
+      "ping": 565,
+      "jitter": 322,
+      "download_speed": 12.32,
+      "upload_speed": 6.33,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "54.37.131.126",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10815,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "vmess",
+            "settings": {
+              "vnext": [
+                {
+                  "address": "54.37.131.126",
+                  "port": 80,
+                  "users": [
+                    {
+                      "id": "d6f852a4-7eee-4d79-bca6-824e52193ba1",
+                      "alterId": 0,
+                      "security": "auto"
+                    }
+                  ]
+                }
+              ]
+            },
+            "streamSettings": {
+              "network": "ws",
+              "security": "",
+              "wsSettings": {
+                "path": "/",
+                "headers": {
+                  "Host": "google.whatsapp.snapp.torob.basalam.hesanid8.ir."
+                }
+              }
+            },
+            "tag": "proxy"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "vmess://ewogICAgImFkZCI6ICI1NC4zNy4xMzEuMTI2IiwKICAgICJhaWQiOiAwLAogICAgImhvc3QiOiAiZ29vZ2xlLndoYXRzYXBwLnNuYXBwLnRvcm9iLmJhc2FsYW0uaGVzYW5pZDguaXIuIiwKICAgICJpZCI6ICJkNmY4NTJhNC03ZWVlLTRkNzktYmNhNi04MjRlNTIxOTNiYTEiLAogICAgIm5ldCI6ICJ3cyIsCiAgICAicGF0aCI6ICIvIiwKICAgICJwb3J0IjogODAsCiAgICAicHMiOiAi8J+Hq/Cfh7dGUi01NC4zNy4xMzEuMTI2LTExMzMiLAogICAgInRscyI6ICIiLAogICAgInR5cGUiOiAiYXV0byIsCiAgICAic2VjdXJpdHkiOiAiYXV0byIsCiAgICAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsCiAgICAic25pIjogIiIKfQ==",
+      "country": "Poland",
+      "country_code": "PL",
+      "city": "Wroclaw",
+      "isp": "OVH SAS",
+      "found_at": "2026-12-19T03:08:43.350191",
+      "hash": "fbe70c8fc8c37120e0fd1245450db26c",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "vmess",
+      "address": "168.110.63.247",
+      "ping": 203,
+      "jitter": 179,
+      "download_speed": 15.65,
+      "upload_speed": 12.19,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "168.110.63.247",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10803,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "vmess",
+            "settings": {
+              "vnext": [
+                {
+                  "address": "168.110.63.247",
+                  "port": 8081,
+                  "users": [
+                    {
+                      "id": "c3bde296-8e44-4b8c-a325-577d5b3cc7c8",
+                      "alterId": 0,
+                      "security": "auto"
+                    }
+                  ]
+                }
+              ]
+            },
+            "streamSettings": {
+              "network": "ws",
+              "security": "",
+              "wsSettings": {
+                "path": "/vless",
+                "headers": {
+                  "Host": "168.110.63.247"
+                }
+              }
+            },
+            "tag": "proxy"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "vmess://ewogICAgImFkZCI6ICIxNjguMTEwLjYzLjI0NyIsCiAgICAiYWlkIjogMCwKICAgICJob3N0IjogIjE2OC4xMTAuNjMuMjQ3IiwKICAgICJpZCI6ICJjM2JkZTI5Ni04ZTQ0LTRiOGMtYTMyNS01NzdkNWIzY2M3YzgiLAogICAgIm5ldCI6ICJ3cyIsCiAgICAicGF0aCI6ICIvdmxlc3MiLAogICAgInBvcnQiOiA4MDgxLAogICAgInBzIjogIvCfh6/wn4e1SlAtMTY4LjExMC42My4yNDctMTEzNSIsCiAgICAidGxzIjogIiIsCiAgICAidHlwZSI6ICJhdXRvIiwKICAgICJzZWN1cml0eSI6ICJhdXRvIiwKICAgICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwKICAgICJzbmkiOiAiIgp9",
+      "country": "Japan",
+      "country_code": "JP",
+      "city": "Inzai",
+      "isp": "Oracle Corporation",
+      "found_at": "2026-12-19T03:08:43.698006",
+      "hash": "d568d430fa0f5b3e0383efdfe8f0b4b7",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "45.133.192.254",
+      "ping": 618,
+      "jitter": 431,
+      "download_speed": 10.12,
+      "upload_speed": 7.48,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "45.133.192.254",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10818,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "45.133.192.254",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇮🇸IS-45.133.192.254-0536"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.133.192.254:19999#%F0%9F%87%AE%F0%9F%87%B8IS-45.133.192.254-0536",
+      "country": "Iceland",
+      "country_code": "IS",
+      "city": "Reykjanesbaer",
+      "isp": "Realcloud OU",
+      "found_at": "2026-12-19T03:08:44.064004",
+      "hash": "6f27ae1810355adbd6ab302a8f8ff923",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "trojan",
+      "address": "sclass-c2.catcat321.com",
+      "ping": 498,
+      "jitter": 534,
+      "download_speed": 10.3,
+      "upload_speed": 7.27,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "sclass-c2.catcat321.com",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10804,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "trojan",
+            "settings": {
+              "servers": [
+                {
+                  "address": "sclass-c2.catcat321.com",
+                  "port": 20003,
+                  "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
+                }
+              ]
+            },
+            "streamSettings": {
+              "network": "tcp",
+              "security": "tls",
+              "tlsSettings": {
+                "serverName": "hk.catxstar.com",
+                "allowInsecure": true,
+                "fingerprint": "chrome",
+                "alpn": [
+                  "h2",
+                  "http/1.1"
+                ]
+              },
+              "tcpSettings": {
+                "header": {
+                  "type": "none"
+                }
+              }
+            },
+            "tag": "proxy"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com#%F0%9F%87%BA%F0%9F%87%B8US-157.254.38.210-0594",
+      "country": "United States",
+      "country_code": "United States",
+      "city": "Los Angeles",
+      "isp": "Ipxo LLC",
+      "found_at": "2026-12-19T03:08:44.581888",
+      "hash": "b34f6c22ec964ee300b262cf50a301a7",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "102.37.156.224",
+      "ping": 517,
+      "jitter": 415,
+      "download_speed": 6.46,
+      "upload_speed": 3.43,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "102.37.156.224",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10800,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "102.37.156.224",
+                  "port": 443,
+                  "method": "chacha20-ietf-poly1305",
+                  "password": "aduB9HGxQHjA2SBMRjkHX6"
+                }
+              ]
+            },
+            "tag": "🇿🇦ZA-102.37.156.224-0591"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphZHVCOUhHeFFIakEyU0JNUmprSFg2@102.37.156.224:443#%F0%9F%87%BF%F0%9F%87%A6ZA-102.37.156.224-0591",
+      "country": "South Africa",
+      "country_code": "ZA",
+      "city": "Johannesburg",
+      "isp": "Microsoft Corporation",
+      "found_at": "2026-12-19T03:08:45.066695",
+      "hash": "34a4f75febb9c6008c1ec6eb941e3961",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "38.109.228.110",
+      "ping": 267,
+      "jitter": 190,
+      "download_speed": 11.45,
+      "upload_speed": 8.65,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "38.109.228.110",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10811,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "38.109.228.110",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇫🇷FR-38.109.228.110-0318"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.109.228.110:19999#%F0%9F%87%AB%F0%9F%87%B7FR-38.109.228.110-0318",
+      "country": "France",
+      "country_code": "FR",
+      "city": "Paris",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:08:45.467437",
+      "hash": "d1d49cebcf0bba36b7a930f12e696ee3",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "vmess",
+      "address": "169.197.141.159",
+      "ping": 165,
+      "jitter": 175,
+      "download_speed": 17.72,
+      "upload_speed": 11.09,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "169.197.141.159",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10816,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "vmess",
+            "settings": {
+              "vnext": [
+                {
+                  "address": "169.197.141.159",
+                  "port": 443,
+                  "users": [
+                    {
+                      "id": "ee716238-0808-4db5-a6be-145dab475114",
+                      "alterId": 0,
+                      "security": "auto"
+                    }
+                  ]
+                }
+              ]
+            },
+            "streamSettings": {
+              "network": "ws",
+              "security": "tls",
+              "tlsSettings": {
+                "serverName": "avgobeat.org",
+                "allowInsecure": true,
+                "fingerprint": "chrome"
+              },
+              "wsSettings": {
+                "path": "/linkvws",
+                "headers": {
+                  "Host": "avgobeat.org"
+                }
+              }
+            },
+            "tag": "proxy"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "vmess://ewogICAgImFkZCI6ICIxNjkuMTk3LjE0MS4xNTkiLAogICAgImFpZCI6IDAsCiAgICAiaG9zdCI6ICJhdmdvYmVhdC5vcmciLAogICAgImlkIjogImVlNzE2MjM4LTA4MDgtNGRiNS1hNmJlLTE0NWRhYjQ3NTExNCIsCiAgICAibmV0IjogIndzIiwKICAgICJwYXRoIjogIi9saW5rdndzIiwKICAgICJwb3J0IjogNDQzLAogICAgInBzIjogIvCfh7rwn4e4VVMtMTY5LjE5Ny4xNDEuMTU5LTExNDYiLAogICAgInRscyI6ICJ0bHMiLAogICAgInR5cGUiOiAiYXV0byIsCiAgICAic2VjdXJpdHkiOiAiYXV0byIsCiAgICAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsCiAgICAic25pIjogIiIKfQ==",
+      "country": "United States",
+      "country_code": "US",
+      "city": "New York City",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:08:46.494420",
+      "hash": "c5ef17ca678ade3a80cc9b13506783c8",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "38.91.101.225",
+      "ping": 524,
+      "jitter": 228,
+      "download_speed": 7.27,
+      "upload_speed": 10.43,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "38.91.101.225",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10807,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "38.91.101.225",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇺🇸US-38.91.101.225-0615"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.91.101.225:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.91.101.225-0615",
+      "country": "United States",
+      "country_code": "US",
+      "city": "New York City",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:08:47.392600",
+      "hash": "8cfc03d9680065034438b5c13a720d16",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "vmess",
+      "address": "168.110.63.247",
+      "ping": 426,
+      "jitter": 332,
+      "download_speed": 13.63,
+      "upload_speed": 11.01,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "168.110.63.247",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10808,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "vmess",
+            "settings": {
+              "vnext": [
+                {
+                  "address": "168.110.63.247",
+                  "port": 8081,
+                  "users": [
+                    {
+                      "id": "c3bde296-8e44-4b8c-a325-577d5b3cc7c8",
+                      "alterId": 0,
+                      "security": "auto"
+                    }
+                  ]
+                }
+              ]
+            },
+            "streamSettings": {
+              "network": "ws",
+              "security": "",
+              "wsSettings": {
+                "path": "/vless",
+                "headers": {}
+              }
+            },
+            "tag": "proxy"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "vmess://ewogICAgImFkZCI6ICIxNjguMTEwLjYzLjI0NyIsCiAgICAiYWlkIjogMCwKICAgICJob3N0IjogIiIsCiAgICAiaWQiOiAiYzNiZGUyOTYtOGU0NC00YjhjLWEzMjUtNTc3ZDViM2NjN2M4IiwKICAgICJuZXQiOiAid3MiLAogICAgInBhdGgiOiAiL3ZsZXNzIiwKICAgICJwb3J0IjogODA4MSwKICAgICJwcyI6ICLwn4ev8J+HtUpQLTE2OC4xMTAuNjMuMjQ3LTU4OTYiLAogICAgInRscyI6ICIiLAogICAgInR5cGUiOiAiYXV0byIsCiAgICAic2VjdXJpdHkiOiAiYXV0byIsCiAgICAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsCiAgICAic25pIjogIiIKfQ==",
+      "country": "Japan",
+      "country_code": "JP",
+      "city": "Inzai",
+      "isp": "Oracle Corporation",
+      "found_at": "2026-12-19T03:08:48.082916",
+      "hash": "93c35dd065c6a5d383f486955d56c94b",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "93.177.115.81",
+      "ping": 432,
+      "jitter": 293,
+      "download_speed": 14.64,
+      "upload_speed": 0.0,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "93.177.115.81",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10817,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "93.177.115.81",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇪🇸ES-93.177.115.81-1825"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@93.177.115.81:19999#%F0%9F%87%AA%F0%9F%87%B8ES-93.177.115.81-1825",
+      "country": "Spain",
+      "country_code": "ES",
+      "city": "Madrid",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:08:50.136670",
+      "hash": "9a2b9ec81c109b537de169ec3953a4f7",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "149.7.16.30",
+      "ping": 261,
+      "jitter": 190,
+      "download_speed": 14.89,
+      "upload_speed": 0.0,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "149.7.16.30",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10805,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "149.7.16.30",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇬🇧GB-149.7.16.30-0514"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.7.16.30:19999#%F0%9F%87%AC%F0%9F%87%A7GB-149.7.16.30-0514",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "city": "London",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:08:50.585073",
+      "hash": "29ce1deb8a95243d201ab526e142423a",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "38.109.228.210",
+      "ping": 496,
+      "jitter": 246,
+      "download_speed": 10.8,
+      "upload_speed": 7.09,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "38.109.228.210",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10802,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "38.109.228.210",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇫🇷FR-38.109.228.210-0506"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.109.228.210:19999#%F0%9F%87%AB%F0%9F%87%B7FR-38.109.228.210-0506",
+      "country": "France",
+      "country_code": "FR",
+      "city": "Paris",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:08:50.933355",
+      "hash": "b88cba0574b743b3a53e31b2b7e9db18",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "38.109.228.144",
+      "ping": 469,
+      "jitter": 176,
+      "download_speed": 12.31,
+      "upload_speed": 7.34,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "38.109.228.144",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10812,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "38.109.228.144",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇫🇷FR-38.109.228.144-0281"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.109.228.144:19999#%F0%9F%87%AB%F0%9F%87%B7FR-38.109.228.144-0281",
+      "country": "France",
+      "country_code": "FR",
+      "city": "Paris",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:08:52.508704",
+      "hash": "0d1a0790d37ef5a1c6ef82497ffb0557",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "167.17.64.87",
+      "ping": 287,
+      "jitter": 229,
+      "download_speed": 10.78,
+      "upload_speed": 8.21,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "167.17.64.87",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10804,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "167.17.64.87",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇫🇷FR-167.17.64.87-0610"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.17.64.87:19999#%F0%9F%87%AB%F0%9F%87%B7FR-167.17.64.87-0610",
+      "country": "France",
+      "country_code": "FR",
+      "city": "Paris",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:08:52.890613",
+      "hash": "e12439ad3266689ebfa0ee89b48fa2c5",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "172.99.190.13",
+      "ping": 299,
+      "jitter": 217,
+      "download_speed": 16.11,
+      "upload_speed": 9.78,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "172.99.190.13",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10809,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "172.99.190.13",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇬🇧GB-172.99.190.13-0513"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.99.190.13:19999#%F0%9F%87%AC%F0%9F%87%A7GB-172.99.190.13-0513",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "city": "London",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:08:53.201923",
+      "hash": "b434e2ecaa35ca38cc3d320202b1520f",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "149.7.16.66",
+      "ping": 151,
+      "jitter": 0,
+      "download_speed": 14.62,
+      "upload_speed": 8.04,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "149.7.16.66",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10813,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "149.7.16.66",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇬🇧GB-149.7.16.66-0323"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.7.16.66:19999#%F0%9F%87%AC%F0%9F%87%A7GB-149.7.16.66-0323",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "city": "London",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:08:53.591924",
+      "hash": "6f1618bfacd85b098228d1a7c20e1e45",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "152.53.1.57",
+      "ping": 411,
+      "jitter": 413,
+      "download_speed": 9.96,
+      "upload_speed": 6.8,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "152.53.1.57",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10815,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "152.53.1.57",
+                  "port": 8388,
+                  "method": "chacha20-ietf-poly1305",
+                  "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
+                }
+              ]
+            },
+            "tag": "🇦🇹AT-152.53.1.57-0466"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA==@152.53.1.57:8388#%F0%9F%87%A6%F0%9F%87%B9AT-152.53.1.57-0466",
+      "country": "Austria",
+      "country_code": "AT",
+      "city": "Vienna",
+      "isp": "netcup GmbH",
+      "found_at": "2026-12-19T03:08:53.921222",
+      "hash": "02896e6cf97034f3bb350aceaf6cb875",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "123.31.38.177",
+      "ping": 473,
+      "jitter": 252,
+      "download_speed": 6.58,
+      "upload_speed": 4.23,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "123.31.38.177",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10814,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "123.31.38.177",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇻🇳VN-123.31.38.177-0590"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@123.31.38.177:19999#%F0%9F%87%BB%F0%9F%87%B3VN-123.31.38.177-0590",
+      "country": "Vietnam",
+      "country_code": "VN",
+      "city": "Hanoi",
+      "isp": "VIETNAM POSTS AND TELECOMMUNICATIONS GROUP",
+      "found_at": "2026-12-19T03:08:54.327923",
+      "hash": "0d24752e63c7dd9679fe5603dade125d",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "172.99.190.64",
+      "ping": 397,
+      "jitter": 425,
+      "download_speed": 14.64,
+      "upload_speed": 8.34,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "172.99.190.64",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10818,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "172.99.190.64",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇬🇧GB-172.99.190.64-0518"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.99.190.64:19999#%F0%9F%87%AC%F0%9F%87%A7GB-172.99.190.64-0518",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "city": "London",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:08:55.038836",
+      "hash": "edbb40852d5b747953a6a5e50d5e4bf6",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "vmess",
+      "address": "57.128.164.21",
+      "ping": 319,
+      "jitter": 307,
+      "download_speed": 15.45,
+      "upload_speed": 8.32,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "57.128.164.21",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10807,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "vmess",
+            "settings": {
+              "vnext": [
+                {
+                  "address": "57.128.164.21",
+                  "port": 80,
+                  "users": [
+                    {
+                      "id": "d94c0c3e-94cc-4177-ae6d-9a2ead84cd97",
+                      "alterId": 0,
+                      "security": "auto"
+                    }
+                  ]
+                }
+              ]
+            },
+            "streamSettings": {
+              "network": "ws",
+              "security": "",
+              "wsSettings": {
+                "path": "/d3d3LmlyYW5ob3N0LmNvbQ==",
+                "headers": {
+                  "Host": "https.http.www.net.com.ramseyv2.ir."
+                }
+              }
+            },
+            "tag": "proxy"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "vmess://ewogICAgImFkZCI6ICI1Ny4xMjguMTY0LjIxIiwKICAgICJhaWQiOiAwLAogICAgImhvc3QiOiAiaHR0cHMuaHR0cC53d3cubmV0LmNvbS5yYW1zZXl2Mi5pci4iLAogICAgImlkIjogImQ5NGMwYzNlLTk0Y2MtNDE3Ny1hZTZkLTlhMmVhZDg0Y2Q5NyIsCiAgICAibmV0IjogIndzIiwKICAgICJwYXRoIjogIi9kM2QzTG1seVlXNW9iM04wTG1OdmJRPT0iLAogICAgInBvcnQiOiA4MCwKICAgICJwcyI6ICLwn4er8J+Ht0ZSLTU3LjEyOC4xNjQuMjEtMTEzNiIsCiAgICAidGxzIjogIiIsCiAgICAidHlwZSI6ICJhdXRvIiwKICAgICJzZWN1cml0eSI6ICJhdXRvIiwKICAgICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwKICAgICJzbmkiOiAiIgp9",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "city": "London",
+      "isp": "OVH SAS",
+      "found_at": "2026-12-19T03:08:55.654559",
+      "hash": "0e8ba4c8b58c28d35875928d0c906899",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "84.247.155.196",
+      "ping": 369,
+      "jitter": 448,
+      "download_speed": 5.9,
+      "upload_speed": 10.82,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "84.247.155.196",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10803,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "84.247.155.196",
+                  "port": 80,
+                  "method": "aes-256-gcm",
+                  "password": "3eOFeNssde7PYYMv"
+                }
+              ]
+            },
+            "tag": "🇯🇵JP-84.247.155.196-5796"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206M2VPRmVOc3NkZTdQWVlNdg==@84.247.155.196:80#%F0%9F%87%AF%F0%9F%87%B5JP-84.247.155.196-5796",
+      "country": "Japan",
+      "country_code": "JP",
+      "city": "Tokyo",
+      "isp": "Contabo Asia Private Limited",
+      "found_at": "2026-12-19T03:08:56.026540",
+      "hash": "2d0e5871573b591d3a0144a4f9c3346d",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "84.247.155.196",
+      "ping": 206,
+      "jitter": 105,
+      "download_speed": 4.41,
+      "upload_speed": 9.81,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "84.247.155.196",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10800,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "84.247.155.196",
+                  "port": 443,
+                  "method": "aes-256-gcm",
+                  "password": "3eOFeNssde7PYYMv"
+                }
+              ]
+            },
+            "tag": "🇯🇵JP-84.247.155.196-5797"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206M2VPRmVOc3NkZTdQWVlNdg==@84.247.155.196:443#%F0%9F%87%AF%F0%9F%87%B5JP-84.247.155.196-5797",
+      "country": "Japan",
+      "country_code": "JP",
+      "city": "Tokyo",
+      "isp": "Contabo Asia Private Limited",
+      "found_at": "2026-12-19T03:08:56.695199",
+      "hash": "e5a7b23e7fcea8da5ec2bf48137af282",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "67.220.85.175",
+      "ping": 206,
+      "jitter": 235,
+      "download_speed": 19.73,
+      "upload_speed": 2.01,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "67.220.85.175",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10819,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "67.220.85.175",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇺🇸US-67.220.85.175-0309"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@67.220.85.175:19999#%F0%9F%87%BA%F0%9F%87%B8US-67.220.85.175-0309",
+      "country": "United States",
+      "country_code": "US",
+      "city": "New York City",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:08:57.354682",
+      "hash": "c270680f0fb225584fae74acb5d23b20",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "186.190.215.60",
+      "ping": 275,
+      "jitter": 196,
+      "download_speed": 12.82,
+      "upload_speed": 9.44,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "186.190.215.60",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10805,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "186.190.215.60",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇨🇭CH-186.190.215.60-0474"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@186.190.215.60:19999#%F0%9F%87%A8%F0%9F%87%ADCH-186.190.215.60-0474",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "city": "Zurich",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:08:58.142079",
+      "hash": "2d5381097ffef8e3c0fd437eb9d865a7",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "38.109.228.162",
+      "ping": 266,
+      "jitter": 190,
+      "download_speed": 13.5,
+      "upload_speed": 3.97,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "38.109.228.162",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10808,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "38.109.228.162",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇫🇷FR-38.109.228.162-0288"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.109.228.162:19999#%F0%9F%87%AB%F0%9F%87%B7FR-38.109.228.162-0288",
+      "country": "France",
+      "country_code": "FR",
+      "city": "Paris",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:08:58.496858",
+      "hash": "2b3ba4572ff6f2fe38fd85ae9fbca06d",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "82.38.31.218",
+      "ping": 266,
+      "jitter": 189,
+      "download_speed": 12.62,
+      "upload_speed": 9.4,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "82.38.31.218",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10802,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "82.38.31.218",
+                  "port": 8080,
+                  "method": "chacha20-ietf-poly1305",
+                  "password": "k1dBOmOB4oqi7Ump37a1bQ"
+                }
+              ]
+            },
+            "tag": "🇬🇧GB-82.38.31.218-5837"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.218:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.218-5837",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "city": "Amsterdam",
+      "isp": "Greenhost BV",
+      "found_at": "2026-12-19T03:08:59.228673",
+      "hash": "2cf996f122ada689648f65349e1166d3",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "82.38.31.176",
+      "ping": 579,
+      "jitter": 135,
+      "download_speed": 13.9,
+      "upload_speed": 0.0,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "82.38.31.176",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10810,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "82.38.31.176",
+                  "port": 8080,
+                  "method": "chacha20-ietf-poly1305",
+                  "password": "k1dBOmOB4oqi7Ump37a1bQ"
+                }
+              ]
+            },
+            "tag": "🇬🇧GB-82.38.31.176-0170"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.176:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.176-0170",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "city": "Amsterdam",
+      "isp": "Greenhost BV",
+      "found_at": "2026-12-19T03:08:59.952553",
+      "hash": "a5822c700b2335fc06c68f8b6ef1c60b",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "172.99.190.149",
+      "ping": 486,
+      "jitter": 211,
+      "download_speed": 6.65,
+      "upload_speed": 0.0,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "172.99.190.149",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10806,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "172.99.190.149",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇬🇧GB-172.99.190.149-0321"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.99.190.149:19999#%F0%9F%87%AC%F0%9F%87%A7GB-172.99.190.149-0321",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "city": "London",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:09:00.667829",
+      "hash": "d3a889b4dcb5b910bb625c4056efac68",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "82.38.31.46",
+      "ping": 438,
+      "jitter": 269,
+      "download_speed": 13.99,
+      "upload_speed": 8.72,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "82.38.31.46",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10804,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "82.38.31.46",
+                  "port": 8080,
+                  "method": "chacha20-ietf-poly1305",
+                  "password": "oZIoA69Q8yhcQV8ka3Pa3A"
+                }
+              ]
+            },
+            "tag": "🇬🇧GB-82.38.31.46-0555"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.46:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.46-0555",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "city": "Amsterdam",
+      "isp": "Greenhost BV",
+      "found_at": "2026-12-19T03:09:01.676526",
+      "hash": "3a147b01da52fa826f46aa2cf2c8348f",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "82.38.31.219",
+      "ping": 334,
+      "jitter": 314,
+      "download_speed": 11.59,
+      "upload_speed": 8.79,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "82.38.31.219",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10809,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "82.38.31.219",
+                  "port": 8080,
+                  "method": "chacha20-ietf-poly1305",
+                  "password": "k1dBOmOB4oqi7Ump37a1bQ"
+                }
+              ]
+            },
+            "tag": "🇬🇧GB-82.38.31.219-5838"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.219:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.219-5838",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "city": "Amsterdam",
+      "isp": "Greenhost BV",
+      "found_at": "2026-12-19T03:09:02.039280",
+      "hash": "7235352b5bd60b3aaee2c5a9753ca8dc",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "79.127.184.75",
+      "ping": 499,
+      "jitter": 140,
+      "download_speed": 11.52,
+      "upload_speed": 8.75,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "79.127.184.75",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10814,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "79.127.184.75",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇨🇭CH-79.127.184.75-0482"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.127.184.75:19999#%F0%9F%87%A8%F0%9F%87%ADCH-79.127.184.75-0482",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "city": "Zurich",
+      "isp": "Datacamp Limited",
+      "found_at": "2026-12-19T03:09:02.764264",
+      "hash": "56fb78af928f3ecf4f65263eb77452f6",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "141.98.101.178",
+      "ping": 409,
+      "jitter": 237,
+      "download_speed": 13.1,
+      "upload_speed": 9.44,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "141.98.101.178",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10800,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "141.98.101.178",
+                  "port": 443,
+                  "method": "aes-128-gcm",
+                  "password": "shadowsocks"
+                }
+              ]
+            },
+            "tag": "🇬🇧GB-141.98.101.178-0527"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.178:443#%F0%9F%87%AC%F0%9F%87%A7GB-141.98.101.178-0527",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "city": "Manchester",
+      "isp": "M247 Europe SRL",
+      "found_at": "2026-12-19T03:09:04.016400",
+      "hash": "651da76ea3c41f679e95d272831b580c",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "141.98.101.181",
+      "ping": 405,
+      "jitter": 442,
+      "download_speed": 12.89,
+      "upload_speed": 11.33,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "141.98.101.181",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10819,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "141.98.101.181",
+                  "port": 443,
+                  "method": "aes-128-gcm",
+                  "password": "shadowsocks"
+                }
+              ]
+            },
+            "tag": "🇬🇧GB-141.98.101.181-0526"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.181:443#%F0%9F%87%AC%F0%9F%87%A7GB-141.98.101.181-0526",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "city": "Manchester",
+      "isp": "M247 Europe SRL",
+      "found_at": "2026-12-19T03:09:04.692591",
+      "hash": "c4fee8eba30814ddef5635792f65e9be",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "141.98.101.182",
+      "ping": 419,
+      "jitter": 260,
+      "download_speed": 14.03,
+      "upload_speed": 10.42,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "141.98.101.182",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10808,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "141.98.101.182",
+                  "port": 443,
+                  "method": "aes-128-gcm",
+                  "password": "shadowsocks"
+                }
+              ]
+            },
+            "tag": "🇬🇧GB-141.98.101.182-0528"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.182:443#%F0%9F%87%AC%F0%9F%87%A7GB-141.98.101.182-0528",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "city": "Manchester",
+      "isp": "M247 Europe SRL",
+      "found_at": "2026-12-19T03:09:05.736715",
+      "hash": "53db15b3723f84d3cd62ad7a89d02967",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "79.127.141.119",
+      "ping": 325,
+      "jitter": 282,
+      "download_speed": 6.48,
+      "upload_speed": 10.51,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "79.127.141.119",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10810,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "79.127.141.119",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇩🇪DE-79.127.141.119-0494"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.127.141.119:19999#%F0%9F%87%A9%F0%9F%87%AADE-79.127.141.119-0494",
+      "country": "Germany",
+      "country_code": "DE",
+      "city": "Frankfurt am Main",
+      "isp": "Datacamp Limited",
+      "found_at": "2026-12-19T03:09:08.367062",
+      "hash": "9e2f3141a256384f207d8e52ae94d925",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "66.163.117.245",
+      "ping": 618,
+      "jitter": 404,
+      "download_speed": 3.1,
+      "upload_speed": 9.37,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "66.163.117.245",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10815,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "66.163.117.245",
+                  "port": 443,
+                  "method": "chacha20-ietf-poly1305",
+                  "password": "n87cM0Lv7Y3T"
+                }
+              ]
+            },
+            "tag": "🇬🇧GB-66.163.117.245-0520"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuODdjTTBMdjdZM1Q=@66.163.117.245:443#%F0%9F%87%AC%F0%9F%87%A7GB-66.163.117.245-0520",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "city": "London",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:09:08.742463",
+      "hash": "b7a6b98f2a1826f19e766f6b7c8355f2",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "82.38.31.178",
+      "ping": 368,
+      "jitter": 202,
+      "download_speed": 0.0,
+      "upload_speed": 8.25,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "82.38.31.178",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10812,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "82.38.31.178",
+                  "port": 8080,
+                  "method": "chacha20-ietf-poly1305",
+                  "password": "k1dBOmOB4oqi7Ump37a1bQ"
+                }
+              ]
+            },
+            "tag": "🇬🇧GB-82.38.31.178-0172"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.178:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.178-0172",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "city": "Amsterdam",
+      "isp": "Greenhost BV",
+      "found_at": "2026-12-19T03:09:09.123480",
+      "hash": "bfa3c1b56f0742a5ada8fdde0efe4e5c",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "51.222.12.127",
+      "ping": 1930,
+      "jitter": 2032,
+      "download_speed": 5.46,
+      "upload_speed": 4.24,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": false,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "51.222.12.127",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10816,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "51.222.12.127",
+                  "port": 445,
+                  "method": "aes-256-gcm",
+                  "password": "zDNVedRFPQexG9v"
+                }
+              ]
+            },
+            "tag": "🇨🇦CA-51.222.12.127-0473"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.12.127:445#%F0%9F%87%A8%F0%9F%87%A6CA-51.222.12.127-0473",
+      "country": "Canada",
+      "country_code": "CA",
+      "city": "Beauharnois-Salaberry",
+      "isp": "OVH SAS",
+      "found_at": "2026-12-19T03:09:09.640216",
+      "hash": "c25467e51d39b52f597dfc1dbfef84e5",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "108.181.124.226",
+      "ping": 327,
+      "jitter": 320,
+      "download_speed": 14.82,
+      "upload_speed": 0.0,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "108.181.124.226",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10813,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "108.181.124.226",
+                  "port": 443,
+                  "method": "chacha20-ietf-poly1305",
+                  "password": "6daLqV3AjUb3"
+                }
+              ]
+            },
+            "tag": "🇳🇱NL-108.181.124.226-0161"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2ZGFMcVYzQWpVYjM=@108.181.124.226:443#%F0%9F%87%B3%F0%9F%87%B1NL-108.181.124.226-0161",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "city": "Amsterdam",
+      "isp": "Psychz Networks",
+      "found_at": "2026-12-19T03:09:10.008139",
+      "hash": "d1bbc55b20230aba59837dd4ea8b0b87",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "vmess",
+      "address": "57.129.132.223",
+      "ping": 431,
+      "jitter": 239,
+      "download_speed": 3.36,
+      "upload_speed": 4.85,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "57.129.132.223",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10803,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "vmess",
+            "settings": {
+              "vnext": [
+                {
+                  "address": "57.129.132.223",
+                  "port": 80,
+                  "users": [
+                    {
+                      "id": "a25cbf11-2908-4a1b-a3a8-9a571777dca3",
+                      "alterId": 0,
+                      "security": "auto"
+                    }
+                  ]
+                }
+              ]
+            },
+            "streamSettings": {
+              "network": "ws",
+              "security": "",
+              "wsSettings": {
+                "path": "/vmess/",
+                "headers": {
+                  "Host": "google.com"
+                }
+              }
+            },
+            "tag": "proxy"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "vmess://ewogICAgImFkZCI6ICI1Ny4xMjkuMTMyLjIyMyIsCiAgICAiYWlkIjogMCwKICAgICJob3N0IjogImdvb2dsZS5jb20iLAogICAgImlkIjogImEyNWNiZjExLTI5MDgtNGExYi1hM2E4LTlhNTcxNzc3ZGNhMyIsCiAgICAibmV0IjogIndzIiwKICAgICJwYXRoIjogIi92bWVzcy8iLAogICAgInBvcnQiOiA4MCwKICAgICJwcyI6ICLwn4es8J+Hp0dCLTU3LjEyOS4xMzIuMjIzLTExMzciLAogICAgInRscyI6ICIiLAogICAgInR5cGUiOiAiYXV0byIsCiAgICAic2VjdXJpdHkiOiAiYXV0byIsCiAgICAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsCiAgICAic25pIjogIiIKfQ==",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "city": "London",
+      "isp": "OVH SAS",
+      "found_at": "2026-12-19T03:09:11.632387",
+      "hash": "9b5fc0c3a3dccc9c8b1d1ebecf6e5b3c",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "198.98.53.130",
+      "ping": 244,
+      "jitter": 304,
+      "download_speed": 0.96,
+      "upload_speed": 23.24,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "198.98.53.130",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10802,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "198.98.53.130",
+                  "port": 443,
+                  "method": "chacha20-ietf-poly1305",
+                  "password": "eDfN7SODQceIOmIAbtJJtK"
+                }
+              ]
+            },
+            "tag": "🇺🇸US-198.98.53.130-5818"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplRGZON1NPRFFjZUlPbUlBYnRKSnRL@198.98.53.130:443#%F0%9F%87%BA%F0%9F%87%B8US-198.98.53.130-5818",
+      "country": "United States",
+      "country_code": "US",
+      "city": "New York City",
+      "isp": "FranTech Solutions",
+      "found_at": "2026-12-19T03:09:12.682640",
+      "hash": "656f9784ee2d25d833e25fd579a6d1e0",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "141.98.101.179",
+      "ping": 335,
+      "jitter": 332,
+      "download_speed": 0.0,
+      "upload_speed": 10.27,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "141.98.101.179",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10805,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "141.98.101.179",
+                  "port": 443,
+                  "method": "aes-128-gcm",
+                  "password": "shadowsocks"
+                }
+              ]
+            },
+            "tag": "🇬🇧GB-141.98.101.179-0529"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.179:443#%F0%9F%87%AC%F0%9F%87%A7GB-141.98.101.179-0529",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "city": "Manchester",
+      "isp": "M247 Europe SRL",
+      "found_at": "2026-12-19T03:09:13.897508",
+      "hash": "dd462a2dea5cc2ac06aac0149e9c4602",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "vmess",
+      "address": "8.222.172.146",
+      "ping": 419,
+      "jitter": 248,
+      "download_speed": 3.18,
+      "upload_speed": 0.0,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": false,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "8.222.172.146",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10817,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "vmess",
+            "settings": {
+              "vnext": [
+                {
+                  "address": "8.222.172.146",
+                  "port": 54327,
+                  "users": [
+                    {
+                      "id": "8a3d03bc-9b35-43b4-d901-c8531f2bbc6d",
+                      "alterId": 0,
+                      "security": "auto"
+                    }
+                  ]
+                }
+              ]
+            },
+            "streamSettings": {
+              "network": "ws",
+              "security": "",
+              "wsSettings": {
+                "path": "/pages",
+                "headers": {
+                  "Host": "8.222.172.146"
+                }
+              }
+            },
+            "tag": "proxy"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "vmess://ewogICAgImFkZCI6ICI4LjIyMi4xNzIuMTQ2IiwKICAgICJhaWQiOiAwLAogICAgImhvc3QiOiAiOC4yMjIuMTcyLjE0NiIsCiAgICAiaWQiOiAiOGEzZDAzYmMtOWIzNS00M2I0LWQ5MDEtYzg1MzFmMmJiYzZkIiwKICAgICJuZXQiOiAid3MiLAogICAgInBhdGgiOiAiL3BhZ2VzIiwKICAgICJwb3J0IjogNTQzMjcsCiAgICAicHMiOiAi8J+HuPCfh6xTRy04LjIyMi4xNzIuMTQ2LTExMjUiLAogICAgInRscyI6ICIiLAogICAgInR5cGUiOiAiYXV0byIsCiAgICAic2VjdXJpdHkiOiAiYXV0byIsCiAgICAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsCiAgICAic25pIjogIiIKfQ==",
+      "country": "Singapore",
+      "country_code": "SG",
+      "city": "Singapore",
+      "isp": "Alibaba US Technology Co., Ltd.",
+      "found_at": "2026-12-19T03:09:18.236581",
+      "hash": "678862e4d28bc8f1319561c4a8217356",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "23.175.145.21",
+      "ping": 325,
+      "jitter": 412,
+      "download_speed": 7.94,
+      "upload_speed": 0.0,
+      "is_bypassing": false,
+      "connectivity": {
+        "telegram": false,
+        "instagram": false,
+        "youtube": false
+      },
+      "ip": "23.175.145.21",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10818,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "23.175.145.21",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇺🇸US-23.175.145.21-0580"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.175.145.21:19999#%F0%9F%87%BA%F0%9F%87%B8US-23.175.145.21-0580",
+      "country": "United States",
+      "country_code": "US",
+      "city": "Philadelphia",
+      "isp": "Hop One Networks LLC",
+      "found_at": "2026-12-19T03:09:20.446599",
+      "hash": "614fbe4a51e27f9142138b47fa6914ba",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "213.176.92.148",
+      "ping": 755,
+      "jitter": 741,
+      "download_speed": 0.66,
+      "upload_speed": 0.0,
+      "is_bypassing": false,
+      "connectivity": {
+        "telegram": false,
+        "instagram": true,
+        "youtube": false
+      },
+      "ip": "213.176.92.148",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10811,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "213.176.92.148",
+                  "port": 40647,
+                  "method": "aes-256-gcm",
+                  "password": "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
+                }
+              ]
+            },
+            "tag": "🇫🇮FI-213.176.92.148-0502"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0=@213.176.92.148:40647#%F0%9F%87%AB%F0%9F%87%AEFI-213.176.92.148-0502",
+      "country": "Finland",
+      "country_code": "FI",
+      "city": "Helsinki",
+      "isp": "NetCrafters OU",
+      "found_at": "2026-12-19T03:09:24.016286",
+      "hash": "8ba441213edf2a6ab16c8e90b9db38e4",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "82.38.31.190",
+      "ping": 268,
+      "jitter": 189,
+      "download_speed": 14.25,
+      "upload_speed": 9.3,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "82.38.31.190",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10818,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "82.38.31.190",
+                  "port": 8080,
+                  "method": "chacha20-ietf-poly1305",
+                  "password": "k1dBOmOB4oqi7Ump37a1bQ"
+                }
+              ]
+            },
+            "tag": "🇬🇧GB-82.38.31.190-0178"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.190:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.190-0178",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "city": "Amsterdam",
+      "isp": "Greenhost BV",
+      "found_at": "2026-12-19T03:09:27.112443",
+      "hash": "cb6d81c2e4d98524a96f437e580dfdf1",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "vmess",
+      "address": "156.245.232.239",
+      "ping": 762,
+      "jitter": 636,
+      "download_speed": 0.05,
+      "upload_speed": 0.0,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "156.245.232.239",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10806,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "vmess",
+            "settings": {
+              "vnext": [
+                {
+                  "address": "156.245.232.239",
+                  "port": 35043,
+                  "users": [
+                    {
+                      "id": "b15e481d-17e4-41a8-84c2-23d4f0514d9a",
+                      "alterId": 0,
+                      "security": "auto"
+                    }
+                  ]
+                }
+              ]
+            },
+            "streamSettings": {
+              "network": "ws",
+              "security": "",
+              "wsSettings": {
+                "path": "/",
+                "headers": {}
+              }
+            },
+            "tag": "proxy"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "vmess://ewogICAgImFkZCI6ICIxNTYuMjQ1LjIzMi4yMzkiLAogICAgImFpZCI6IDAsCiAgICAiaG9zdCI6ICIiLAogICAgImlkIjogImIxNWU0ODFkLTE3ZTQtNDFhOC04NGMyLTIzZDRmMDUxNGQ5YSIsCiAgICAibmV0IjogIndzIiwKICAgICJwYXRoIjogIi8iLAogICAgInBvcnQiOiAzNTA0MywKICAgICJwcyI6ICLwn4et8J+HsEhLLTE1Ni4yNDUuMjMyLjIzOS01ODU5IiwKICAgICJ0bHMiOiAiIiwKICAgICJ0eXBlIjogImF1dG8iLAogICAgInNlY3VyaXR5IjogImF1dG8iLAogICAgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLAogICAgInNuaSI6ICIiCn0=",
+      "country": "Hong Kong",
+      "country_code": "HK",
+      "city": "Hong Kong",
+      "isp": "Zillion Network Inc.",
+      "found_at": "2026-12-19T03:09:30.858453",
+      "hash": "988e24622957a2081d0d0582186f650b",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "82.38.31.213",
+      "ping": 256,
+      "jitter": 182,
+      "download_speed": 14.1,
+      "upload_speed": 10.16,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "82.38.31.213",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10808,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "82.38.31.213",
+                  "port": 8080,
+                  "method": "chacha20-ietf-poly1305",
+                  "password": "k1dBOmOB4oqi7Ump37a1bQ"
+                }
+              ]
+            },
+            "tag": "🇬🇧GB-82.38.31.213-0160"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.213:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.213-0160",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "city": "Amsterdam",
+      "isp": "Greenhost BV",
+      "found_at": "2026-12-19T03:10:37.956982",
+      "hash": "e13dfcb7df5d0a17182438b94d67b9a4",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "23.162.152.22",
+      "ping": 266,
+      "jitter": 191,
+      "download_speed": 15.04,
+      "upload_speed": 9.59,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": false,
+        "youtube": true
+      },
+      "ip": "23.162.152.22",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10813,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "23.162.152.22",
+                  "port": 19999,
+                  "method": "aes-256-gcm",
+                  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+                }
+              ]
+            },
+            "tag": "🇫🇷FR-23.162.152.22-0507"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.162.152.22:19999#%F0%9F%87%AB%F0%9F%87%B7FR-23.162.152.22-0507",
+      "country": "France",
+      "country_code": "FR",
+      "city": "Paris",
+      "isp": "GTHost",
+      "found_at": "2026-12-19T03:10:54.749845",
+      "hash": "fe2389bf9fbde665d7adf73de550e488",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "51.79.85.185",
+      "ping": 1070,
+      "jitter": 434,
+      "download_speed": 3.99,
+      "upload_speed": 2.77,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": false,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "51.79.85.185",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10804,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "51.79.85.185",
+                  "port": 8118,
+                  "method": "aes-256-gcm",
+                  "password": "cdBIDV42DCwnfIN"
+                }
+              ]
+            },
+            "tag": "🇨🇦CA-51.79.85.185-0472"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206Y2RCSURWNDJEQ3duZklO@51.79.85.185:8118#%F0%9F%87%A8%F0%9F%87%A6CA-51.79.85.185-0472",
+      "country": "Canada",
+      "country_code": "CA",
+      "city": "Beauharnois-Salaberry",
+      "isp": "OVH SAS",
+      "found_at": "2026-12-19T03:10:59.159259",
+      "hash": "06cadab7954736c4db661e589c42572b",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "82.38.31.207",
+      "ping": 258,
+      "jitter": 183,
+      "download_speed": 14.57,
+      "upload_speed": 10.21,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "82.38.31.207",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10817,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "82.38.31.207",
+                  "port": 8080,
+                  "method": "chacha20-ietf-poly1305",
+                  "password": "k1dBOmOB4oqi7Ump37a1bQ"
+                }
+              ]
+            },
+            "tag": "🇬🇧GB-82.38.31.207-0559"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.207:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.207-0559",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "city": "Amsterdam",
+      "isp": "Greenhost BV",
+      "found_at": "2026-12-19T03:11:12.824576",
+      "hash": "11267f4b546a4c21a53e444e1c75a60c",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "trojan",
+      "address": "47.250.84.25",
+      "ping": 355,
+      "jitter": 312,
+      "download_speed": 12.99,
+      "upload_speed": 8.53,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "47.250.84.25",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10818,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "trojan",
+            "settings": {
+              "servers": [
+                {
+                  "address": "47.250.84.25",
+                  "port": 443,
+                  "password": "5931134d1cde66bf83a54acdfebe7ab2"
+                }
+              ]
+            },
+            "streamSettings": {
+              "network": "tcp",
+              "security": "tls",
+              "tlsSettings": {
+                "serverName": "47.250.84.25",
+                "allowInsecure": true,
+                "fingerprint": "chrome",
+                "alpn": [
+                  "h2",
+                  "http/1.1"
+                ]
+              },
+              "tcpSettings": {
+                "header": {
+                  "type": "none"
+                }
+              }
+            },
+            "tag": "proxy"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?security=tls#%F0%9F%87%B2%F0%9F%87%BEMY-47.250.84.25-0598",
+      "country": "Malaysia",
+      "country_code": "MY",
+      "city": "Kuala Lumpur",
+      "isp": "Alibaba US Technology Co., Ltd.",
+      "found_at": "2026-12-19T03:11:22.166998",
+      "hash": "ba6e66ac4456c90fa56e41368bbd7206",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "156.67.120.205",
+      "ping": 700,
+      "jitter": 233,
+      "download_speed": 0.0,
+      "upload_speed": 10.67,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "156.67.120.205",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10806,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "156.67.120.205",
+                  "port": 51628,
+                  "method": "chacha20-ietf-poly1305",
+                  "password": "29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF"
+                }
+              ]
+            },
+            "tag": "🇩🇪DE-156.67.120.205-0552"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyOVpaWFZhMzR4N3NDNDh3OUZLUTU0VUtIaUpKR1RWZ0tGcHBCUmd2aUxyVkNBWVZWeUtaZEQzb2JicGpDeWszMVY1YjJHMmQ3eHpxbWFQQkZkY2hlQ1ZCOVVRNFpnaEY=@156.67.120.205:51628#%F0%9F%87%A9%F0%9F%87%AADE-156.67.120.205-0552",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "city": "Gemeente Nieuwkoop",
+      "isp": "ColoCenter b.v.",
+      "found_at": "2026-12-19T03:11:23.479957",
+      "hash": "67320c2ba7e29a58ea5becaec022709b",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "vmess",
+      "address": "uk01a.anyco.vip",
+      "ping": 335,
+      "jitter": 344,
+      "download_speed": 13.26,
+      "upload_speed": 2.17,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "uk01a.anyco.vip",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10800,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "vmess",
+            "settings": {
+              "vnext": [
+                {
+                  "address": "uk01a.anyco.vip",
+                  "port": 443,
+                  "users": [
+                    {
+                      "id": "9242ddb3-4b5c-451e-890a-7d7294a28f8f",
+                      "alterId": 0,
+                      "security": "auto"
+                    }
+                  ]
+                }
+              ]
+            },
+            "streamSettings": {
+              "network": "ws",
+              "security": "tls",
+              "tlsSettings": {
+                "serverName": "www.bing.com",
+                "allowInsecure": true,
+                "fingerprint": "chrome"
+              },
+              "wsSettings": {
+                "path": "/ccLS/fsldse_192.m3u8",
+                "headers": {
+                  "Host": "www.bing.com"
+                }
+              }
+            },
+            "tag": "proxy"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "vmess://ewogICAgImFkZCI6ICJ1azAxYS5hbnljby52aXAiLAogICAgImFpZCI6IDAsCiAgICAiaG9zdCI6ICJ3d3cuYmluZy5jb20iLAogICAgImlkIjogIjkyNDJkZGIzLTRiNWMtNDUxZS04OTBhLTdkNzI5NGEyOGY4ZiIsCiAgICAibmV0IjogIndzIiwKICAgICJwYXRoIjogIi9jY0xTL2ZzbGRzZV8xOTIubTN1OCIsCiAgICAicG9ydCI6IDQ0MywKICAgICJwcyI6ICLwn4es8J+Hp0dCLTE3Mi4yMzkuMTIzLjI1NC0wNjkwIiwKICAgICJ0bHMiOiAidGxzIiwKICAgICJ0eXBlIjogImF1dG8iLAogICAgInNlY3VyaXR5IjogImF1dG8iLAogICAgInNraXAtY2VydC12ZXJpZnkiOiBmYWxzZSwKICAgICJzbmkiOiAid3d3LmJpbmcuY29tIgp9",
+      "country": "United Kingdom",
+      "country_code": "United Kingdom",
+      "city": "London",
+      "isp": "Akamai Technologies, Inc.",
+      "found_at": "2026-12-19T03:11:53.605687",
+      "hash": "2f8cf2126fd32c5cd428a65fefa03e12",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "vmess",
+      "address": "132.145.80.230",
+      "ping": 307,
+      "jitter": 259,
+      "download_speed": 16.93,
+      "upload_speed": 11.9,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "132.145.80.230",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10800,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "vmess",
+            "settings": {
+              "vnext": [
+                {
+                  "address": "132.145.80.230",
+                  "port": 80,
+                  "users": [
+                    {
+                      "id": "5155860e-d07d-46c3-9128-3afbd84626c7",
+                      "alterId": 0,
+                      "security": "auto"
+                    }
+                  ]
+                }
+              ]
+            },
+            "streamSettings": {
+              "network": "ws",
+              "security": "",
+              "wsSettings": {
+                "path": "/cctv13.m3u8",
+                "headers": {
+                  "Host": "kr02.a0a.xyz"
+                }
+              }
+            },
+            "tag": "proxy"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "vmess://ewogICAgImFkZCI6ICIxMzIuMTQ1LjgwLjIzMCIsCiAgICAiYWlkIjogMCwKICAgICJob3N0IjogImtyMDIuYTBhLnh5eiIsCiAgICAiaWQiOiAiNTE1NTg2MGUtZDA3ZC00NmMzLTkxMjgtM2FmYmQ4NDYyNmM3IiwKICAgICJuZXQiOiAid3MiLAogICAgInBhdGgiOiAiL2NjdHYxMy5tM3U4IiwKICAgICJwb3J0IjogODAsCiAgICAicHMiOiAi8J+HsPCfh7dLUi0xMzIuMTQ1LjgwLjIzMC0xMTIxIiwKICAgICJ0bHMiOiAiIiwKICAgICJ0eXBlIjogImF1dG8iLAogICAgInNlY3VyaXR5IjogImF1dG8iLAogICAgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLAogICAgInNuaSI6ICIiCn0=",
+      "country": "South Korea",
+      "country_code": "KR",
+      "city": "Seoul",
+      "isp": "Oracle Corporation",
+      "found_at": "2026-12-19T03:16:51.667994",
+      "hash": "498ad523a648b032f0c7181222780e93",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "vmess",
+      "address": "62.60.217.179",
+      "ping": 304,
+      "jitter": 268,
+      "download_speed": 13.94,
+      "upload_speed": 9.92,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "62.60.217.179",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10813,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "vmess",
+            "settings": {
+              "vnext": [
+                {
+                  "address": "62.60.217.179",
+                  "port": 7777,
+                  "users": [
+                    {
+                      "id": "27848739-7e62-4138-9fd3-938a63964b6b",
+                      "alterId": 0,
+                      "security": "auto"
+                    }
+                  ]
+                }
+              ]
+            },
+            "streamSettings": {
+              "network": "ws",
+              "security": "",
+              "wsSettings": {
+                "path": "/Q61sS17DDeoyPIpT8hezRjnHxXeQobbfiuuolOY",
+                "headers": {
+                  "Host": "62.60.217.179"
+                }
+              }
+            },
+            "tag": "proxy"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "vmess://ewogICAgImFkZCI6ICI2Mi42MC4yMTcuMTc5IiwKICAgICJhaWQiOiAwLAogICAgImhvc3QiOiAiNjIuNjAuMjE3LjE3OSIsCiAgICAiaWQiOiAiMjc4NDg3MzktN2U2Mi00MTM4LTlmZDMtOTM4YTYzOTY0YjZiIiwKICAgICJuZXQiOiAid3MiLAogICAgInBhdGgiOiAiL1E2MXNTMTdERGVveVBJcFQ4aGV6UmpuSHhYZVFvYmJmaXV1b2xPWSIsCiAgICAicG9ydCI6IDc3NzcsCiAgICAicHMiOiAi8J+HqfCfh6pERS02Mi42MC4yMTcuMTc5LTExMjQiLAogICAgInRscyI6ICIiLAogICAgInR5cGUiOiAiYXV0byIsCiAgICAic2VjdXJpdHkiOiAiYXV0byIsCiAgICAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsCiAgICAic25pIjogIiIKfQ==",
+      "country": "Germany",
+      "country_code": "DE",
+      "city": "Frankfurt am Main",
+      "isp": "NetCrafters OU",
+      "found_at": "2026-12-19T03:16:55.811777",
+      "hash": "a718cee86f473d09df85c1998056a300",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "vmess",
+      "address": "3h-kazakhstan1.09vpn.com",
+      "ping": 723,
+      "jitter": 614,
+      "download_speed": 6.7,
+      "upload_speed": 3.55,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "3h-kazakhstan1.09vpn.com",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10818,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "vmess",
+            "settings": {
+              "vnext": [
+                {
+                  "address": "3h-kazakhstan1.09vpn.com",
+                  "port": 80,
+                  "users": [
+                    {
+                      "id": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
+                      "alterId": 0,
+                      "security": "auto"
+                    }
+                  ]
+                }
+              ]
+            },
+            "streamSettings": {
+              "network": "ws",
+              "security": "",
+              "wsSettings": {
+                "path": "/vmess/",
+                "headers": {
+                  "Host": "3h-kazakhstan1.09vpn.com"
+                }
+              }
+            },
+            "tag": "proxy"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "vmess://ewogICAgImFkZCI6ICIzaC1rYXpha2hzdGFuMS4wOXZwbi5jb20iLAogICAgImFpZCI6IDAsCiAgICAiaG9zdCI6ICIzaC1rYXpha2hzdGFuMS4wOXZwbi5jb20iLAogICAgImlkIjogIjU2N2Y0YmU1LTEyYWItNDJlMS1iOGQ5LWRiNmZkMWZkZDMxYyIsCiAgICAibmV0IjogIndzIiwKICAgICJwYXRoIjogIi92bWVzcy8iLAogICAgInBvcnQiOiA4MCwKICAgICJwcyI6ICLwn4ew8J+Hv0taLTM4LjEwNy4yMzQuNTctMTEyNyIsCiAgICAidGxzIjogIiIsCiAgICAidHlwZSI6ICJhdXRvIiwKICAgICJzZWN1cml0eSI6ICJhdXRvIiwKICAgICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwKICAgICJzbmkiOiAiIgp9",
+      "country": "Kazakhstan",
+      "country_code": "Kazakhstan",
+      "city": "Almaty",
+      "isp": "TOO Tol'ko litsenzionnyye produkty",
+      "found_at": "2026-12-19T03:17:07.838227",
+      "hash": "27abf4bbb903f094bd641e757fbad209",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "vmess",
+      "address": "38.107.234.57",
+      "ping": 1166,
+      "jitter": 1386,
+      "download_speed": 7.2,
+      "upload_speed": 5.15,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "38.107.234.57",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10819,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "vmess",
+            "settings": {
+              "vnext": [
+                {
+                  "address": "38.107.234.57",
+                  "port": 80,
+                  "users": [
+                    {
+                      "id": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
+                      "alterId": 0,
+                      "security": "auto"
+                    }
+                  ]
+                }
+              ]
+            },
+            "streamSettings": {
+              "network": "ws",
+              "security": "",
+              "wsSettings": {
+                "path": "/vmess/",
+                "headers": {
+                  "Host": "38.107.234.57"
+                }
+              }
+            },
+            "tag": "proxy"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "vmess://ewogICAgImFkZCI6ICIzOC4xMDcuMjM0LjU3IiwKICAgICJhaWQiOiAwLAogICAgImhvc3QiOiAiMzguMTA3LjIzNC41NyIsCiAgICAiaWQiOiAiNTY3ZjRiZTUtMTJhYi00MmUxLWI4ZDktZGI2ZmQxZmRkMzFjIiwKICAgICJuZXQiOiAid3MiLAogICAgInBhdGgiOiAiL3ZtZXNzLyIsCiAgICAicG9ydCI6IDgwLAogICAgInBzIjogIvCfh7Dwn4e/S1otMzguMTA3LjIzNC41Ny0xMTU0IiwKICAgICJ0bHMiOiAiIiwKICAgICJ0eXBlIjogImF1dG8iLAogICAgInNlY3VyaXR5IjogImF1dG8iLAogICAgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLAogICAgInNuaSI6ICIiCn0=",
+      "country": "Kazakhstan",
+      "country_code": "KZ",
+      "city": "Almaty",
+      "isp": "Newserverlife LLC",
+      "found_at": "2026-12-19T03:17:24.417791",
+      "hash": "68daaa4c8566544a1d9ff9581441ecc1",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "82.38.31.199",
+      "ping": 271,
+      "jitter": 192,
+      "download_speed": 14.59,
+      "upload_speed": 9.97,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "82.38.31.199",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10817,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "82.38.31.199",
+                  "port": 8080,
+                  "method": "chacha20-ietf-poly1305",
+                  "password": "k1dBOmOB4oqi7Ump37a1bQ"
+                }
+              ]
+            },
+            "tag": "🇬🇧GB-82.38.31.199-5766"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.199:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.199-5766",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "city": "Amsterdam",
+      "isp": "Greenhost BV",
+      "found_at": "2026-12-19T03:39:25.582709",
+      "hash": "99f2d27321e6a1907c1d3a0f9d9de877",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "shadowsocks",
+      "address": "15.204.247.206",
+      "ping": 561,
+      "jitter": 424,
+      "download_speed": 16.81,
+      "upload_speed": 9.12,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "15.204.247.206",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10808,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "shadowsocks",
+            "settings": {
+              "servers": [
+                {
+                  "address": "15.204.247.206",
+                  "port": 4444,
+                  "method": "aes-256-gcm",
+                  "password": "pKEW8JPByTVTLtM"
+                }
+              ]
+            },
+            "tag": "🇺🇸US-15.204.247.206-5819"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@15.204.247.206:4444#%F0%9F%87%BA%F0%9F%87%B8US-15.204.247.206-5819",
+      "country": "United States",
+      "country_code": "US",
+      "city": "Washington",
+      "isp": "OVH SAS",
+      "found_at": "2026-12-19T03:39:36.607052",
+      "hash": "c4e907f44dfe97202b0eb91a21a40410",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "trojan",
+      "address": "193.123.160.109",
+      "ping": 207,
+      "jitter": 185,
+      "download_speed": 20.71,
+      "upload_speed": 11.34,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "193.123.160.109",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10815,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "trojan",
+            "settings": {
+              "servers": [
+                {
+                  "address": "193.123.160.109",
+                  "port": 8443,
+                  "password": "F3NzMNuYnG7akU2mSlBY"
+                }
+              ]
+            },
+            "streamSettings": {
+              "network": "tcp",
+              "security": "tls",
+              "tlsSettings": {
+                "serverName": "www.microsoft.com",
+                "allowInsecure": true,
+                "fingerprint": "chrome",
+                "alpn": [
+                  "h2",
+                  "http/1.1"
+                ]
+              },
+              "tcpSettings": {
+                "header": {
+                  "type": "none"
+                }
+              }
+            },
+            "tag": "proxy"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?security=tls&sni=www.microsoft.com#%F0%9F%87%AF%F0%9F%87%B5JP-193.123.160.109-5867",
+      "country": "Japan",
+      "country_code": "JP",
+      "city": "Inzai",
+      "isp": "Oracle Corporation",
+      "found_at": "2026-12-19T03:39:39.578886",
+      "hash": "75d8218fb75a28ae04dc6800b61e6387",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "vmess",
+      "address": "172.111.146.64",
+      "ping": 256,
+      "jitter": 172,
+      "download_speed": 8.67,
+      "upload_speed": 10.14,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "172.111.146.64",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10806,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "vmess",
+            "settings": {
+              "vnext": [
+                {
+                  "address": "172.111.146.64",
+                  "port": 80,
+                  "users": [
+                    {
+                      "id": "05b8c783-7f59-47f9-9923-06a465679f6a",
+                      "alterId": 0,
+                      "security": "auto"
+                    }
+                  ]
+                }
+              ]
+            },
+            "streamSettings": {
+              "network": "ws",
+              "security": "",
+              "wsSettings": {
+                "path": "/vmess/",
+                "headers": {}
+              }
+            },
+            "tag": "proxy"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "vmess://ewogICAgImFkZCI6ICIxNzIuMTExLjE0Ni42NCIsCiAgICAiYWlkIjogMCwKICAgICJob3N0IjogIiIsCiAgICAiaWQiOiAiMDViOGM3ODMtN2Y1OS00N2Y5LTk5MjMtMDZhNDY1Njc5ZjZhIiwKICAgICJuZXQiOiAid3MiLAogICAgInBhdGgiOiAiL3ZtZXNzLyIsCiAgICAicG9ydCI6IDgwLAogICAgInBzIjogIvCfh6/wn4e1SlAtMTcyLjExMS4xNDYuNjQtNTg2NiIsCiAgICAidGxzIjogIiIsCiAgICAidHlwZSI6ICJhdXRvIiwKICAgICJzZWN1cml0eSI6ICJhdXRvIiwKICAgICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwKICAgICJzbmkiOiAiIgp9",
+      "country": "Japan",
+      "country_code": "JP",
+      "city": "Tokyo",
+      "isp": "Latitude.sh",
+      "found_at": "2026-12-19T03:39:41.784595",
+      "hash": "14d94c04afe1d2f4caaf385cf4c423b4",
+      "sent_to_telegram": false
+    },
+    {
+      "protocol": "vmess",
+      "address": "104.17.77.77",
+      "ping": 1515,
+      "jitter": 2335,
+      "download_speed": 2.01,
+      "upload_speed": 1.56,
+      "is_bypassing": true,
+      "connectivity": {
+        "telegram": true,
+        "instagram": true,
+        "youtube": true
+      },
+      "ip": "104.17.77.77",
+      "config_json": {
+        "log": {
+          "loglevel": "warning"
+        },
+        "inbounds": [
+          {
+            "listen": "127.0.0.1",
+            "port": 10812,
+            "protocol": "http",
+            "settings": {
+              "timeout": 0,
+              "allowTransparent": false,
+              "userLevel": 0
+            },
+            "tag": "http-in"
+          }
+        ],
+        "outbounds": [
+          {
+            "protocol": "vmess",
+            "settings": {
+              "vnext": [
+                {
+                  "address": "104.17.77.77",
+                  "port": 8443,
+                  "users": [
+                    {
+                      "id": "60441548-b68e-43b2-8191-e3b884be4b3c",
+                      "alterId": 0,
+                      "security": "auto"
+                    }
+                  ]
+                }
+              ]
+            },
+            "streamSettings": {
+              "network": "ws",
+              "security": "tls",
+              "tlsSettings": {
+                "serverName": "v2ray1.dozapp.xyz",
+                "allowInsecure": true,
+                "fingerprint": "chrome"
+              },
+              "wsSettings": {
+                "path": "/lMnsZUN4/",
+                "headers": {}
+              }
+            },
+            "tag": "proxy"
+          },
+          {
+            "protocol": "freedom",
+            "tag": "direct"
+          }
+        ],
+        "routing": {
+          "domainStrategy": "IPIfNonMatch",
+          "rules": [
+            {
+              "type": "field",
+              "ip": [
+                "geoip:private"
+              ],
+              "outboundTag": "direct"
+            }
+          ]
+        }
+      },
+      "uri": "vmess://ewogICAgImFkZCI6ICIxMDQuMTcuNzcuNzciLAogICAgImFpZCI6IDAsCiAgICAiaG9zdCI6ICIiLAogICAgImlkIjogIjYwNDQxNTQ4LWI2OGUtNDNiMi04MTkxLWUzYjg4NGJlNGIzYyIsCiAgICAibmV0IjogIndzIiwKICAgICJwYXRoIjogIi9sTW5zWlVONC8iLAogICAgInBvcnQiOiA4NDQzLAogICAgInBzIjogIvCfj4FSRUxBWS0xMDQuMTcuNzcuNzctNTg5NyIsCiAgICAidGxzIjogInRscyIsCiAgICAidHlwZSI6ICJhdXRvIiwKICAgICJzZWN1cml0eSI6ICJhdXRvIiwKICAgICJza2lwLWNlcnQtdmVyaWZ5IjogZmFsc2UsCiAgICAic25pIjogInYycmF5MS5kb3phcHAueHl6Igp9",
+      "country": "United States",
+      "country_code": "US",
+      "city": "San Francisco",
+      "isp": "Cloudflare, Inc.",
+      "found_at": "2026-12-19T03:40:03.466854",
+      "hash": "d3fe8f0b13cf24422f969377aef131ed",
+      "sent_to_telegram": false
     }
   ],
-  "last_updated": "2026-12-19T00:33:09.265487",
-  "total_configs": 2513,
+  "last_updated": "2026-12-19T03:40:03.466869",
+  "total_configs": 2602,
   "created_at": "2026-12-18T09:00:33.773939"
 }
