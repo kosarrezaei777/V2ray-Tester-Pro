@@ -8520,7 +8520,8 @@
       "hash": "mtproto|172.65.103.117|22|AAAAAAAAAAAAAAAAAAAAAA==||",
       "found_at": "2026-09-15T12:48:01.185417+00:00",
       "last_seen": "2026-09-25T23:08:33.100312+00:00",
-      "sent_to_telegram": false
+      "sent_to_telegram": true,
+      "sent_at": "2026-12-22T23:28:59.997803+00:00"
     },
     {
       "type": "socks5",
