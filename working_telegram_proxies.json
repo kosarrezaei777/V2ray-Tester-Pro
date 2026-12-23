@@ -8772,7 +8772,8 @@
       "hash": "socks5|64.64.115.15|5650|||",
       "found_at": "2026-07-01T04:01:56.967013+00:00",
       "last_seen": "2026-07-01T04:01:56.967013+00:00",
-      "sent_to_telegram": false
+      "sent_to_telegram": true,
+      "sent_at": "2026-12-23T18:06:57.649428+00:00"
     },
     {
       "type": "socks5",
