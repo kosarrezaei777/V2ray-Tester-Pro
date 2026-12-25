@@ -8870,7 +8870,8 @@
       "hash": "socks5|67.227.37.21|5563|||",
       "found_at": "2026-06-01T22:11:53.298366+00:00",
       "last_seen": "2026-07-31T22:06:33.790708+00:00",
-      "sent_to_telegram": false
+      "sent_to_telegram": true,
+      "sent_at": "2026-12-25T10:12:31.650407+00:00"
     },
     {
       "type": "socks5",
