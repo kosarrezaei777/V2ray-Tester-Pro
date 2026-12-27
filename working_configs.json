@@ -33018,7 +33018,8 @@
       "isp": "Alibaba US Technology Co., Ltd.",
       "found_at": "2026-12-27T16:32:28.686905",
       "hash": "60489dfecb116be160958ec99798da79",
-      "sent_to_telegram": false
+      "sent_to_telegram": true,
+      "sent_at": "2026-12-27T19:34:50.874593"
     },
     {
       "protocol": "vless",
