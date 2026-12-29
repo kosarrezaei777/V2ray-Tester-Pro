@@ -1,8 +1,8 @@
 {
-  "current_position": 30,
+  "current_position": 0,
   "total_sources": 34,
   "batch_size": 10,
-  "rotation_count": 352,
-  "last_rotation_time": "2026-12-28T07:09:05.483904",
-  "sources_tested_this_rotation": 34
+  "rotation_count": 353,
+  "last_rotation_time": "2026-12-29T16:56:33.606834",
+  "sources_tested_this_rotation": 4
 }
